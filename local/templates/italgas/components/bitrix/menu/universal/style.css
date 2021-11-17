@@ -1,0 +1,45 @@
+/*
+.universal-menu{
+}
+
+.universal-menu img{
+    padding: 0;
+}
+
+.universal-menu a{
+    text-decoration-line: none;
+}
+
+.universal-menu a:hover .universal-menu-title{
+    text-decoration-line: underline;
+}
+
+.universal-menu ul{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+
+.universal-menu .big-elem li{
+    width: 400px;
+    margin: 20px;
+
+}
+
+.universal-menu .small-elem li{
+    width: 300px;
+    margin: 20px;
+
+}
+
+.universal-menu-title{
+    margin: 10px 0 15px 0;
+    text-align: center;
+}
+
+.universal-menu-text{
+    color: #000000;
+    display: inline-block;
+}*/

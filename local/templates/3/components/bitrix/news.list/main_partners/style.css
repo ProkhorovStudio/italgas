@@ -1,0 +1,36 @@
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>    PARTNERS BLOCK START*/
+
+.partners{
+    margin-top: 50px;
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+.partners__title{
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.partners__list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.partners__list-element{
+    width: 125px;
+    height: 60px;
+    margin: 0 5px;
+}
+.partners__list-element img{
+    width: 100%;
+    padding: 0;
+    filter: grayscale(.85);
+    transition: 1s;
+}
+.partners__list-element img:hover{
+    filter: grayscale(.0);
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>    PARTNERS BLOCK END*/

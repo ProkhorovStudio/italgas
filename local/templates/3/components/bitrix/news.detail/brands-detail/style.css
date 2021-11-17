@@ -1,0 +1,106 @@
+.brand-detail{
+
+}
+
+.brand-detail-header-block{
+	width: 100%;
+	background-size: 100%;
+	overflow: hidden;
+	position: relative;
+	background-color: #004e9cc9;
+	margin-bottom: 30px;
+}
+
+.brand-detail-title{
+	color: white;
+	font-weight: bold;
+	font-size: 24px;
+	line-height: 28px;
+	margin: 20px 50px;
+}
+
+.brand-detail-preview{
+	color: white;
+	font-size: 20px;
+	line-height: 28px;
+	margin: 20px 50px;
+}
+
+
+.brand-detail__detail-text{
+	padding: 50px;
+	margin-bottom: 20px;
+}
+
+.brand-detail__detail-text p{
+	font-style: normal;
+	font-weight: 600;
+	font-size: 18px;
+	line-height: 24px;
+	color: #000000;
+	text-transform: initial;
+}
+
+.brand-detail__detail-text q{
+	font-style: normal;
+	font-weight: 600;
+	font-size: 18px;
+	line-height: 24px;
+	color: #000000;
+	text-transform: initial;
+	background-color: #e7e7e7;
+	display: block;
+	padding: 30px 60px;
+	position: relative;
+	margin: 40px 120px;
+}
+
+.brand-detail__detail-text q:before{
+	content: "<<";
+	position: absolute;
+	left: -23px;
+	top: -11px;
+	font-size: 31px;
+	transform: scale(1, 2);
+	color: #004e9c;
+}
+
+.brand-detail__detail-text q:after{
+	content: ">>";
+	position: absolute;
+	right: -23px;
+	bottom: -11px;
+	font-size: 31px;
+	transform: scale(1, 2);
+	color: #004e9c;
+}
+
+
+.brand-detail__detail-text h1{
+	font-size: 32px;
+	line-height: 44px;
+	color: #004E9C;
+	text-transform: uppercase;
+	font-weight: bold;
+}
+
+.brand-detail__detail-text h2{
+	font-size: 20px;
+	line-height: 44px;
+	color: #004E9C;
+	text-transform: uppercase;
+	font-weight: bold;
+}
+
+.brand-detail__detail-text h3{
+	font-size: 18px;
+	line-height: 44px;
+	color: #004E9C;
+	text-transform: uppercase;
+	font-weight: bold;
+}
+
+.brand-detail__detail-text img{
+	width:auto;
+	margin: 0 10px 10px 0;
+}

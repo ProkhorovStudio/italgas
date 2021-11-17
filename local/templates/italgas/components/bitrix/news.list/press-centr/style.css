@@ -1,0 +1,17 @@
+.news .news__image {
+    margin-bottom: 1.2rem;
+    display: block;
+    -webkit-transition: 0.3s;
+    transition: 0.3s;
+    padding-top: 69%;
+    background-position: 50% 50%;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.news__image .news-img{
+    max-height: 270px;
+    height: 270px;
+    width: 370px;
+    background-size: cover;
+}
+

@@ -1,0 +1,39 @@
+<?
+$aMenuLinks = Array(
+	Array(
+		"НАПРАВЛЕНИЯ", 
+		"/", 
+		Array(), 
+		Array("REMOVE_LINK"=>"Y"), 
+		"" 
+	),
+	Array(
+		"О КОМПАНИИ", 
+		"/about-company/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"ГМТ И ГБО", 
+		"/gmt-i-gbo/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"ПРЕСС-ЦЕНТР", 
+		"/press-center/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"ДОКУМЕНТАЦИЯ", 
+		"/documentation/", 
+		Array(), 
+		Array(), 
+		"" 
+	)
+);
+?>

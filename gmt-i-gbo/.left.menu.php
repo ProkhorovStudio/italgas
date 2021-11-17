@@ -1,0 +1,25 @@
+<?
+$aMenuLinks = Array(
+    Array(
+        "Пропан",
+        "/gmt-i-gbo/propan/index.php",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "OMVL",
+        "/installation-and-maintenance/installation/omvl/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "SAVER",
+        "/installation-and-maintenance/installation/saver/",
+        Array(),
+        Array(),
+        ""
+    ),
+);
+?>

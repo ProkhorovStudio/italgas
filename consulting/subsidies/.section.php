@@ -1,0 +1,6 @@
+<?
+$sSectionName = "Субсидии";
+$arDirProperties = Array(
+
+);
+?>

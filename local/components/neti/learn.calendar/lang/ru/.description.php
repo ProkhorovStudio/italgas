@@ -1,0 +1,5 @@
+<?
+$MESS ['NETI_MESSAGE_NAME_LEARN_CAL_CONTEXT'] = "Календарь занятий";
+$MESS ['NETI_MESSAGE_NAME_LEARN_CAL_CONTEXT'] = "Компонент календаря занятий";
+$MESS ['NETI_MESSAGE_SECTION_NAME_LEARN_CAL_CONTEXT'] = "NETI";
+?>

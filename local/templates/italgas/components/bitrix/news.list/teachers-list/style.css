@@ -1,0 +1,11 @@
+.person__image .sub_block{
+    background-size: cover;
+    margin-bottom: 1.2rem;
+    display: block;
+    -webkit-transition: 0.3s;
+    transition: 0.3s;
+    padding-top: 142%;
+    background-position: 50% 50%;
+    background-size: cover;
+    background-repeat: no-repeat;
+}

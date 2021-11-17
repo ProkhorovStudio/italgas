@@ -1,0 +1,6 @@
+<?
+$sSectionName = "EcoCity";
+$arDirProperties = Array(
+
+);
+?>

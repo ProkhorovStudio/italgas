@@ -1,0 +1,68 @@
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>    SERVICE BLOCK START*/
+
+.services-top{
+	display: flex;
+	justify-content: space-between;
+	width: 100%;
+	height: 100%;
+	margin-top: 36px;
+}
+
+.services-top__element{
+
+}
+
+.services-top__element__link{
+	overflow: hidden;
+	position: relative;
+	max-width: 20%;
+	margin: 15px 15px;
+	width: 100%;
+	color: #000;
+	border-bottom: solid 6px #E30613;
+	background: linear-gradient(180deg, #FFFFFF 0%, #DBD9D9 100%);
+	filter: drop-shadow(5px 4px 17px rgba(0, 0, 0, 0.17));
+}
+
+.services-top__element-title{
+	font-weight: bold;
+	text-decoration: underline;
+	text-transform: uppercase;
+	margin: 23px 28px 10px 28px;
+	width: auto;
+	min-height: 55px;
+	display: flex;
+	align-items: center;
+	font-style: normal;
+	font-size: 24px;
+	line-height: 28px;
+	color: #004E9C;
+}
+
+.services-top__element-text{
+	text-transform: none;
+	margin: 0 28px;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 14px;
+	line-height: 16px;
+	color: #000000;
+}
+
+.services-top__element_bgimg {
+	position: absolute;
+	width: 100%;
+	height: auto;
+	top: 0;
+	z-index: -1;
+
+}
+
+.services-top .services-top__element__link:first-child{
+	margin: 15px 15px 15px 0;
+}
+.services-top .services-top__element__link:last-child{
+	margin: 15px 0 15px 15px;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>    SERVICE BLOCK END*/

@@ -1,0 +1,36 @@
+/*
+.bx-breadcrumb{
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	margin-top: 22px;
+	margin-bottom: 22px;
+	width: 100%;
+}
+
+.bx-breadcrumb-item{
+	font-size: 17px;
+	line-height: 20px;
+	display: flex;
+	align-items: center;
+	text-transform: uppercase;
+	color: #737373;
+	font-weight: normal;
+	text-decoration-line: none;
+}
+
+
+.bx-breadcrumb-item a{
+	font-size: 17px;
+	line-height: 20px;
+	display: flex;
+	align-items: center;
+	text-transform: uppercase;
+	color: #737373;
+	font-weight: normal;
+	text-decoration-line: none;
+}
+
+.bx-breadcrumb-item-separate{
+	padding: 0 7px;
+}*/

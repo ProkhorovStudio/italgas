@@ -1,0 +1,32 @@
+
+.block-news-search .search-form .search-input{
+    width: 50%;
+    height: 47px;
+    padding: 10px 20px;
+    box-shadow: inset -2px 0px 20px 0px rgb(93 86 86 / 30%);
+}
+
+.block-news-search .search-form .search-button{
+    width: 47px;
+    height: 47px;
+    background: #004E9C;
+    background-image: url(/local/components/neti/filter.news/templates/search/loupe.svg);
+    background-repeat: no-repeat;
+    background-position: 8px 8px;
+}
+
+.block-news-search .search-form .search-button:hover{
+    cursor: pointer;
+}
+
+.block-news-search .search-form{
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+
+@media (max-width: 600px){
+    .block-news-search .search-form .search-input{
+        width: 100%;
+    }
+}

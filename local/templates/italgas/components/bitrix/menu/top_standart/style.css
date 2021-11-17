@@ -1,0 +1,40 @@
+/*
+.top-standart-menu{
+    display: flex;
+}
+
+
+.top-standart-menu ul{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.top-standart-menu ul li a{
+    text-decoration-line: underline;
+}
+
+.top-standart-menu .root-item-selected{
+    text-decoration-line: none;
+}
+
+@media (max-width: 600px) {
+    .top-standart-menu ul{
+        justify-content: center;
+    }
+    .top-standart-menu ul li{
+        padding-right: 10px;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .top-standart-menu ul li{
+        padding-right: 10px;
+        width: 100%;
+        text-align: center;
+        margin: 5px;
+    }
+}
+*/

@@ -1,0 +1,118 @@
+/* >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>      BURGER MENU STARN*/
+.top-fixed-menu__wrapper{
+    position: relative;
+}
+
+
+.top-fixed-menu__hamburger{
+    background-image: url(img/icon_burger.svg);
+    background-color: transparent;
+    width: 25px;
+    height: 22px;
+}
+.top-fixed-menu__cross{
+    background-image: url(img/icon_burger_open.svg);
+    width: 23px;
+    height: 25px;
+    background-color: transparent;
+    position: absolute;
+    right: 13px;
+}
+
+.top-fixed-menu {
+    font-weight: bold;
+    background: #f1f1f1;
+    position: absolute;
+    min-width: 300px;
+    max-width: 600px;
+    right: 0;
+    z-index: 5;
+}
+
+
+
+.top-fixed-menu__list{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    padding: 13px 13px;
+}
+
+.top-fixed-menu__first_lvl{
+    display: flex;
+}
+
+.top-fixed-menu__first_lvl > li{
+    margin-bottom: 10px;
+}
+
+@media (max-width: 900px) {
+    .top-fixed-menu{
+        right: -68px;
+    }
+}
+
+
+@media (max-width: 600px) {
+    .top-fixed-menu {
+        right: 0;
+    }
+
+    .top-fixed-menu__first_lvl {
+        flex-wrap: wrap;
+    }
+}
+
+
+@media (max-width: 360px) {
+    .top-fixed-menu{
+        right: -138px;
+    }
+}
+
+.top-fixed-menu__first_lvl li a{
+    font-size: 17px;
+    line-height: 20px;
+    text-decoration-line: underline;
+    text-transform: uppercase;
+    color: #004EC2;
+    font-style: normal;
+    font-weight: normal;
+}
+
+.top-fixed-menu__first_lvl li a:hover{
+    text-decoration: none;
+}
+
+.top-fixed-menu__second_lvl{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.top-fixed-menu__second_lvl li{
+    margin-top: 10px;
+}
+
+.top-fixed-menu__second_lvl li a{
+    font-size: 14px;
+    line-height: 16px;
+    text-transform: uppercase;
+    color: #004EC2;
+    font-style: normal;
+    font-weight: normal;
+    text-decoration: none;
+}
+
+.top-fixed-menu__second_lvl li a:hover{
+    text-decoration: underline;
+}
+
+.top-fixed-menu li {
+    min-width: 140px;
+}
+
+.top-fixed-menu li:hover {
+
+}
+
+/* >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>        BURGER MENU END*/

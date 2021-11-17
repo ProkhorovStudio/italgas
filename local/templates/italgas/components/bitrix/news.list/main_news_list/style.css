@@ -1,0 +1,89 @@
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>    NEWSLIST BLOCK START*/
+
+.news{
+	margin-top: 50px;
+	width: 100%;
+}
+.news a:hover .news__element-title{
+	text-decoration-line: underline;
+}
+
+
+.news__title{
+	margin-bottom: 50px;
+	text-align: center;
+	color: #004E9C;
+}
+
+.news__list {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+}
+
+
+
+.news__element{
+	max-width: 30%;
+	/*min-width: 265px;*/
+}
+
+@media (max-width: 900px) {
+	.news__list {
+		justify-content: center;
+	}
+	.news__element{
+		max-width: 80%;
+		margin: 20px;
+	}
+}
+
+.news__element-date{
+	font-size: 14px;
+	margin: 0 28px 10px 28px;
+	line-height: 16px;
+	color: #737373;
+}
+
+.news__element-img img{
+	padding: 0;
+	height: auto;
+}
+
+.news__element-title{
+	/*font-weight: bold;*/
+	margin: 21px 28px;
+}
+
+
+.news__element-text{
+	margin: 0 28px;
+	color: #000000;
+	display: inline-block;
+}
+
+
+@media (max-width: 600px) {
+
+	.news__element{
+		width: 100%;
+		margin: 0;
+		margin-bottom: 30px;
+		max-width: 100%;
+	}
+
+
+	.news__element-date{
+		margin: 0 28px 10px 0;
+	}
+	.news__element-title{
+		/*font-weight: bold;*/
+		margin: 21px 0;
+	}
+	.news__element-text{
+		margin: 0 0;
+	}
+
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>    NEWSLIST BLOCK END*/

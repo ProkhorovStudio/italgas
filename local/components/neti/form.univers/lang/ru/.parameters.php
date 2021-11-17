@@ -1,0 +1,8 @@
+<?
+$MESS["IBLOCK_TYPE"] = "Тип инфоблока";
+$MESS["IBLOCK_IBLOCK"] = "Инфоблок";
+$MESS["IBLOCK_ANY"] = "(любой)";
+$MESS['NETI_COMPONENT_FORM_UNIVERS_PARAM_MESSAGE_1'] = 'ID формы';
+$MESS['NETI_COMPONENT_FORM_UNIVERS_PARAM_MESSAGE_2'] = 'Заголовок формы';
+$MESS['NETI_COMPONENT_FORM_UNIVERS_PARAM_MESSAGE_3'] = 'ID Почтового события';
+$MESS['NETI_COMPONENT_FORM_UNIVERS_PARAM_MESSAGE_4'] = 'Название кнопки';

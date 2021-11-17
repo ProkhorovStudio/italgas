@@ -1,0 +1,81 @@
+.wp-form-universal{
+
+}
+
+.wp-form-universal .form-universal{
+    background: rgb(238,238,238);
+    background: linear-gradient(149deg, rgba(238,238,238,1) 0%, rgba(220,221,220,1) 100%);
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    min-width: 320px;
+    width: 500px;
+}
+
+.form-universal__title{
+    font-size: 32px;
+    font-weight: bold;
+    color: #003973;
+    line-height: 1.2;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.form-universal__open-link{
+    width: 245px;
+    height: 51px;
+    background-color: #5D92C8;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+    line-height: 18px;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.form-universal__elements{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+.form-universal__item{
+    font-size: 14px;
+    margin: 0;
+    padding: 0 20px;
+    color: #202020;
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+}
+
+.form-universal__item label{
+    font-size: 14px;
+    color: #202020;
+    margin: 18px 0px 12px 0px;
+}
+
+.form-universal__item input{
+    width: 100%;
+    margin: 0;
+    border: none;
+    height: 38px;
+    padding: 0 12px;
+}
+
+.form-universal__button-submit{
+    margin: 20px 20px 20px 20px;
+    font-size: 14px;
+    text-align: center;
+    color: #fff;
+    padding: 20px;
+    text-transform: uppercase;
+    background-image: -moz-linear-gradient( 95deg, rgb(155,0,9) 0%, rgb(199,0,12) 100%);
+    background-image: -webkit-linear-gradient( 95deg, rgb(155,0,9) 0%, rgb(199,0,12) 100%);
+    background-image: -ms-linear-gradient( 95deg, rgb(155,0,9) 0%, rgb(199,0,12) 100%);
+    cursor: pointer;
+}

@@ -1,0 +1,48 @@
+.brands{
+
+}
+
+.brands-list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.brands-element{
+    max-width: 280px;
+    margin: 30px 0;
+}
+
+.brands-element:first-child{
+    margin-left: 0;
+}
+
+.brands-element:last-child{
+    margin-right: 0;
+}
+
+.brands-element-title{
+    text-align: center;
+    text-transform: uppercase;
+    margin: 29px 0;
+}
+
+.brands-element-text{
+    text-align: center;
+}
+
+.brands-element-links{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 10px 0;
+}
+
+.brands-element-links a{
+    font-weight: bold;
+}
+
+@media (max-width: 600px){
+    .brands-list{
+        justify-content: center;
+    }
+}

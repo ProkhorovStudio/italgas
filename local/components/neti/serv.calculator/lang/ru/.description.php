@@ -1,0 +1,5 @@
+<?
+$MESS ['NETI_MESSAGE_NAME_SERV_CALC_CONTEXT'] = "Калькулятор расхода";
+$MESS ['NETI_MESSAGE_DESC_SERV_CALC_CONTEXT'] = "Компонент калькулятора расхода";
+$MESS ['NETI_MESSAGE_SECTION_NAME_SERV_CALC_CONTEXT'] = "NETI";
+?>

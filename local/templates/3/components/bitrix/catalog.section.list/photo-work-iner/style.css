@@ -1,0 +1,32 @@
+.work-photos{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.work-photos-item{
+    width: 180px;
+    margin: 40px 20px;
+    display: flex;
+    align-items: center;
+}
+
+.work-photos-item a{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.work-photos-img{
+    margin-bottom: 20px;
+}
+
+.work-photos-img img{
+    padding: 0;
+}
+
+
+@media (max-width: 500px) {
+    .work-photos{
+        justify-content: center;
+    }
+}

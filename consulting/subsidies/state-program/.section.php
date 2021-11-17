@@ -1,0 +1,6 @@
+<?
+$sSectionName = "Госпрограмма";
+$arDirProperties = Array(
+
+);
+?>

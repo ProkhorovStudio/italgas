@@ -1,0 +1,187 @@
+/*
+!*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>   CALCULATOR BLOCK START*!
+
+#serv-calc-app{
+    float: left;
+}
+
+.calculator{
+    min-width: 450px;
+    height: 100%;
+    background: rgb(238,238,238);
+    background: linear-gradient(180deg, #F2F2F2 0%, rgba(196, 196, 196, 0.19) 100%);
+    margin-bottom: 66px;
+    display: flex;
+    flex-direction: column;
+}
+
+@media (max-width: 600px) {
+    .calculator{
+        min-width: 320px;
+    }
+}
+
+.calculator__text{
+    font-size: 17px;
+    line-height: 20px;
+    color: #000000;
+    font-weight: 600;
+    margin: 40px 28px 18px 28px;
+}
+
+.calculator__buttons{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 0 28px;
+}
+
+.calculator__button{
+    width: 118px;
+    height: 48px;
+    background: rgb(238,238,238);
+    cursor: pointer;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    -webkit-box-shadow: 4px 5px 14px -10px rgba(0,0,0,0.75);
+    -moz-box-shadow: 4px 5px 14px -10px rgba(0,0,0,0.75);
+
+    background: linear-gradient(180deg, #EEEEEE 0%, #E2E1E1 100%);
+    border: 1px solid #004E9C;
+    box-sizing: border-box;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+@media (max-width: 600px) {
+    .calculator__button{
+        width: 100%;
+    }
+}
+
+.calculator__button.calculator__button-active{
+    -webkit-box-shadow: 4px 5px 14px -10px rgba(0,0,0,0.75);
+    -moz-box-shadow: 4px 5px 14px -10px rgba(0,0,0,0.75);
+    font-weight: bold;
+    color: #003670;
+
+    background: linear-gradient(180deg, #EEEEEE 0%, #E2E1E1 100%);
+    border: 1px solid #004E9C;
+    box-sizing: border-box;
+    box-shadow: inset 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.calculator__button-val{
+    font-size: 10px;
+    line-height: 12px;
+    !* identical to box height *!
+
+
+    color: #585858;
+}
+
+.calculator__button-calculate{
+    margin: 0 40px 0 40px;
+    font-size: 14px;
+    text-align: center;
+    color: #fff;
+    padding: 20px;
+    text-transform: uppercase;
+    background-image: -moz-linear-gradient( 95deg, rgb(155,0,9) 0%, rgb(199,0,12) 100%);
+    background-image: -webkit-linear-gradient( 95deg, rgb(155,0,9) 0%, rgb(199,0,12) 100%);
+    background-image: -ms-linear-gradient( 95deg, rgb(155,0,9) 0%, rgb(199,0,12) 100%);
+    cursor: pointer;
+}
+
+.calculator__button-name{
+    font-size: 13px;
+    line-height: 15px;
+    color: #585858;
+}
+.calculator__button.calculator__button-active .calculator__button-name{
+    font-weight: bold;
+    font-size: 14px;
+    line-height: 16px;
+    color: #004E9C;
+}
+
+.calculator__button.calculator__button-active .calculator__button-val{
+    font-weight: bold;
+    font-size: 10px;
+    line-height: 12px;
+    color: #004E9C;
+}
+
+.calculator__input{
+    font-size: 14px;
+    margin: 0;
+    padding: 0 28px;
+    color: #202020;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.calculator__input input{
+    width: 100%;
+    margin: 0;
+    border: none;
+    height: 48px;
+    padding: 0 12px;
+}
+
+.calculator__text__error{
+    font-size: 12px;
+    margin-top: 5px;
+    color: #e94c4c;
+    display: none;
+}
+
+.calculator__text__error.error{
+    display: block;
+}
+
+.calculator__input.error input{
+    border: solid 1px #e94c4c;
+}
+
+.calculator__summ{
+    margin: 24px 40px 18px 51px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.calculator__summ-price{
+    font-size: 48px;
+    line-height: 56px;
+    font-weight: bold;
+    color: #004e9c;
+}
+
+.calculator__summ-text{
+    font-size: 18px;
+    line-height: 21px;
+    margin-left: 14px;
+    color: #004E9C;;
+}
+
+.calculator__summ-currency{
+    font-size: 32px;
+}*/
+.form .g-col_s-100.custom{
+    padding-bottom: 30px;
+}
+.custdiv .v-select__selection--comma{
+    font-family: 'Inter', sans-serif;
+    margin: 21px 0px 0px 10px;
+    font-weight: 400;
+    font-size: 1.125rem;
+}
+
+#serv-calc-app .form-select fieldset {
+    border: 1px solid #C4C4C4;
+    border-radius: 8px;
+}

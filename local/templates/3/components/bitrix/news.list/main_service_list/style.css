@@ -1,0 +1,74 @@
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>    SERVICE BLOCK START*/
+
+.services{
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	width: 100%;
+}
+
+.services__element__link{
+	overflow: hidden;
+	position: relative;
+	height: 210px;
+	width: 20%;
+	margin: 20px 20px;
+	color: #000;
+	border-bottom: solid 6px #E30613;
+	background: linear-gradient(180deg, #FFFFFF 0%, #DBD9D9 100%);
+	filter: drop-shadow(5px 4px 17px rgba(0, 0, 0, 0.17));
+}
+
+@media (max-width: 1400px) {
+	.services__element__link{
+		width: 45%;
+	}
+}
+
+@media (max-width: 1000px) {
+	.services__element__link{
+		width: 40%;
+	}
+}
+
+@media (max-width: 700px) {
+	.services__element__link{
+		width: 100%;
+	}
+}
+
+.services__element-title{
+	font-weight: bold;
+	text-decoration: underline;
+	text-transform: uppercase;
+	margin: 23px 28px 10px 28px;
+	width: auto;
+	min-height: 55px;
+	display: flex;
+	align-items: flex-end;
+	font-style: normal;
+	font-size: 24px;
+	line-height: 28px;
+	color: #004E9C;
+}
+
+.services__element-text{
+	text-transform: none;
+	margin: 0 28px;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 14px;
+	line-height: 16px;
+	color: #000000;
+}
+
+.services__element_bgimg {
+	position: absolute;
+	width: 100%;
+	height: auto;
+	top: 0;
+	z-index: -1;
+
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>    SERVICE BLOCK END*/

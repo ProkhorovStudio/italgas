@@ -1,0 +1,111 @@
+/*
+.block-company-line{
+    display: flex;
+    flex-direction: column;
+    background-image: url(img/vectorpaint.svg);
+    background-repeat: no-repeat;
+    background-position: center top;
+    padding-top: 47px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.block-company-line__row{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    min-height: 110px;
+    background-image: url(img/vectrline.svg);
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: 10px 100%;
+}
+
+
+.block-company-line__col{
+    !*width: 16%;*!
+    text-align: center;
+}
+
+@media screen and (max-width: 1000px) {
+    .block-company-line{
+        background-image: none;
+    }
+    .block-company-line__row{
+        background-image: none;
+    }
+}
+
+@media screen and (min-width: 1000px) {
+
+    .block-company-line__row:nth-child(2n){
+        justify-content: flex-end;
+    }
+
+    .block-company-line__row:nth-child(2n) .block-company-line__year{
+        order: 1;
+    }
+
+    .block-company-line__row:nth-child(2n) .block-company-line__text{
+        order: 2;
+        text-align: left;
+    }
+
+    .block-company-line__row:nth-child(2n) .block-company-line__image{
+        order: 3;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .block-company-line__text{
+        font-size: .85rem;
+        line-height: 1.4;
+        font-weight: 400;
+    }
+    .block-company-line__row{
+        flex-direction: column-reverse;
+        align-items: center;
+        margin-bottom: 40px;
+    }
+    .block-company-line__year{
+        flex-basis: auto!important;
+        margin-bottom: 10px;
+    }
+    .block-company-line__text{
+        flex-basis: auto!important;
+        text-align: center!important;
+        margin-bottom: 10px;
+    }
+
+}
+
+.block-company-line__year{
+    font-weight: bold;
+}
+
+.block-company-line__image img{
+    padding: 0;
+}
+
+
+.block-company-line__image{
+    order: 1;
+    display: flex;
+    align-items: flex-start;
+    width: 130px;
+    justify-content: center;
+}
+
+
+
+.block-company-line__text{
+    flex-basis: 230px;
+    order: 2;
+    text-align: right;
+}
+
+.block-company-line__year{
+    flex-basis: 100px;
+    order: 3;
+}
+*/

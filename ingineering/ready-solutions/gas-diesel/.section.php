@@ -1,0 +1,6 @@
+<?
+$sSectionName = "Газодизель";
+$arDirProperties = Array(
+
+);
+?>

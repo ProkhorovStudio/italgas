@@ -1,0 +1,32 @@
+<?
+$aMenuLinks = Array(
+	Array(
+		"Двухнедельный",
+		"/standart-block/",
+		Array(), 
+		Array(), 
+		"" 
+	),
+    Array(
+        "Недельный",
+        "/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Двухдневный",
+        "/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Бесплатный",
+        "/",
+        Array(),
+        Array(),
+        ""
+    ),
+);
+?>

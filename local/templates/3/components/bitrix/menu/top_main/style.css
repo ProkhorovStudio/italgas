@@ -1,0 +1,54 @@
+.top-menu{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+
+.top-menu ul{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 0;
+    padding-left: 0;
+}
+
+.top-menu ul li a{
+    text-transform: uppercase;
+}
+
+.top-menu a:hover{
+    text-decoration-line: underline;
+}
+
+.top-menu ul li{
+    list-style-type: none;
+    padding-right: 15px;
+}
+
+@media (max-width: 1000px) {
+    .top-menu ul li a{
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .top-menu ul li a{
+        font-size: 10px;
+    }
+    .top-menu ul{
+        justify-content: center;
+    }
+    .top-menu ul li{
+        padding-right: 10px;
+    }
+}
+
+@media (max-width: 360px) {
+
+    /*.top-menu ul li{*/
+        /*padding-right: 10px;*/
+        /*width: 100%;*/
+        /*text-align: center;*/
+        /*margin: 5px;*/
+    /*}*/
+}

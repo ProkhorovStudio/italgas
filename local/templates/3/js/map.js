@@ -1,4 +1,4 @@
-$(document).ready(function () {
+/* $(document).ready(function () {
  ymaps.ready(init);
 });
 	function init() {
@@ -45,4 +45,4 @@ $(document).ready(function () {
 			.add(placemark)
 			.add(placemark2);
 	}
-
+*/

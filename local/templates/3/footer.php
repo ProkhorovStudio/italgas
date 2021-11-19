@@ -110,7 +110,12 @@ use Bitrix\Main\Localization\Loc;
                             <div class="g-col g-col_d-full m-hidden">
                                 <div class="footer__contacts">
                                     <div class="footer__adress">
-                                        Московская область, Долгопрудный, Лихачевский пр., д. 33, корп. 1
+                                        <? $APPLICATION->IncludeComponent("bitrix:main.include", ".default", array(
+                                            "AREA_FILE_SHOW" => "file",
+                                            "PATH" => "/includes/footer_adress.php",
+                                            "EDIT_TEMPLATE" => ""
+                                        ), false
+                                        ); ?>
                                     </div>
                                     <div class="footer__tel">
                                         <a href="mailto:info@italgas.ru" class="footer__link">info@italgas.ru</a>

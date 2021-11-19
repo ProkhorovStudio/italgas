@@ -222,7 +222,7 @@ var gMapInit = {
         _this.geoObjects = [];
         for (var i = 0, l = _this.pins.length; i < l; i++) {
             var pointData = _this.pins[i];
-            console.log(pointData);
+            //console.log(pointData);
             if (pointData.props.logo) {
                 var geoObject = new ymaps.Placemark([pointData[0], pointData[1]],
                     pointData.props,

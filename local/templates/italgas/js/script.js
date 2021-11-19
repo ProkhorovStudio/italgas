@@ -247,7 +247,7 @@ $(document).ready(function () {
 		var $this = $(this);
 		var popup = $this.attr('data-link');
 		$('.js-popup[data-popup="' + popup + '"]').fadeIn();
-		$('html').addClass("is-fixed");z
+		$('html').addClass("is-fixed");
 	});
 	$('.js-close-popup').on('click', function () {
 		$('.js-popup').fadeOut();
@@ -267,7 +267,7 @@ $(document).ready(function () {
 		$('.js-tabs-documentation').find('.js-tabs-link')[0].click();
 	if ($('.js-tabs-gas').find('.js-tabs-link').length)
 		$('.js-tabs-gas').find('.js-tabs-link')[0].click();
-	
+
 	AOS.init({
 		once: true,
 		offset: 200,

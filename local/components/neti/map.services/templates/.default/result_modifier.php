@@ -44,9 +44,11 @@ foreach ($arResult['ITEMS'] as $key => &$value) {
             'phone_for_messaging' => $value["DISPLAY_PROPERTIES"]["PHONE_FOR_MESSAGING"]["VALUE"],
             'phone_for_messaging_format_link' => $value["DISPLAY_PROPERTIES"]["PHONE_FOR_MESSAGING"]["FORMAT_LINK"],
             'telegram_for_messaging' => $value["DISPLAY_PROPERTIES"]["TELEGRAM_FOR_MESSAGING"]["VALUE"],
-            'logo' => ($value["PROPERTIES"]["LOGO_TYPE"]["VALUE"] ? true : false)
         )
     );
+    if ($value["PROPERTIES"]["LOGO_TYPE"]["VALUE"]){
+        $pin['props']['logo'] = 'Y';
+    }
     if ($value['PROPERTIES']['NOT_SHOW_DETAIL_LINK']['VALUE'] !== 'Y'){
         $pin['props']['detail_page'] = $value['DETAIL_PAGE_URL'];
     }

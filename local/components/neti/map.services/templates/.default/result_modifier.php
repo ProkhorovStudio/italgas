@@ -30,7 +30,6 @@ foreach ($arResult['ITEMS'] as $key => &$value) {
     if (!empty($value["PROPERTIES"]["PHONE_FOR_MESSAGING"]["VALUE"])) {
         $value["PROPERTIES"]["PHONE_FOR_MESSAGING"]['FORMAT_LINK'] = preg_replace('/[^0-9]/', '', $value["PROPERTIES"]["PHONE_FOR_MESSAGING"]["VALUE"]);
     }
-
     $pin = array(
         $lat,
         $lng,
@@ -44,7 +43,8 @@ foreach ($arResult['ITEMS'] as $key => &$value) {
 			'telegram_name' => $value['PROPERTIES']['TELEGRAM_NAME']['VALUE'],
             'phone_for_messaging' => $value["DISPLAY_PROPERTIES"]["PHONE_FOR_MESSAGING"]["VALUE"],
             'phone_for_messaging_format_link' => $value["DISPLAY_PROPERTIES"]["PHONE_FOR_MESSAGING"]["FORMAT_LINK"],
-            'telegram_for_messaging' => $value["DISPLAY_PROPERTIES"]["TELEGRAM_FOR_MESSAGING"]["VALUE"]
+            'telegram_for_messaging' => $value["DISPLAY_PROPERTIES"]["TELEGRAM_FOR_MESSAGING"]["VALUE"],
+            'logo' => ($value["PROPERTIES"]["LOGO_TYPE"]["VALUE"] ? true : false)
         )
     );
     if ($value['PROPERTIES']['NOT_SHOW_DETAIL_LINK']['VALUE'] !== 'Y'){

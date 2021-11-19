@@ -5,7 +5,8 @@ use Bitrix\Main\Page\Asset;
 use Bitrix\Main\Loader;
 use \Bitrix\Main\Data\Cache;
 use Bitrix\Main\Type\DateTime;
-use Bitrix\Main\Context;
+use Bitrix\Main\Context,
+    Bitrix\Main\Localization\Loc;
 
 class LearnCalendar extends \CBitrixComponent{
 
@@ -56,6 +57,7 @@ class LearnCalendar extends \CBitrixComponent{
         }
 
         $elements = $this->createCalendar($obCurrentDateTime);
+        $this->arResult["ELEMENTS"] = $elements;
 
         //Горизонтальный календарь
         $arMonth = $this->createCalendarMonth($obCurrentDateTime);
@@ -152,12 +154,12 @@ class LearnCalendar extends \CBitrixComponent{
 
         $prev = [
             'date' => $periodStart->format("d.m.Y"),
-            'name' => CIBlockFormatProperties::DateFormat("F", $periodStart->getTimestamp())
+            'name' => CIBlockFormatProperties::DateFormat("f", $periodStart->getTimestamp())
         ];
 
         $next = [
             'date' => $periodEnd->format("d.m.Y"),
-            'name' => CIBlockFormatProperties::DateFormat("F", $periodEnd->getTimestamp())
+            'name' => CIBlockFormatProperties::DateFormat("f", $periodEnd->getTimestamp())
         ];
 
         return ['prev' => $prev, 'next' => $next];
@@ -338,7 +340,8 @@ class LearnCalendar extends \CBitrixComponent{
         $dateStart = $period['start']->format("Y-m-d");
         $dateEnd = $period['end']->format("Y-m-d");
 
-        $arSelect = Array(
+
+        $arSelect = [
             "NAME",
             "ID",
             "PROPERTY_COURS.PROPERTY_SHORT_NAME",
@@ -346,16 +349,19 @@ class LearnCalendar extends \CBitrixComponent{
             "PROPERTY_DATE",
             "PROPERTY_COURS.NAME",
             "PROPERTY_COURS.ID",
+            "PROPERTY_COURS.PREVIEW_TEXT",
             "PROPERTY_COURS.PROPERTY_DAY_COUNT",
             "PROPERTY_COURS.PROPERTY_COLOR",
-        );
+            "PROPERTY_TEACHER.PREVIEW_PICTURE",
+            "PROPERTY_TEACHER.PREVIEW_TEXT",
+        ];
         $filter = [
             'IBLOCK_ID' => $this->arParams["IBLOCKS"],
             "ACTIVE"=>"Y",
             "><PROPERTY_DATE" => [$dateStart, $dateEnd],
         ];
 
-        $res = CIBlockElement::GetList(Array('PROPERTY_DATE' => 'ASC'), $filter, false, false, $arSelect);
+        $res = CIBlockElement::GetList(['PROPERTY_DATE' => 'ASC'], $filter, false, false, $arSelect);
 
         $elements = [];
 

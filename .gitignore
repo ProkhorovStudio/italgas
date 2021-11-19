@@ -8,6 +8,7 @@
 /composer.phar
 /composer.lock
 /.idea/*
+.vscode
 /.htaccess
 *.log
 *.sql
@@ -22,8 +23,6 @@
 *.swp
 *.swo
 *.DS_Store
-
 /.cache
 /*.htaccess
 /.htaccess*
-

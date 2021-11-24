@@ -203,6 +203,10 @@ class MapServices extends \CBitrixComponent implements Controllerable
                 )
             );
 
+            if ($value["PROPERTIES"]["LOGO_TYPE"]["VALUE"]){
+                $pin['props']['logo'] = 'Y';
+            }
+
             if ($value['PROPERTIES']['NOT_SHOW_DETAIL_LINK']['VALUE'] !== 'Y'){
                 $pin['props']['detail_page'] = $value['DETAIL_PAGE_URL'];
             }

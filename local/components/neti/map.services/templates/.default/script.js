@@ -222,20 +222,36 @@ var gMapInit = {
         _this.geoObjects = [];
         for (var i = 0, l = _this.pins.length; i < l; i++) {
             var pointData = _this.pins[i];
-            var geoObject = new ymaps.Placemark([pointData[0], pointData[1]],
-                pointData.props,
-                {
-                    balloonShadow: false,
-                    balloonLayout: _this.MyBalloonLayout,
-                    balloonContentLayout: _this.MyBalloonContentLayout,
-                    balloonPanelMaxMapArea: 0,
-                    iconLayout: 'default#image',
-                    iconImageHref: _this.iconImageHref,
-                    iconImageSize: [32, 45],
-                    iconImageOffset: [-16, -45],
-                    hideIconOnBalloonOpen: false,
-                    balloonOffset: [16, -20],
-                });
+            //console.log(pointData);
+            if (pointData.props.logo) {
+                var geoObject = new ymaps.Placemark([pointData[0], pointData[1]],
+                    pointData.props,
+                    {
+                        balloonShadow: false,
+                        balloonLayout: _this.MyBalloonLayout,
+                        balloonContentLayout: _this.MyBalloonContentLayout,
+                        balloonPanelMaxMapArea: 0,
+                        iconLayout: 'default#image',
+                        iconImageHref: _this.iconImageHref,
+                        iconImageSize: [32, 45],
+                        iconImageOffset: [-16, -45],
+                        hideIconOnBalloonOpen: false,
+                        balloonOffset: [16, -20],
+                    });
+            } else {
+                var geoObject = new ymaps.Placemark([pointData[0], pointData[1]],
+                    pointData.props,
+                    {
+                        balloonShadow: false,
+                        balloonLayout: _this.MyBalloonLayout,
+                        balloonContentLayout: _this.MyBalloonContentLayout,
+                        balloonPanelMaxMapArea: 0,
+                        preset: 'islands#dotIcon',
+                        iconColor: '#0562d0',
+                        hideIconOnBalloonOpen: false,
+                        balloonOffset: [16, -20],
+                    });
+            }
 
             var setMapData = function(props) {
                 var html = _this.balloonContentLayout;

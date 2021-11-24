@@ -12,13 +12,12 @@ use Bitrix\Main\Localization\Loc;
     <title><?$APPLICATION->ShowTitle()?></title>
 
 
-	<link rel="icon" href="/local/templates/3/img/favicon.ico" />
+	<?/*<link rel="icon" href="/local/templates/3/img/favicon.ico" />
 	<link rel="apple-touch-icon" href="/local/templates/3/img/favicons/apple-touch-icon.png" />
 	<link rel="apple-touch-icon" href="/local/templates/3/img/favicons/apple-touch-icon-76x76.png" sizes="76x76" />
 	<link rel="apple-touch-icon" href="/local/templates/3/img/favicons/apple-touch-icon-120x120.png" sizes="120x120" />
 	<link rel="apple-touch-icon" href="/local/templates/3/img/favicons/apple-touch-icon-152x152.png" sizes="152x152" />
-
-
+*/?>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -311,7 +310,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <ul class="menu">
                         <li class="menu__item">
                             <div class="connects">
-                                <a href="tel:74952150739" class="connects__phone">+7 (495) 215-07-39</a>
+                                <?
+                                $phone = file_get_contents($_SERVER['DOCUMENT_ROOT'].'/includes/header_phone.php');
+                                $phone = preg_replace('/[\(\ \)\+-]+/m', '',$phone);
+                                ?>
+                                <a href="tel:<?=$phone?>" class="connects__phone">
+                                    <? $APPLICATION->IncludeFile(
+                                        SITE_DIR . "includes/header_phone.php",
+                                        array(),
+                                        array("MODE" => "text")
+                                    ); ?>
+                                </a>
                                 <a href="https://t.me/ITALGAS_Moscow" class="connects__icon connects__icon_telegram">
                                     <svg>
                                         <use xlink:href="#icon-telegram"></use>

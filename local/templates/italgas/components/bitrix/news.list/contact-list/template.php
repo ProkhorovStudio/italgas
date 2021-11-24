@@ -26,7 +26,7 @@ foreach ($arResult["ITEMS"] as $arItem):
 
     <div class="g-col g-col_50 g-col_m-100">
         <div class="contact" data-aos="fade-up" data-aos-easing="ease-in"
-             <? if ($i != 0) { ?>data-aos-delay="<?= $delay = $delay + 400; ?>"<? } ?>>
+             <? if (false && $i != 0) { ?>data-aos-delay="<?= $delay = $delay + 400; ?>"<? } ?>>
             <div class="contact__title"><?= $arItem["NAME"]; ?></div>
             <p><?= $arItem["PROPERTIES"]["ADDRESS"]["VALUE"]; ?></p>
             <p>

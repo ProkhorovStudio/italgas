@@ -6,8 +6,8 @@
             <div class="page-group">
                 <div class="g-row g-row_wrap g-row_between g-row_middle <?if(!empty($item["PARAMS"]["revers"])){?>g-row_reverse<? } ?>">
                     <div class="g-col g-col_45 g-col_t-50 g-col_m-100">
-                        <div class="page-group__image" data-aos="<?=$item["PARAMS"]["img_data_aos"]?>" data-aos-duration="1200" data-aos-delay="500"
-                             data-aos-easing="ease">
+                        <div class="page-group__image" <?/*data-aos="<?=$item["PARAMS"]["img_data_aos"]?>" data-aos-duration="1200" data-aos-delay="500"
+                             data-aos-easing="ease"*/?>>
                             <img src="<?=SITE_TEMPLATE_PATH?><?=$item["PARAMS"]["img"]?>" alt="main">
                         </div>
                     </div>

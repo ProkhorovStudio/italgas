@@ -26,4 +26,9 @@
 
 /.cache
 /*.htaccess
+<<<<<<< .merge_file_7f9Fdg
 /.htaccess*
+=======
+/.htaccess*
+
+>>>>>>> .merge_file_w95Zjg

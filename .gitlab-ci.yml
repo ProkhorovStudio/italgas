@@ -4,7 +4,7 @@ release-site-deploy:
   tags:
     - release
   script:
-    - ssh bitrix@italgas.ru "cd /home/bitrix/ext_www/release.italgas.ru && git pull origin release-1.0 && exit"
+    - ssh italgas@italgas.beget.tech "cd /home/i/italgas/release.italgas.ru/public_html && git pull origin release-1.0 && exit"
   only:
     - release-1.0
 
@@ -14,6 +14,6 @@ master-site-deploy:
   tags:
     - production
   script:
-    - ssh bitrix@italgas.ru "cd /home/bitrix/ext_www/italgas.ru && git pull origin master && exit"
+    - ssh italgas@italgas.beget.tech "cd /home/i/italgas/italgas.ru/public_html && git pull origin master && exit"
   only:
     - master

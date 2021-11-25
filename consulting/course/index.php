@@ -21,8 +21,7 @@ if ($APPLICATION->GetCurPage() == '/consulting/course/') {
 	);
 }
 ?>
-
-            <? $APPLICATION->IncludeComponent(
+<? $APPLICATION->IncludeComponent(
 	"bitrix:news", 
 	"course", 
 	array(
@@ -63,7 +62,7 @@ if ($APPLICATION->GetCurPage() == '/consulting/course/') {
 		"DISPLAY_PREVIEW_TEXT" => "N",
 		"DISPLAY_TOP_PAGER" => "N",
 		"HIDE_LINK_WHEN_NO_DETAIL" => "N",
-		"IBLOCK_ID" => "14",
+		"IBLOCK_ID" => IB_COURSES_ID,
 		"IBLOCK_TYPE" => "info",
 		"INCLUDE_IBLOCK_INTO_CHAIN" => "N",
 		"LIST_ACTIVE_DATE_FORMAT" => "d.m.Y",

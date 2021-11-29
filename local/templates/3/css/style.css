@@ -5139,4 +5139,39 @@ p:not(:last-child) {
          white-space: nowrap;
        }
 
+
+  .glue-img.content {
+    width: 100%;
+    max-width: none;
+    padding: 0 0;
+  }
+
+  .glue-img.content .page-group__content{
+    margin: auto;
+  }
+
+  @media(max-width: 1580px) {
+    .glue-img.content .page-group__content{
+      padding: 0 20px;
+    }
+  }
+
+  @media(max-width: 768px) {
+    .glue-img.content .page-group__content {
+      margin: 0;
+    }
+  }
+@media(min-width: 1200px) {
+  .glue-img .g-col_45 {
+    width: 55%;
+    min-width: 45%;
+  }
+
+  .glue-img .g-col_50 {
+    width: 44%;
+    min-width: 45%;
+  }
+}
+
+
 /*# sourceMappingURL=style.css.map */

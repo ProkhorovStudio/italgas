@@ -1,20 +1,10 @@
-<? if (!defined("B_PROLOG_INCLUDED") || B_PROLOG_INCLUDED !== true) die();
-/** @var array $arParams */
-/** @var array $arResult */
-/** @global CMain $APPLICATION */
-/** @global CUser $USER */
-/** @global CDatabase $DB */
-/** @var CBitrixComponentTemplate $this */
-/** @var string $templateName */
-/** @var string $templateFile */
-/** @var string $templateFolder */
-/** @var string $componentPath */
-/** @var CBitrixComponent $component */
+<?php
+if (!defined("B_PROLOG_INCLUDED") || B_PROLOG_INCLUDED !== true) die();
 $this->setFrameMode(true);
 ?>
 <div class="ptb-xxl bg-grey">
     <div class="content">
-        <h2 class="mb-m">Актуальные курсы</h2>
+        <h2 class="mb-m"><?= \Bitrix\Main\Localization\Loc::getMessage('COURSES_TITLE') ?></h2>
         <div class="scroll-block pb-x">
             <div class="g-row">
                 <? $APPLICATION->IncludeComponent(
@@ -191,84 +181,6 @@ $this->setFrameMode(true);
                 "PATH" => "/includes/calendar/index_calendar_bottom.php"
             )
         ); ?>
-    </div>
-</div>
-<div class="popup js-popup" data-popup="event1">
-    <div class="popup__wrapper">
-        <div class="popup__scroll">
-            <div class="popup-bg js-popup-bg"></div>
-            <div class="popup__content popup__content_small">
-                <div class="popup-close js-close-popup">
-                    <svg>
-                        <use xlink:href="#icon-close"></use>
-                    </svg>
-                </div>
-                <div class = "js-popup-data--ajax">
-                <?
-                $request = Bitrix\Main\Context::getCurrent()->getRequest();
-                if ($request->isAjaxRequest() && $request->get('ajax') == 'Y') {
-                    $APPLICATION->RestartBuffer();
-                    $APPLICATION->IncludeComponent("neti:popup.course", "", array(
-                            "DISPLAY_DATE" => "Y",
-                            "DISPLAY_NAME" => "Y",
-                            "DISPLAY_PICTURE" => "Y",
-                            "DISPLAY_PREVIEW_TEXT" => "Y",
-                            "USE_SHARE" => "Y",
-                            "SHARE_HIDE" => "N",
-                            "SHARE_TEMPLATE" => "",
-                            "SHARE_HANDLERS" => array("delicious"),
-                            "SHARE_SHORTEN_URL_LOGIN" => "",
-                            "SHARE_SHORTEN_URL_KEY" => "",
-                            "AJAX_MODE" => "Y",
-                            "IBLOCK_TYPE" => "info",
-                            "IBLOCK_ID" => 14,
-                            "ELEMENT_ID" => $request->get('courseID'),
-                            "ELEMENT_CODE" => "",
-                            "CHECK_DATES" => "Y",
-                            "FIELD_CODE" => array("ID"),
-                            "PROPERTY_CODE" => array("TEACHERS"),
-                            "IBLOCK_URL" => "",
-                            "DETAIL_URL" => "#SITE_DIR#/consulting/course/#ELEMENT_ID#/",
-                            "SET_TITLE" => "Y",
-                            "SET_CANONICAL_URL" => "Y",
-                            "SET_BROWSER_TITLE" => "Y",
-                            "BROWSER_TITLE" => "-",
-                            "SET_META_KEYWORDS" => "Y",
-                            "META_KEYWORDS" => "-",
-                            "SET_META_DESCRIPTION" => "Y",
-                            "META_DESCRIPTION" => "-",
-                            "SET_STATUS_404" => "Y",
-                            "SET_LAST_MODIFIED" => "Y",
-                            "INCLUDE_IBLOCK_INTO_CHAIN" => "Y",
-                            "ADD_SECTIONS_CHAIN" => "Y",
-                            "ADD_ELEMENT_CHAIN" => "N",
-                            "ACTIVE_DATE_FORMAT" => "d.m.Y",
-                            "USE_PERMISSIONS" => "Y",
-                            "GROUP_PERMISSIONS" => array("1"),
-                            "CACHE_TYPE" => "A",
-                            "CACHE_TIME" => "3600",
-                            "CACHE_GROUPS" => "Y",
-                            "DISPLAY_TOP_PAGER" => "Y",
-                            "DISPLAY_BOTTOM_PAGER" => "Y",
-                            "PAGER_TITLE" => "Страница",
-                            "PAGER_TEMPLATE" => "",
-                            "PAGER_SHOW_ALL" => "Y",
-                            "PAGER_BASE_LINK_ENABLE" => "Y",
-                            "SHOW_404" => "Y",
-                            "MESSAGE_404" => "",
-                            "STRICT_SECTION_CHECK" => "Y",
-                            "PAGER_BASE_LINK" => "",
-                            "PAGER_PARAMS_NAME" => "arrPager",
-                            "AJAX_OPTION_JUMP" => "N",
-                            "AJAX_OPTION_STYLE" => "Y",
-                            "AJAX_OPTION_HISTORY" => "N"
-                        )
-                    );
-                    die();
-                }?>
-                </div>
-            </div>
-        </div>
     </div>
 </div>
 <br>

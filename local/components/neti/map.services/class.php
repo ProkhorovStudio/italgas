@@ -208,6 +208,10 @@ class MapServices extends \CBitrixComponent implements Controllerable
                 )
             );
 
+            if ($value["PROPERTIES"]["LOGO_TYPE"]["VALUE"]){
+                $pin['props']['logo'] = 'Y';
+            }
+
             $types = array();
             $res = CIBlockElement::GetProperty($value['IBLOCK_ID'], $value['ID'], "sort", "asc", array("CODE" => "TYPE"));
             while ($ob = $res->Fetch()) {

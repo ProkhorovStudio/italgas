@@ -1,4 +1,17 @@
 <?php
+
+// includes area
+$files = [
+    'constants.php', // константы
+    'functions.php', // функции
+    // 'events.php', // события
+    // 'seo.php', // ниструменты SEO
+];
+$incDir = __DIR__ . '/include/';
+foreach ($files as $file) {
+    if (file_exists($incDir . $file)) require_once($incDir . $file);
+}
+
 //Регистрация JS плагинов
 require_once $_SERVER['DOCUMENT_ROOT'] .'/local/php_interface/extension/regext.php';
 

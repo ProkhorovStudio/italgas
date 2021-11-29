@@ -23,6 +23,7 @@
 *.swp
 *.swo
 *.DS_Store
+
 /.cache
 /*.htaccess
 /.htaccess*

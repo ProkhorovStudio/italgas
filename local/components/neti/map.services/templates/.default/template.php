@@ -19,79 +19,81 @@ use Bitrix\Main\Localization\Loc;
 <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-beta.1/dist/js/select2.min.js"></script>
 <? ob_start(); ?>
 <div class="placemark__wrapper">
-    <div class="placemark__header">
         <button class="placemark__balloon-close js-map-balloon-close">
             <svg>
                 <use xlink:href="#icon-close"></use>
             </svg>
         </button>
-    </div>
-    <h3 class="placemark__title">$[properties.name]</h3>
     <div class="placemark__content">
-        [if properties.address]
-        <div class="placemark__row">
-            <svg width="18" height="18">
-                <use xlink:href="<?= SITE_TEMPLATE_PATH ?>/img/sprite.svg#place"></use>
-            </svg>
-            <div class="placemark__item">
-                <span class="placemark__text">$[properties.address]</span></div>
+        <div class="img_wrap [if properties.image]fullimage[endif]">
+            <img src="$[properties.image]" class="placemarker_image">
         </div>
-        [endif]
-        [if properties.phone]
-        <div class="placemark__row">
-            <svg width="18" height="18">
-                <use xlink:href="<?= SITE_TEMPLATE_PATH ?>/img/sprite.svg#phone"></use>
-            </svg>
-            <div class="placemark__item"><span class="placemark__text">$[properties.phone]</span></div>
-        </div>
-        [endif]
-        [if properties.phone_for_messaging_format_link]
-        [if properties.telegram_for_messaging]
-        <div class="placemark__row">
-            <div class="messaging_wrapper" >
-                <div class="messaging_icon_wrapper" >
-                    <a href="viber://chat?number=$[properties.phone_for_messaging_format_link]">
-                        <img width="18" src="<?= SITE_TEMPLATE_PATH ?>/images/icon-viber.png" height="18">
-                    </a>
-                    <a href="tg://resolve?domain=$[properties.telegram_for_messaging]">
-                        <img width="18" src="<?= SITE_TEMPLATE_PATH ?>/images/icon-telegram.png" height="18">
-                    </a>
-                    <a href="https://wa.me/$[properties.phone_for_messaging_format_link]">
-                        <img width="18" src="<?= SITE_TEMPLATE_PATH ?>/images/icon-whatsapp.png" height="18">
-                    </a>
-
+        <div class="cnt_wrap">
+            <div class="placemark__title_new">$[properties.name]</div>
+            [if properties.type_text]
+                <div class="types">
+                    $[properties.type_text]
                 </div>
-                <div class="messaging_text_wrapper">
-                    <div class="messaging_number" >
-                        <span >$[properties.phone_for_messaging]</span>
-                    </div>
-                    <div class="messaging_text" >
-                        <span >(только сообщения)</span>
-                    </div>
+            [endif]
+            [if properties.address]
+            <div class="placemark__row adress_row">
+                 <div class="placemark__item">
+                    <span class="placemark__text">$[properties.address]</span></div>
+            </div>
+            [endif]
+            [if properties.phone]
+            <div class="placemark__row phone_row">
+                <div class="placemark__item"><a class="placemark__text" href="tel:$[properties.phone_link]">$[properties.phone]</a></div>
+            </div>
+            [endif]
+            [if properties.phone_for_messaging_format_link]
+            [if properties.telegram_for_messaging]
+            <div class="placemark__row">
+                <div class="messaging_wrapper" >
+                    <div class="messaging_icon_wrapper" >
+                        <a href="viber://chat?number=$[properties.phone_for_messaging_format_link]">
+                            <img width="18" src="<?= SITE_TEMPLATE_PATH ?>/images/icon-viber.png" height="18">
+                        </a>
+                        <a href="tg://resolve?domain=$[properties.telegram_for_messaging]">
+                            <img width="18" src="<?= SITE_TEMPLATE_PATH ?>/images/icon-telegram.png" height="18">
+                        </a>
+                        <a href="https://wa.me/$[properties.phone_for_messaging_format_link]">
+                            <img width="18" src="<?= SITE_TEMPLATE_PATH ?>/images/icon-whatsapp.png" height="18">
+                        </a>
 
+                    </div>
+                    <div class="messaging_text_wrapper">
+                        <div class="messaging_number" >
+                            <span >$[properties.phone_for_messaging]</span>
+                        </div>
+                        <div class="messaging_text" >
+                            <span >(только сообщения)</span>
+                        </div>
+
+                    </div>
                 </div>
             </div>
-        </div>
-        [endif]
-        [endif]
-        [if properties.telegram]
-        <div class="placemark__row">
-            <img width="18" src="<?= SITE_TEMPLATE_PATH ?>/images/icon-telegram.png" height="18">
-            <div class="placemark__item">
-				<span class="placemark__text">
-					<a class="addresses__tel" href="$[properties.telegram]">$[properties.telegram_name]</a>
-				</span>
+            [endif]
+            [endif]
+            [if properties.telegram]
+            <div class="placemark__row">
+                <img width="18" src="<?= SITE_TEMPLATE_PATH ?>/images/icon-telegram.png" height="18">
+                <div class="placemark__item">
+                    <span class="placemark__text">
+                        <a class="addresses__tel" href="$[properties.telegram]">$[properties.telegram_name]</a>
+                    </span>
+                </div>
             </div>
+            [endif]
+            [if properties.mode]
+            <div class="placemark__row">
+                <svg width="18" height="18">
+                    <use xlink:href="<?= SITE_TEMPLATE_PATH ?>/img/sprite.svg#time"></use>
+                </svg>
+                <div class="placemark__item"><span class="placemark__text">$[properties.mode]</span></div>
+            </div>
+            [endif]
         </div>
-        [endif]
-        [if properties.mode]
-        <div class="placemark__row">
-            <svg width="18" height="18">
-                <use xlink:href="<?= SITE_TEMPLATE_PATH ?>/img/sprite.svg#time"></use>
-            </svg>
-            <div class="placemark__item"><span class="placemark__text">$[properties.mode]</span></div>
-        </div>
-        [endif]
     </div>
     <?/*[if properties.detail_page]
     <div class="placemark__row">

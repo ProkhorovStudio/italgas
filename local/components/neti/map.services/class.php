@@ -170,6 +170,11 @@ class MapServices extends \CBitrixComponent implements Controllerable
 
     public function prepairItems($items)
     {
+        $imgType = array(
+            3 => CFile::GetPath(COption::GetOptionString( "askaron.settings", "UF_FILE_3")),
+            4 => CFile::GetPath(COption::GetOptionString( "askaron.settings", "UF_FILE_4")),
+            5 => CFile::GetPath(COption::GetOptionString( "askaron.settings", "UF_FILE_5")),
+        );
         $data = [];
         foreach ($items as $key => &$value) {
             if (empty($value['PROPERTIES']['YA_MAP']['VALUE']))
@@ -202,6 +207,33 @@ class MapServices extends \CBitrixComponent implements Controllerable
                     'telegram_for_messaging' => $value["DISPLAY_PROPERTIES"]["TELEGRAM_FOR_MESSAGING"]["VALUE"]
                 )
             );
+
+            $types = array();
+            $res = CIBlockElement::GetProperty($value['IBLOCK_ID'], $value['ID'], "sort", "asc", array("CODE" => "TYPE"));
+            while ($ob = $res->Fetch()) {
+                if (!$ob['VALUE']) continue;
+                $types[$ob['VALUE']] = $ob;
+            }
+            if ($types){
+                if ($types[4]) {
+                    $pin['props']['image'] = $imgType[4];
+                } else {
+                    foreach ($types as $key1 => $type) {
+                        $pin['props']['image'] = $imgType[$key1];
+                        break;
+                    }
+                }
+                $typeText = array();
+                foreach ($types as $key1 => $type) {
+                    $typeText[] = $type['VALUE_ENUM'];
+                }
+                $pin['props']['type_text'] = implode('<br>', $typeText);
+
+            }
+
+            if ($pin['props']['phone']){
+                $pin['props']['phone_link'] = preg_replace('/[ \-]/m','',str_replace('+7','8',$pin['props']['phone']));
+            }
 
             if ($value['PROPERTIES']['NOT_SHOW_DETAIL_LINK']['VALUE'] !== 'Y'){
                 $pin['props']['detail_page'] = $value['DETAIL_PAGE_URL'];

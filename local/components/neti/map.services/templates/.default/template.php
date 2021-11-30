@@ -42,8 +42,8 @@ use Bitrix\Main\Localization\Loc;
             </div>
             [endif]
             [if properties.phone]
-            <div class="placemark__row phone_row">
-                <div class="placemark__item"><a class="placemark__text" href="tel:$[properties.phone_link]">$[properties.phone]</a></div>
+            <div class="placemark__row _row">
+                <div class="placemark__item"><a class="placemark__text phone_link" href="tel:$[properties.phone_link]">$[properties.phone]</a></div>
             </div>
             [endif]
 

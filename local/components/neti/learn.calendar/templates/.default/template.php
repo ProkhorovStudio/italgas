@@ -172,8 +172,10 @@ $learnTypeClass = [
                 <div class="event__content">
                     <div class="event__author">{{ event.PROPERTY_TEACHER_PREVIEW_TEXT }}</div>
                     <div class="event__info">Ведущий курса</div>
+                    <div class="event__text">{{ event.PROPERTY_COURS_NAME }}</div>
                     <div class="event__title">{{ event.NAME }}</div>
-                    <div class="event__text">{{ event.PROPERTY_COURS_PREVIEW_TEXT }}</div>
+                    <div class="event__text" v-if="event.PREVIEW_TEXT != ''">{{ event.PREVIEW_TEXT }}</div>
+                    <div class="event__text" v-else>{{ event.PROPERTY_COURS_PREVIEW_TEXT }}</div>
                     <a :href="event.PROPERTY_COURS_DETAIL_PAGE_URL" class="button button_primary">Подробнее</a>
                 </div>
             </div>`

@@ -542,15 +542,18 @@
 
 .img_wrap {
     float: left;
-    max-width: 250px;
+width: 205px;
+
+text-align: center;
 }
 
 .cnt_wrap {
     float: left;
-    width: 300px;
+    width: 297px;
 }
 
 .img_wrap.fullimage {
+
 
 }
 

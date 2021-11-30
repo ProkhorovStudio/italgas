@@ -11,6 +11,8 @@
 /** @var string $componentPath */
 /** @var CBitrixComponent $component */
 
+
+
 $WeekNames = [
     1 => 'ПН.',
     2 => 'ВТ.',
@@ -28,19 +30,6 @@ $learnTypeClass = [
     1 => 'day'
 ];
 
-$durations = [
-    118 => 'week',
-    119 => 'week2',
-    120 => 'day2',
-    121 => 'day2',
-];
-
-$colors = [
-    118 => 'blue',
-    119 => 'red',
-    120 => 'orange',
-    121 => 'green',    
-];
 ?>
 <div id="calendar">
     <div class="mb-l calendar-top">
@@ -108,24 +97,19 @@ $colors = [
                             <?= $WeekNames[$key]; ?><br><?= $day['day'] ?>
                         </div>
                         <?php
-                        if (!isset($day['events'][118])) $day['events'][118] = [];
-                        if (!isset($day['events'][119])) $day['events'][119] = [];
-                        if (!isset($day['events'][120])) $day['events'][120] = [];
-                        if (!isset($day['events'][121])) $day['events'][121] = [];
-                        ksort($day['events']);
-
-                        foreach ($day['events'] as $itemKey => $itemValue) {
-                            $mass0 = explode(" ", $itemValue['element']['PROPERTY_DATE_VALUE']);
+                        foreach ($arResult['courses'] as $itemKey => $course) {
+                            $itemValue = $day['events'][$itemKey];
+                            $mass = explode(" ", $itemValue['element']['PROPERTY_DATE_VALUE']);
                         ?>
                         <div class="calendar__part">
                             <?php if ($itemValue) { ?>
-                                <?php if ($mass0[0] == $day['date']) { ?>
-                                    <div class="calendar__event calendar__event_<?= $durations[$itemKey] ?> calendar__event_<?= $colors[$itemKey] ?> js-calendar-event js-popup-link" data-link="event_info" data-courses="<?= $colors[$itemKey] ?>" v-on:click="getEventInfo(<?= $itemValue['element']['ID'] ?>)">
+                                <?php if ($mass[0] == $day['date']) { ?>
+                                    <div class="calendar__event calendar__event_<?= $course['durations'] ?> calendar__event_<?= $course['color'] ?> js-calendar-event js-popup-link" data-link="event_info" data-courses="<?= $course['color'] ?>" v-on:click="getEventInfo(<?= $itemValue['element']['ID'] ?>)">
                                         <?php if (!empty($itemValue['element']['PROPERTY_COURS_PROPERTY_SHORT_NAME_VALUE'])) { ?>
                                             <div class="calendar__name"><?= $itemValue['element']['PROPERTY_COURS_PROPERTY_SHORT_NAME_VALUE'] ?></div>
-                                            <div class="calendar__help"><?= $itemValue['element']['PROPERTY_COURS_NAME'] ?></div>
+                                            <div class="calendar__help"><?= $itemValue['element']['NAME'] ?></div>
                                         <?php } else { ?>
-                                            <div class="calendar__name"><?= $itemValue['element']['PROPERTY_COURS_NAME'] ?></div>
+                                            <div class="calendar__name"><?= $itemValue['element']['NAME'] ?></div>
                                         <?php } ?>
                                     </div>
                                 <?php } ?>

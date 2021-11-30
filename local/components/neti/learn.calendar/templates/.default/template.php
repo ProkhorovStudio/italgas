@@ -27,6 +27,20 @@ $learnTypeClass = [
     2 => 'two_day',
     1 => 'day'
 ];
+
+$durations = [
+    118 => 'week',
+    119 => 'week2',
+    120 => 'day2',
+    121 => 'day2',
+];
+
+$colors = [
+    118 => 'blue',
+    119 => 'red',
+    120 => 'orange',
+    121 => 'green',    
+];
 ?>
 <div id="calendar">
     <div class="mb-l calendar-top">
@@ -88,80 +102,36 @@ $learnTypeClass = [
     <div class="calendar__slider js-calendar-slider">
         <div class="js-calendar-wrapper calendar__wrapper">
             <? foreach ($arResult["CALENDAR"] as $weekDaysKey => $weekDays): ?>
-
                 <? foreach ($weekDays as $key => $day): ?>
                     <div class="calendar__col js-calendar-start" data-month='2'>
                         <div class="calendar__day">
                             <?= $WeekNames[$key]; ?><br><?= $day['day'] ?>
                         </div>
-                        <? $mass = explode(" ", $day['events'][118]['element']['PROPERTY_DATE_VALUE']); ?>
-                        <? $mass1 = explode(" ", $day['events'][119]['element']['PROPERTY_DATE_VALUE']); ?>
-                        <? $mass2 = explode(" ", $day['events'][120]['element']['PROPERTY_DATE_VALUE']); ?>
-                        <? $mass3 = explode(" ", $day['events'][121]['element']['PROPERTY_DATE_VALUE']); ?>
+                        <?php
+                        if (!isset($day['events'][118])) $day['events'][118] = [];
+                        if (!isset($day['events'][119])) $day['events'][119] = [];
+                        if (!isset($day['events'][120])) $day['events'][120] = [];
+                        if (!isset($day['events'][121])) $day['events'][121] = [];
+                        ksort($day['events']);
+
+                        foreach ($day['events'] as $itemKey => $itemValue) {
+                            $mass0 = explode(" ", $itemValue['element']['PROPERTY_DATE_VALUE']);
+                        ?>
                         <div class="calendar__part">
-                            <?if($day['events'][118]):?>
-                                <? if ($mass[0] == $day['date']): ?>
-                                    <div class="calendar__event calendar__event_week calendar__event_blue js-calendar-event js-popup-link"
-                                        data-link="event_info" data-courses="blue"
-                                        v-on:click="getEventInfo(<?= $day['events'][118]['element']['ID'] ?>)">
-                                        <?if (!empty($day['events'][118]['element']['PROPERTY_COURS_PROPERTY_SHORT_NAME_VALUE'])):?>
-                                            <div class="calendar__name"><?= $day['events'][118]['element']['PROPERTY_COURS_PROPERTY_SHORT_NAME_VALUE'] ?></div>
-                                            <div class="calendar__help"><?= $day['events'][118]['element']['PROPERTY_COURS_NAME'] ?></div>
-                                        <?else:?>
-                                            <div class="calendar__name"><?= $day['events'][118]['element']['PROPERTY_COURS_NAME'] ?></div>
-                                        <?endif;?>
+                            <?php if ($itemValue) { ?>
+                                <?php if ($mass0[0] == $day['date']) { ?>
+                                    <div class="calendar__event calendar__event_<?= $durations[$itemKey] ?> calendar__event_<?= $colors[$itemKey] ?> js-calendar-event js-popup-link" data-link="event_info" data-courses="<?= $colors[$itemKey] ?>" v-on:click="getEventInfo(<?= $itemValue['element']['ID'] ?>)">
+                                        <?php if (!empty($itemValue['element']['PROPERTY_COURS_PROPERTY_SHORT_NAME_VALUE'])) { ?>
+                                            <div class="calendar__name"><?= $itemValue['element']['PROPERTY_COURS_PROPERTY_SHORT_NAME_VALUE'] ?></div>
+                                            <div class="calendar__help"><?= $itemValue['element']['PROPERTY_COURS_NAME'] ?></div>
+                                        <?php } else { ?>
+                                            <div class="calendar__name"><?= $itemValue['element']['PROPERTY_COURS_NAME'] ?></div>
+                                        <?php } ?>
                                     </div>
-                                <?endif;?>
-                            <?endif;?>
+                                <?php } ?>
+                            <?php } ?>
                         </div>
-                        <div class="calendar__part">
-                            <?if($day['events'][119]):?>
-                                <? if ($mass1[0] == $day['date']): ?>
-                                    <div class="calendar__event calendar__event_week2 calendar__event_red js-calendar-event js-popup-link"
-                                        data-link="event_info" data-courses="red"
-                                        v-on:click="getEventInfo(<?= $day['events'][119]['element']['ID'] ?>)">
-                                        <?if (!empty($day['events'][119]['element']['PROPERTY_COURS_PROPERTY_SHORT_NAME_VALUE'])):?>
-                                            <div class="calendar__name"><?= $day['events'][119]['element']['PROPERTY_COURS_PROPERTY_SHORT_NAME_VALUE'] ?></div>
-                                            <div class="calendar__help"><?= $day['events'][119]['element']['PROPERTY_COURS_NAME'] ?></div>
-                                        <?else:?>
-                                            <div class="calendar__name"><?= $day['events'][119]['element']['PROPERTY_COURS_NAME'] ?></div>
-                                        <?endif;?>
-                                    </div>
-                                <?endif;?>
-                            <?endif;?>
-                        </div>
-                        <div class="calendar__part">
-                            <?if($day['events'][120]):?>
-                                <? if ($mass2[0] == $day['date']): ?>
-                                    <div class="calendar__event calendar__event_day2 calendar__event_orange js-calendar-event js-popup-link"
-                                        data-link="event_info" data-courses="orange"
-                                        v-on:click="getEventInfo(<?= $day['events'][120]['element']['ID'] ?>)">
-                                        <?if (!empty($day['events'][120]['element']['PROPERTY_COURS_PROPERTY_SHORT_NAME_VALUE'])):?>
-                                            <div class="calendar__name"><?= $day['events'][120]['element']['PROPERTY_COURS_PROPERTY_SHORT_NAME_VALUE'] ?></div>
-                                            <div class="calendar__help"><?= $day['events'][120]['element']['PROPERTY_COURS_NAME'] ?></div>
-                                        <?else:?>
-                                            <div class="calendar__name"><?= $day['events'][120]['element']['PROPERTY_COURS_NAME'] ?></div>
-                                        <?endif;?>
-                                    </div>
-                                <?endif;?>
-                            <?endif;?>
-                        </div>
-                        <div class="calendar__part">
-                            <?if($day['events'][121]):?>
-                                <? if ($mass3[0] == $day['date']): ?>
-                                    <div class="calendar__event calendar__event_day2 calendar__event_green js-calendar-event js-popup-link"
-                                        data-link="event_info" data-courses="green"
-                                        v-on:click="getEventInfo(<?= $day['events'][121]['element']['ID'] ?>)">
-                                        <?if (!empty($day['events'][121]['element']['PROPERTY_COURS_PROPERTY_SHORT_NAME_VALUE'])):?>
-                                            <div class="calendar__name"><?= $day['events'][121]['element']['PROPERTY_COURS_PROPERTY_SHORT_NAME_VALUE'] ?></div>
-                                            <div class="calendar__help"><?= $day['events'][121]['element']['PROPERTY_COURS_NAME'] ?></div>
-                                        <?else:?>
-                                            <div class="calendar__name"><?= $day['events'][121]['element']['PROPERTY_COURS_NAME'] ?></div>
-                                        <?endif;?>
-                                    </div>
-                                <?endif;?>
-                            <?endif;?>
-                        </div>
+                        <?php } ?>
                     </div><!-- /calendar__col -->
                 <? endforeach; ?>
             <? endforeach; ?>
@@ -218,7 +188,7 @@ $learnTypeClass = [
                 <div class="event__content">
                     <div class="event__author">{{ event.PROPERTY_TEACHER_PREVIEW_TEXT }}</div>
                     <div class="event__info">Ведущий курса</div>
-                    <div class="event__title">{{ event.PROPERTY_COURS_NAME }}</div>
+                    <div class="event__title">{{ event.NAME }}</div>
                     <div class="event__text">{{ event.PROPERTY_COURS_PREVIEW_TEXT }}</div>
                     <a :href="event.PROPERTY_COURS_DETAIL_PAGE_URL" class="button button_primary">Подробнее</a>
                 </div>

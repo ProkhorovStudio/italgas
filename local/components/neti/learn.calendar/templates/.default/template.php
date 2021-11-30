@@ -62,28 +62,28 @@ $learnTypeClass = [
             </div><!-- /g-col -->
             <div class="g-col g-col_m-100">
                 <div class="calendar-rules mb-m">
-                    <div class="calendar-rules__item">
-                        <div class="calendar-rules__button calendar-rules__button_prev <!--js-calendar-prev-->">
-                            <span class="calendar-rules__icon">
-                                <a href="<?=$APPLICATION->GetCurPageParam("date={$arResult["CALENDAR_MONTH_PAGEN"]["prev"]["date"]}", array("date"));?>" class="calendar-events-pagination-prev">
+                    <a href="<?=$APPLICATION->GetCurPageParam("date={$arResult["CALENDAR_MONTH_PAGEN"]["prev"]["date"]}", array("date"));?>" class="calendar-events-pagination-prev">
+                        <div class="calendar-rules__item">
+                            <div class="calendar-rules__button calendar-rules__button_prev <!--js-calendar-prev-->">
+                                <span class="calendar-rules__icon">
                                     <svg>
                                         <use xlink:href="#icon-arrow"></use>
                                     </svg>
-                                </a>
-                            </span>
-                        </div>
-                    </div><!-- /calendar-rules__item -->
-                    <div class="calendar-rules__item">
-                        <div class="calendar-rules__button calendar-rules__button_next <!--js-calendar-next-->">
-                            <span class="calendar-rules__icon">
-                                <a href="<?=$APPLICATION->GetCurPageParam("date={$arResult["CALENDAR_MONTH_PAGEN"]["next"]["date"]}", array("date"));?>" class="calendar-events-pagination-next">
+                                </span>
+                            </div>
+                        </div><!-- /calendar-rules__item -->
+                    </a>
+                    <a href="<?=$APPLICATION->GetCurPageParam("date={$arResult["CALENDAR_MONTH_PAGEN"]["next"]["date"]}", array("date"));?>" class="calendar-events-pagination-next">
+                        <div class="calendar-rules__item">
+                            <div class="calendar-rules__button calendar-rules__button_next <!--js-calendar-next-->">
+                                <span class="calendar-rules__icon">
                                     <svg>
                                         <use xlink:href="#icon-arrow"></use>
                                     </svg>
-                                </a>
-                            </span>
-                        </div>
-                    </div><!-- /calendar-rules__item -->
+                                </span>
+                            </div>
+                        </div><!-- /calendar-rules__item -->
+                    </a>
                 </div>
             </div><!-- /g-col -->
         </div>

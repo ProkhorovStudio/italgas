@@ -344,6 +344,7 @@ class LearnCalendar extends \CBitrixComponent{
         $arSelect = [
             "NAME",
             "ID",
+            "PREVIEW_TEXT",
             "PROPERTY_COURS.PROPERTY_SHORT_NAME",
             "PROPERTY_COLOR",
             "PROPERTY_DATE",

@@ -73,7 +73,7 @@ class MapServices extends \CBitrixComponent implements Controllerable
                         );
                         else $regionSelect[ $pops["REGIONS"]["VALUE"] ] = array(
                             'NAME' => $fields["PROPERTY_REGIONS_NAME"],
-                            'OFFICE_TYPE' => array( $pops['TYPE']['VALUE_ENUM_ID'] ),
+                            'OFFICE_TYPE' =>(is_array($pops['TYPE']['VALUE_ENUM_ID']) ? $pops['TYPE']['VALUE_ENUM_ID'] : array( $pops['TYPE']['VALUE_ENUM_ID'] )),
                         );
                 }
 

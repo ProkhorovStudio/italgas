@@ -6,6 +6,13 @@ $arResult['MAP_COORDINATES_CENTER'] = array(
     '55.762340533944',
     '37.619844505885'
 );
+
+$imgType = array(
+    3 => CFile::GetPath(COption::GetOptionString( "askaron.settings", "UF_FILE_3")),
+    4 => CFile::GetPath(COption::GetOptionString( "askaron.settings", "UF_FILE_4")),
+    5 => CFile::GetPath(COption::GetOptionString( "askaron.settings", "UF_FILE_5")),
+);
+
 if ($arParams['MAP_COORDINATES_CENTER']) {
     list ($lat, $lon) = explode(',', $arParams['MAP_COORDINATES_CENTER']);
     if ((float) $lat && (float) $lon) {
@@ -48,6 +55,33 @@ foreach ($arResult['ITEMS'] as $key => &$value) {
     );
     if ($value["PROPERTIES"]["LOGO_TYPE"]["VALUE"]){
         $pin['props']['logo'] = 'Y';
+    }
+    if ($value["PROPERTIES"]["LOGO_TYPE"]["VALUE"]){
+        $pin['props']['logo'] = 'Y';
+    }
+    $types = array();
+    $res = CIBlockElement::GetProperty($value['IBLOCK_ID'], $value['ID'], "sort", "asc", array("CODE" => "TYPE"));
+    while ($ob = $res->Fetch()) {
+        if (!$ob['VALUE']) continue;
+        $types[$ob['VALUE']] = $ob;
+    }
+    if ($types){
+        if ($types[4]) {
+            $pin['props']['image'] = $imgType[4];
+        } else {
+            foreach ($types as $key1 => $type) {
+                $pin['props']['image'] = $imgType[$key1];
+                break;
+            }
+        }
+        foreach ($types as $key1 => $type) {
+            $typeText[] = $type['VALUE_ENUM'];
+        }
+        $pin['props']['type_text'] = implode('<br>', $typeText);
+
+    }
+    if ($pin['props']['phone']){
+        $pin['props']['phone_link'] = preg_replace('/[ \-]/m','',str_replace('+7','8',$pin['props']['phone']));
     }
     if ($value['PROPERTIES']['NOT_SHOW_DETAIL_LINK']['VALUE'] !== 'Y'){
         $pin['props']['detail_page'] = $value['DETAIL_PAGE_URL'];

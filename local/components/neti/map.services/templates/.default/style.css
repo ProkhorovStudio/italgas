@@ -597,8 +597,6 @@
     width:100%;
 }
 
-.adress_row {/* margin-top: 0px; */}
-
 .phone_row {
 
 }
@@ -627,6 +625,13 @@
         font-size: 20px;
     }
 
+    .phone_row {
+        margin-bottom: 6px;
+    }
+}
+
+@media(min-width: 601px) {
+    .adress_row {    margin-top: 19px;}
 }
 
 .phone_link:hover {

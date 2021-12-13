@@ -11,6 +11,7 @@
 /** @var string $componentPath */
 /** @var CBitrixComponent $component */
 $this->setFrameMode(true);
+$len = COption::GetOptionString( "askaron.settings", "UF_LEN_PRESS");
 ?>
 <div class="g-row g-row_wrap">
     <?foreach ($arResult["ITEMS"] as $item):?>
@@ -20,6 +21,11 @@ $this->setFrameMode(true);
             BX_RESIZE_IMAGE_EXACT,
             true
         );?>
+        <? $name = $item["NAME"];
+
+        if (strlen($item["NAME"]) > $len) {
+            $name = mb_substr($item["NAME"], 0, $len).'...';
+        }?>
         <div class="g-col g-col_25 g-col_l-33 g-col_m-50 g-col_s-100">
             <div class="news">
                 <a href="<?=$item["DETAIL_PAGE_URL"]?>" class="news__image">
@@ -32,7 +38,7 @@ $this->setFrameMode(true);
                     </div>
                     <div class="news__text">
                         <a href="<?=$item["DETAIL_PAGE_URL"]?>" class="news__link">
-                            <?=$item["NAME"]?>
+                            <?=$name?>
                         </a>
                     </div>
                 </div>

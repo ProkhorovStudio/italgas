@@ -17,7 +17,7 @@ $len = COption::GetOptionString( "askaron.settings", "UF_LEN_PRESS");
     <?
     $name = $item["NAME"];
     if ($arParams['CUT_NEWS']) {
-        if (strlen($name) > $len) {
+        if (mb_strlen($name) > $len) {
             $name = mb_substr($name, 0, $len).'...';
         }
     }

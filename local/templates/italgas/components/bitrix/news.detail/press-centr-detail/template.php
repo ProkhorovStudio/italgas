@@ -13,7 +13,7 @@ use Bitrix\Main\Type\DateTime;
 /** @var CBitrixComponent $component */
 $this->setFrameMode(true);
 
-$APPLICATION->AddViewContent('page_desc', $arResult['PROPERTIES']['DESC_TITLE']['VALUE']);
+$templateData["page_desc"] = $arResult['PROPERTIES']['DESC_TITLE']['VALUE'];
 ?>
 
 <div class="pt-x universal">

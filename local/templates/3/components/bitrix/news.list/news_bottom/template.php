@@ -22,8 +22,7 @@ $len = COption::GetOptionString( "askaron.settings", "UF_LEN_PRESS");
             true
         );?>
         <? $name = $item["NAME"];
-
-        if (strlen($item["NAME"]) > $len) {
+        if (mb_strlen($item["NAME"]) > $len) {
             $name = mb_substr($item["NAME"], 0, $len).'...';
         }?>
         <div class="g-col g-col_25 g-col_l-33 g-col_m-50 g-col_s-100">

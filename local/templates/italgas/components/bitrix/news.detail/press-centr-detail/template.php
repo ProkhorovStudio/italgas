@@ -13,7 +13,7 @@ use Bitrix\Main\Type\DateTime;
 /** @var CBitrixComponent $component */
 $this->setFrameMode(true);
 
-$APPLICATION->AddViewContent('page_desc', $arResult['PROPERTIES']['DESC_TITLE']['VALUE']);
+$templateData["page_desc"] = $arResult['PROPERTIES']['DESC_TITLE']['VALUE'];
 ?>
 
 <div class="pt-x universal">
@@ -53,7 +53,7 @@ $APPLICATION->AddViewContent('page_desc', $arResult['PROPERTIES']['DESC_TITLE'][
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                             allowfullscreen></iframe>
                 </div>
-                <figcaption><?=$arResult['PROPERTIES']['TITLE_VIDEO']['VALUE']; ?></figcaption>
+                <figcaption><?=$arResult['PROPERTIES']['UNDER_VIDEO']['VALUE']; ?></figcaption>
             </figure>
         </div>
         <?endif;?>

@@ -34,6 +34,13 @@ $aMenuLinks = Array(
 		Array(), 
 		Array(), 
 		"" 
+	),
+	Array(
+		"КОНТАКТЫ",
+		"/contacts/",
+		Array(),
+        Array("L_HIDE"=>"Y"),
+		""
 	)
 );
 ?>

@@ -51,7 +51,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     Asset::getInstance()->addJs(SITE_TEMPLATE_PATH . "/js/map.js");
     Asset::getInstance()->addJs(SITE_TEMPLATE_PATH . "/js/single-map.js");
     ?>
-
+    <script>
+        window.addEventListener('onBitrixLiveChat', function(event){
+            var widget = event.detail.widget;
+            widget.setOption('checkSameDomain', false);
+        });
+    </script>
 </head>
     <body>
 

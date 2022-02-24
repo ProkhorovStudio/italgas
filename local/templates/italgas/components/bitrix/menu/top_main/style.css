@@ -52,3 +52,9 @@
         /*margin: 5px;*/
     /*}*/
 }
+
+@media (min-width: 1281px) {
+    .l_hide{
+        display: none;
+    }
+}

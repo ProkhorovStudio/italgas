@@ -1,8 +1,5 @@
 <?if (!defined("B_PROLOG_INCLUDED") || B_PROLOG_INCLUDED!==true)die();?>
-
-
 <?
-
 if (!empty($arResult)):?>
     <ul class="menu menu_aside">
 
@@ -12,6 +9,7 @@ if (!empty($arResult)):?>
             foreach($arResult as $arItem):
                 if (isset($arItem['PARAMS']['REMOVE_LINK']) && ($arItem['PARAMS']['REMOVE_LINK'] == 'Y'))
                     $arItem['LINK'] = 'javascript:void(0);';
+                $hideClass = (isset($arItem['PARAMS']['L_HIDE']) && ($arItem['PARAMS']['L_HIDE'] == 'Y')) ? ' l_hide' : '';
                 ?>
 
                 <?if ($previousLevel && $arItem["DEPTH_LEVEL"] < $previousLevel):?>
@@ -21,7 +19,7 @@ if (!empty($arResult)):?>
                 <?if ($arItem["IS_PARENT"]):?>
 
                     <?if ($arItem["DEPTH_LEVEL"] == 1):?>
-                        <li class="menu__item">
+                        <li class="menu__item<?=$hideClass?>">
                         <a href="<?=$arItem["LINK"]?>" class="menu__link js-submenu-link">
                             <?=$arItem["TEXT"]?>
                             <span class="menu__icon">
@@ -42,11 +40,11 @@ if (!empty($arResult)):?>
                     <?if ($arItem["PERMISSION"] > "D"):?>
 
                         <?if ($arItem["DEPTH_LEVEL"] == 1):?>
-                            <li class="menu__item">
+                            <li class="menu__item<?=$hideClass?>">
                                 <a href="<?=$arItem["LINK"]?>" class="menu__link"><?=$arItem["TEXT"]?></a>
                             <!--<li><a href="<?/*=$arItem["LINK"]*/?>" class="dd h5 <?/*if ($arItem["SELECTED"]):*/?>root-item-selected<?/*else:*/?>root-item<?/*endif*/?>"><?/*=$arItem["TEXT"]*/?></a></li>-->
                         <?else:?>
-                            <li class="sub-menu__item">
+                            <li class="sub-menu__item<?=$hideClass?>">
                                 <a href="<?=$arItem["LINK"]?>" class="sub-menu__link"><?=$arItem["TEXT"]?></a>
                             <!--<li<?/*if ($arItem["SELECTED"]):*/?> class="item-selected"<?/*endif*/?>><a href="<?/*=$arItem["LINK"]*/?>" class="h5"><?/*=$arItem["TEXT"]*/?></a></li>-->
                         <?endif?>

@@ -5133,3 +5133,17 @@ p:not(:last-child) {
 .menu__link {
   white-space: nowrap;
 }
+
+.o2k_alert {
+  background-color: #ffafae;
+  border-left: 4px solid #ff6666;
+  padding: 10px;
+  font-weight: 500;
+}
+
+.o2k_notify {
+  border-left: 4px solid #f7b858;
+  background-color: #ffebcb;
+  padding: 10px;
+  font-weight: 400;
+}

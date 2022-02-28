@@ -155,6 +155,7 @@
     </table>
     </div>
     <div class="mb-m scroll-block">
+
         <table class="table">
         <thead>
             <tr>

@@ -50,7 +50,8 @@
         </tbody>
         </table>
     </div>
-    <table class="table">
+    <div class="mb-m scroll-block">
+        <table class="table">
         <thead>
         <th colspan="4">
             Установка итальянского газобаллонного оборудования<br>
@@ -71,7 +72,9 @@
         </tr>
         </tbody>
     </table>
-    <table class="table">
+    </div>
+    <div class="mb-m scroll-block">
+        <table class="table">
         <thead>
             <tr>
                 <th class="table__data" colspan="4"><b>Установка ГБО на автомобиль с&nbsp;4-х цилиндровым двигателем <u>(труба термопластик и ВЗУ в лючок бензобака в базе!)</u></b></th>
@@ -92,7 +95,9 @@
             </tr>
         </tbody>
     </table>
-    <table class="table">
+    </div>
+    <div class="mb-m scroll-block">
+        <table class="table">
         <thead>
             <tr>
                 <th class="table__data" colspan="4"><b>Установка ГБО на автомобиль с&nbsp;6-и цилиндровым двигателем <u><b>(труба термопластик и ВЗУ в лючок бензобака в базе!)</b></u></b></th>
@@ -119,7 +124,9 @@
             </tr>
         </tbody>
     </table>
-    <table class="table">
+    </div>
+    <div class="mb-m scroll-block">
+        <table class="table">
         <thead>
             <tr>
                 <th class="table__data" colspan="4"><b>Установка ГБО на автомобиль с&nbsp;8-ми цилиндровым двигателем <u><b>(труба термопластик и ВЗУ в лючок бензобака в базе!)</b></u></b></th>
@@ -146,7 +153,10 @@
             </tr>
         </tbody>
     </table>
-    <table class="table">
+    </div>
+    <div class="mb-m scroll-block">
+
+        <table class="table">
         <thead>
             <tr>
                 <th class="table__data" colspan="4"><b>Фиксированные цены на установку ГБО «под ключ» на&nbsp;наиболее популярные автомобили</b></th>
@@ -200,12 +210,15 @@
             </tr>
         </tbody>
     </table>
-    <table class="table">
+    </div>
+    <div class="mb-m scroll-block">
+        <table class="table">
         <thead>
             <tr>
                 <th class="table__data" colspan="6">Установка ГБО <abbr style="border-bottom: 1px dotted;" title="гбо 2го поколение-гбо со смесителем вместо форсунок гбо как в 4 поколении">2 поколения</abbr> (карбюраторные и инжекторные автомобили в составе со смесителем) — от 11 000 руб.</th>
             </tr>
         </thead>
     </table>
+    </div>
 
 </div>

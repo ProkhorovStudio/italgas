@@ -1,148 +1,159 @@
 <div class="tabs-block js-tabs-block hidden" data-block="2">
-	<table class="table">
-	<thead>
-	<tr>
-		<th>
-			 Наименование
-		</th>
-		<th>
-			 4 цилиндра
-		</th>
-		<th>
-			<br>
-		</th>
-		<th>
-			<br>
-		</th>
-	</tr>
-	</thead>
-	<tbody>
-	<tr>
-		<td>
-			 OMVL
-		</td>
-		<td class="table__data">
-			 85000 руб
-		</td>
-		<td class="table__data">
-			&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;
-		</td>
-		<td class="table__data">
-			&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;
-		</td>
-	</tr>
-	<tr>
-		<td>
-			 Saver
-		</td>
-		<td class="table__data">
-			 75000 руб
-		</td>
-		<td class="table__data">
-			<br>
-		</td>
-		<td class="table__data">
-			<br>
-		</td>
-	</tr>
-	</tbody>
-	</table>
-    <table class="table">
+    <div class="mb-m scroll-block">
+        <table class="table">
         <thead>
-            <th class="table__data" align="center" colspan="2">
-                    Установка итальянского газобаллонного оборудования<br>
-                        для сжатого природного газа (метан)
+        <tr>
+            <th>
+                 Наименование
             </th>
+            <th>
+                 4 цилиндра
+            </th>
+            <th>
+                <br>
+            </th>
+            <th>
+                <br>
+            </th>
+        </tr>
         </thead>
         <tbody>
         <tr>
-            <td class="table__data" rowspan="2"><b>объем газового баллона/<br>
-                    модель автомобиля</b></td>
-            <td align="center" class="table__data">
-                <b>Установка ГБО 4&nbsp;поколение (впрыск газа)</b>
+            <td>
+                 OMVL
+            </td>
+            <td class="table__data">
+                 85000 руб
+            </td>
+            <td class="table__data">
+                &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;
+            </td>
+            <td class="table__data">
+                &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;
             </td>
         </tr>
         <tr>
-            <td class="table__data" style="text-align: center;"><b>OMVL (Италия)</b></td>
+            <td>
+                 Saver
+            </td>
+            <td class="table__data">
+                 75000 руб
+            </td>
+            <td class="table__data">
+                <br>
+            </td>
+            <td class="table__data">
+                <br>
+            </td>
         </tr>
         </tbody>
-    </table>
-    <table class="table">
-        <thead>
+        </table>
+    </div>
+    <div class="mb-m scroll-block">
+        <table class="table">
+            <thead>
+                <th class="table__data" align="center" colspan="2">
+                        Установка итальянского газобаллонного оборудования<br>
+                            для сжатого природного газа (метан)
+                </th>
+            </thead>
+            <tbody>
             <tr>
-                <th class="green" colspan="2"><b>Установка ГБО на автомобиль с&nbsp;4-х цилиндровым двигателем (с установкой вариатора зажигания)</b></th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td class="table__data"><i>1*65&nbsp;л, ТИП-2</i></td>
-                <td class="table__data" style="text-align: center;">75 000 руб.</td>
-            </tr>
-            <tr>
-                <td class="table__data"><i>1*75&nbsp;л, ТИП-2</i></td>
-                <td class="table__data" style="text-align: center;">77 000 руб.</td>
-            </tr>
-            <tr>
-                <td class="table__data"><i>1*80&nbsp;л, ТИП-2</i></td>
-                <td class="table__data" style="text-align: center;">79 000 руб.</td>
+                <td class="table__data" rowspan="2"><b>объем газового баллона/<br>
+                        модель автомобиля</b></td>
+                <td align="center" class="table__data">
+                    <b>Установка ГБО 4&nbsp;поколение (впрыск газа)</b>
+                </td>
             </tr>
             <tr>
-                <td class="table__data"><i>1*90&nbsp;л, ТИП-2</i></td>
-                <td class="table__data" style="text-align: center;">80 000 руб.</td>
+                <td class="table__data" style="text-align: center;"><b>OMVL (Италия)</b></td>
             </tr>
-            <tr>
-                <td class="table__data"><i>1*100&nbsp;л, ТИП-2</i></td>
-                <td class="table__data" style="text-align: center;">85 000 руб.</td>
-            </tr>
-        </tbody>
-    </table>
-    <table class="table">
-        <thead>
-            <tr>
-                <th class="table__data" colspan="2"><b>Установка ГБО на автомобиль с&nbsp;6-ти цилиндровым двигателем (с установкой вариатора зажигания)</b></th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td class="table__data"><i>1*80&nbsp;л, ТИП-2</i></td>
-                <td class="table__data" style="text-align: center;">95 000&nbsp;руб.</td>
-            </tr>
-            <tr>
-                <td class="table__data"><i>1*90&nbsp;л, ТИП-2</i></td>
-                <td class="table__data" style="text-align: center;">101 000&nbsp;руб.</td>
-            </tr>
-            <tr>
-                <td class="table__data"><i>1*100&nbsp;л, ТИП-2</i></td>
-                <td class="table__data" style="text-align: center;">105 000&nbsp;руб.</td>
-            </tr>
-        </tbody>
-    </table>
-    <table class="table">
-        <thead>
-            <tr>
-                <th class="green" colspan="5"><b>Установка ГБО на автомобиль с&nbsp;8-ми цилиндровым двигателем (с установкой вариатора зажигания)</b></th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td><i>1*80&nbsp;л, ТИП-2</i></td>
-                <td class="light" style="text-align: center;">102 000&nbsp;руб.</td>
-            </tr>
-            <tr>
-                <td><i>1*90&nbsp;л, ТИП-2</i></td>
-                <td class="light" style="text-align: center;">106 000&nbsp;руб.</td>
-            </tr>
-            <tr>
-                <td><i>1*100&nbsp;л, ТИП-2</i></td>
-                <td class="light" style="text-align: center;">110 000&nbsp;руб.</td>
-            </tr>
-            <tr>
-                <td colspan="5">В&nbsp;таблице указана базовая стоимость без дополнительных опций</td>
-            </tr>
-        </tbody>
-    </table>
+            </tbody>
+        </table>
+    </div>
+    <div class="mb-m scroll-block">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th class="green" colspan="2"><b>Установка ГБО на автомобиль с&nbsp;4-х цилиндровым двигателем (с установкой вариатора зажигания)</b></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="table__data"><i>1*65&nbsp;л, ТИП-2</i></td>
+                    <td class="table__data" style="text-align: center;">75 000 руб.</td>
+                </tr>
+                <tr>
+                    <td class="table__data"><i>1*75&nbsp;л, ТИП-2</i></td>
+                    <td class="table__data" style="text-align: center;">77 000 руб.</td>
+                </tr>
+                <tr>
+                    <td class="table__data"><i>1*80&nbsp;л, ТИП-2</i></td>
+                    <td class="table__data" style="text-align: center;">79 000 руб.</td>
+                </tr>
+                <tr>
+                    <td class="table__data"><i>1*90&nbsp;л, ТИП-2</i></td>
+                    <td class="table__data" style="text-align: center;">80 000 руб.</td>
+                </tr>
+                <tr>
+                    <td class="table__data"><i>1*100&nbsp;л, ТИП-2</i></td>
+                    <td class="table__data" style="text-align: center;">85 000 руб.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="mb-m scroll-block">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th class="table__data" colspan="2"><b>Установка ГБО на автомобиль с&nbsp;6-ти цилиндровым двигателем (с установкой вариатора зажигания)</b></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="table__data"><i>1*80&nbsp;л, ТИП-2</i></td>
+                    <td class="table__data" style="text-align: center;">95 000&nbsp;руб.</td>
+                </tr>
+                <tr>
+                    <td class="table__data"><i>1*90&nbsp;л, ТИП-2</i></td>
+                    <td class="table__data" style="text-align: center;">101 000&nbsp;руб.</td>
+                </tr>
+                <tr>
+                    <td class="table__data"><i>1*100&nbsp;л, ТИП-2</i></td>
+                    <td class="table__data" style="text-align: center;">105 000&nbsp;руб.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="mb-m scroll-block">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th class="green" colspan="5"><b>Установка ГБО на автомобиль с&nbsp;8-ми цилиндровым двигателем (с установкой вариатора зажигания)</b></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><i>1*80&nbsp;л, ТИП-2</i></td>
+                    <td class="light" style="text-align: center;">102 000&nbsp;руб.</td>
+                </tr>
+                <tr>
+                    <td><i>1*90&nbsp;л, ТИП-2</i></td>
+                    <td class="light" style="text-align: center;">106 000&nbsp;руб.</td>
+                </tr>
+                <tr>
+                    <td><i>1*100&nbsp;л, ТИП-2</i></td>
+                    <td class="light" style="text-align: center;">110 000&nbsp;руб.</td>
+                </tr>
+                <tr>
+                    <td colspan="5">В&nbsp;таблице указана базовая стоимость без дополнительных опций</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
 </div>
 <br>
+
 <!-- /scroll-block -->
 <div class="mb-m scroll-block">
     <!-- /scroll-block -->

@@ -155,6 +155,13 @@ use Bitrix\Main\Localization\Loc;
                                                 </svg>
                                             </a>
                                         </div>
+                                        <div class="soc__item">
+                                            <a href="https://ok.ru/group/61548134072397" class="soc__link" target="_blank">
+                                                <svg>
+                                                    <use xlink:href="#ok"></use>
+                                                </svg>
+                                            </a>
+                                        </div>
 
                                         <?/*<div class="soc__item">
                                             <a href="https://www.facebook.com/gkitalgas/" class="soc__link" target="_blank">

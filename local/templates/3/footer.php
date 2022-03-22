@@ -131,14 +131,14 @@ use Bitrix\Main\Localization\Loc;
                                                     <use xlink:href="#icon-telegram-soc"></use>
                                                 </svg>
                                             </a>
-                                        </div>
+                                        </div><?/*
                                         <div class="soc__item">
                                             <a href="https://www.instagram.com/italgasgroup/" class="soc__link" target="_blank">
                                                 <svg>
                                                     <use xlink:href="#icon-instagram"></use>
                                                 </svg>
                                             </a>
-                                        </div>
+                                        </div>*/?>
 
                                         <div class="soc__item">
                                             <a href="https://vk.com/italgasgroup" class="soc__link" target="_blank">
@@ -156,13 +156,13 @@ use Bitrix\Main\Localization\Loc;
                                             </a>
                                         </div>
 
-                                        <div class="soc__item">
+                                        <?/*<div class="soc__item">
                                             <a href="https://www.facebook.com/gkitalgas/" class="soc__link" target="_blank">
                                                 <svg>
                                                     <use xlink:href="#icon-facebook"></use>
                                                 </svg>
                                             </a>
-                                        </div>
+                                        </div>*/?>
                                     </div>
                                     <!-- /soc -->
                                 </div><!-- /footer__soc -->

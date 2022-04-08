@@ -185,7 +185,7 @@ use Bitrix\Main\Localization\Loc;
                                         ); ?>
                                     </div>
                                     <div class="footer__tel">
-                                        <a href="mailto:info@italgas.ru" class="footer__link">info@italgas.ru</a>
+                                        <a href="mailto:office@italgasgroup.com" class="footer__link">office@italgasgroup.com</a>
                                     </div>
                                 </div>
                             </div>

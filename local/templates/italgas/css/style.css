@@ -211,18 +211,18 @@ svg.b24-crm-button-icon {
   -ms-flex-positive: 1;
   flex-grow: 1;
   width: 100%;
-  padding-bottom: 3rem;
+  /*padding-bottom: 3rem;*/
 }
 
 @media screen and (min-width: 1025px) {
   .wrap-content {
-    padding-top: 90px;
+    /*padding-top: 90px;*/
   }
 }
 
 @media screen and (max-width: 1440px) {
   .wrap-content {
-    padding-bottom: 2.5rem;
+    /*padding-bottom: 2.5rem;*/
   }
 }
 

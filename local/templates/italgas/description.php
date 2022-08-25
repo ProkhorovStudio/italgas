@@ -1,7 +1,7 @@
 <?
 $arTemplate = array (
-  'NAME' => 'Шаблон Italgas',
-  'DESCRIPTION' => 'Шаблон Italgas',
+  'NAME' => 'Шаблон Italgas (italgas)',
+  'DESCRIPTION' => 'Шаблон Italgas (italgas)',
   'SORT' => '',
   'TYPE' => '',
 );

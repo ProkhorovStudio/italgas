@@ -215,7 +215,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <div class="g-row g-row_middle g-row_between">
                 <div class="g-col">
                     <a href="<?=SITE_DIR?>" class="logo">
-                        <img src="<?=SITE_TEMPLATE_PATH?>/css/img/logo.svg" alt="logo">
+                        <img src="<?=SITE_TEMPLATE_PATH?>/img/logo_20_years.png" alt="logo">
                     </a>
                 </div>
 

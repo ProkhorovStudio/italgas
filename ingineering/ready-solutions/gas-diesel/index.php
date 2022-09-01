@@ -44,10 +44,9 @@ $APPLICATION->IncludeComponent(
  <b>ГДС ITALGAS</b> включает в себя оригинальное оборудование компаний Ecomotive Solutions и EMER (Италия) — мировых лидеров в производстве газотопливных систем.
 			</p>
  <br>
- <img width="1024" alt="slider-5.jpg" src="/upload/medialibrary/1c1/1c1eba6aeafb1a0eee61f27709585069.jpg" height="440" title="slider-5.jpg"><br>
- <br>
 			<p>
- <br>
+				 <iframe width="1150" height="650" src="https://www.youtube.com/embed/F2CtM5maDVE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="">
+				</iframe> <br>
 			</p>
 			<h4 style="text-align: center;">Преимущества газодизельной системы ITALGAS:</h4>
  <br>
@@ -125,8 +124,9 @@ $APPLICATION->IncludeComponent(
 			<div class="mb-l">
 			</div>
 			<div class="mb-l">
- <figure data-aos="fade-up" data-aos-easing="ease-in"><img width="1024" alt="01-(1).jpg" src="/upload/medialibrary/2a1/2a12ebb2c2738a196b1153541088f2ec.jpg" height="722" title="01-(1).jpg"><br>
- </figure>
+ <br>
+ <img width="1200" alt="slider-5.jpg" src="/upload/medialibrary/1c1/1c1eba6aeafb1a0eee61f27709585069.jpg" height="516" title="slider-5.jpg"><br>
+ <br>
 			</div>
 			<p>
 			</p>

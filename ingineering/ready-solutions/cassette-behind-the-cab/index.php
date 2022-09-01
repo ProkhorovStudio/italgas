@@ -55,6 +55,9 @@ $APPLICATION->IncludeComponent(
 					 Решение выпускается в промышленных масштабах и установлено на сотнях автомобилей крупнейших перевозчиков России.
 				</p>
  <br>
+				 <iframe width="1200" height="650" src="https://www.youtube.com/embed/cxBDrup-ckc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="">
+				</iframe> <br>
+ <br>
 				<h4>Преимущества решения КЗК ITALGAS:</h4>
  <br>
 				<ul>
@@ -68,21 +71,21 @@ $APPLICATION->IncludeComponent(
  <br>
 			</div>
  <br>
- <div class="pt-xxl">
-			<div class="content">
-				<div class="mb-l">
-					<div class="g-row g-row_between g-row_middle g-row_m-wrap">
-						<div class="g-col g-col_m-100 mb-mm">
-							<div class="h2">
-								 Фотогалерея реализованных проектов «Кассета за кабину»
+			<div class="pt-xxl">
+				<div class="content">
+					<div class="mb-l">
+						<div class="g-row g-row_between g-row_middle g-row_m-wrap">
+							<div class="g-col g-col_m-100 mb-mm">
+								<div class="h2">
+									 Фотогалерея реализованных проектов «Кассета за кабину»
+								</div>
+							</div>
+							<div class="g-col g-col_m-100">
+ <a href="https://new.italgas.ru/ingineering/completed-projects/?bitrix_include_areas=N" class="button button_fourth">Все работы</a>
 							</div>
 						</div>
-						<div class="g-col g-col_m-100">
- <a href="https://new.italgas.ru/ingineering/completed-projects/?bitrix_include_areas=N" class="button button_fourth">Все работы</a>
-						</div>
 					</div>
-				</div>
-			 <? $GLOBALS['arrFilter'] = array("SECTION_ID" => 11);
+					 <? $GLOBALS['arrFilter'] = array("SECTION_ID" => 11);
 
             $APPLICATION->IncludeComponent(
 	"bitrix:news.list", 
@@ -148,8 +151,11 @@ $APPLICATION->IncludeComponent(
 	false
 );
             ?>
-		</div>
-	</div>
+				</div>
+			</div>
  <br>
+		</div>
+ <br>
+	</div>
 </div>
  <br><? require($_SERVER["DOCUMENT_ROOT"] . "/bitrix/footer.php"); ?>

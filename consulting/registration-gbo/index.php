@@ -72,10 +72,10 @@ $APPLICATION->IncludeComponent(
 					</div>
 					<div class="step__text">
 						<div class="h3 step__title">
-							 Одобрение протокола безопасности
+							Получение ПБ
 						</div>
 						<p>
-							 Перечень документов для получения одобрения Протокола безопасности конструкции транспортного средства (ПБ):
+							 Перечень документов для получения Протокола безопасности конструкции транспортного средства (ПБ):
 						</p>
 						<div class="step__link">
  <a href="#" class="link-underline link-underline_light js-popup-link" data-link="step3">Показать все</a>

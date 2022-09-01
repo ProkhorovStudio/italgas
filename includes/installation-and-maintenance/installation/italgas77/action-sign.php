@@ -45,7 +45,7 @@
 			<div class="page-group__content" data-aos="fade-left" data-aos-easing="ease-in">
 				<p>
 				</p>
-				 Наша компания специализируется на установке ГБО в Москве уже более 19 лет, что позволяет говорить о самом высоком профессиональном уровне всех выполняемых нами работ. <br>
+				 Наша компания специализируется на установке ГБО в Москве уже более 18 лет, что позволяет говорить о самом высоком профессиональном уровне всех выполняемых нами работ. <br>
 				 Любые манипуляции с газобаллонным оборудованием, начиная от установки и заканчивая обслуживанием, следует доверять исключительно профессионалам своего дела, имеющим в штате не только квалифицированных специалистов с достаточным большим опытом в данной области, но и мощную производственную базу.&nbsp;<br>
  <br>
 				<p>
@@ -68,15 +68,15 @@
 	<div class="g-row g-row_s-narrow">
 		<div class="g-col g-col_50">
  <figure data-aos="fade-up" data-aos-easing="ease-in">
-			<iframe title="ГБО на Hyundai SOLARIS (метан)" width="750" height="430" src="https://www.youtube.com/embed/CyrJuePemm0?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="">
-					</iframe> <br>
- <figcaption>Установка ГБО OMVL на Hyundai SOLARIS (метан).</figcaption> </figure>
+			<iframe width="750" height="430" src="https://www.youtube.com/embed/FgjaPJjFDxk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="">
+			</iframe> <br>
+ <figcaption>Установка ГБО Saver на Haval F7</figcaption> </figure>
 		</div>
 		<div class="g-col g-col_50">
  <figure data-aos="fade-up" data-aos-easing="ease-in">
-			<iframe title="Установка ГБО OMVL на Toyota" width="750" height="430" src="https://www.youtube.com/embed/d8AqU1AU2Zk?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="">
+			<iframe title="Установка ГБО OMVL на Toyota" width="750" height="430" src="https://www.youtube.com/embed/YHb6cMxgPig?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="">
 					</iframe> <br>
- <figcaption>Установка газобаллонного оборудования OMVL на TOYOTA ALPHARD</figcaption> </figure>
+ <figcaption>Установка газобаллонного оборудования OMVL на ГАЗ Соболь</figcaption> </figure>
 		</div>
 	</div>
 </div>

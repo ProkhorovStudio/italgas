@@ -52,9 +52,11 @@ if (!empty($arResult)):?>
                     <?else:?>
 
                         <?if ($arItem["DEPTH_LEVEL"] == 1):?>
-                            <li><a href="" class="h5 <?if ($arItem["SELECTED"]):?>root-item-selected<?else:?>root-item<?endif?>" title="<?=GetMessage("MENU_ITEM_ACCESS_DENIED")?>"><?=$arItem["TEXT"]?></a></li>
+                            <li class="menu__item<?=$hideClass?>">
+                                <a href="" class="h5 <?if ($arItem["SELECTED"]):?>root-item-selected<?else:?>root-item<?endif?>" title="<?=GetMessage("MENU_ITEM_ACCESS_DENIED")?>"><?=$arItem["TEXT"]?></a></li>
                         <?else:?>
-                            <li><a href="" class="h5 denied" title="<?=GetMessage("MENU_ITEM_ACCESS_DENIED")?>"><?=$arItem["TEXT"]?></a></li>
+                            <li class="menu__item<?=$hideClass?>">
+                                <a href="" class="h5 denied" title="<?=GetMessage("MENU_ITEM_ACCESS_DENIED")?>"><?=$arItem["TEXT"]?></a></li>
                         <?endif?>
 
                     <?endif?>

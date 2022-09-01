@@ -13,13 +13,6 @@ $aMenuLinks = Array(
 		Array(), 
 		Array("image"=>"/images/kzk.png"), 
 		"" 
-	),
-	Array(
-		"Доп. кассета на полуприцеп", 
-		"/ingineering/ready-solutions/semi-trailer-cassette/", 
-		Array(), 
-		Array("image"=>"/images/dknp.png"), 
-		"" 
 	)
 );
 ?>

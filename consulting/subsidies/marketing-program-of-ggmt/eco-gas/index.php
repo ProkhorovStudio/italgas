@@ -19,10 +19,25 @@ $APPLICATION->IncludeComponent(
 		<h2 class="mb-m">ECOGAS - ЭКОНОМИЯ ДЛЯ ВАС!+</h2>
 		<div class="h6 mb-m">
 			<p>
-				 Переведите свой автомобиль на компримированный природный газ (КПГ), и ООО «Газпром газомоторное топливо» возместит Вам часть затрат на установку газобаллонного оборудования (ГБО), предоставив топливную карту EcoGas с лимитом до 48 000 ЭкоБонусов ( 1 ЭкоБонус = 1 рубль), ЭкоБонусами можно оплатить 50% стоимости КПГ на АГНКС «Газпром газомоторное топливо»..
+				 Переведите свой автомобиль на компримированный природный газ (КПГ) в одном из партнерских ППТО "Газпром газомоторное топливо"&nbsp;и получите бонусную карту Ecogas от ООО «Газпром газомоторное топливо» с лимитом до 70 000 экобонусов!&nbsp;
 			</p>
 			<p>
- <b>Внимание!</b> Участником акции может стать физическое лицо, достигшее 18 лет, эксплуатирующее транспортное средство на правах собственности, либо на правах аренды (в том числе на условиях лизинга).
+ <b>1 экобонус = 1 рубль!</b>
+			</p>
+			<p>
+				 Экобонусы можно использовать для оплаты КПГ на сети АГНКС ООО «Газпром газомоторное топливо» (30 % от стоимости заправки).<br>
+			</p>
+			<p>
+ <b>Внимание!</b> Участником программы может стать физическое лицо, достигшее 18 лет и владеющее транспортным средством на праве собственности/ аренды/ лизинга*<br>
+			</p>
+			<p>
+ <br>
+			</p>
+			<p>
+ <i><span style="color: #b7b7b7;">Период действия программы (приема заявлений на выдачу карты за переоборудование): по 31.12.2022.&nbsp;</span></i><br>
+			</p>
+			<p>
+ <i><span style="color: #b7b7b7;">Период действия может быть изменен по решению ООО "Газпром газомоторное топливо"</span></i>
 			</p>
 			<div>
 				 &nbsp;
@@ -72,12 +87,12 @@ $APPLICATION->IncludeComponent(
 				<p>
 				</p>
 				<p>
- <b>Получите топливную карту EcoGas с бонусными баллами**</b>
+ <b>Получите бонусы на карту EcoGas</b>
 				</p>
 				<p>
 				</p>
 				<p>
-					 Топливная карта активируется ООО «Газпром газомоторное топливо» после предоставления документов, подтверждающих установку ГБО (пакет документов собирается сотрудниками пункта по переоборудованию).
+					 Бонусная карта активируется ООО «Газпром газомоторное топливо» после проверки документов, подтверждающих установку ГБО (пакет документов собирается сотрудниками ППТО).<br>
 				</p>
  </li>
 				<li>
@@ -89,154 +104,30 @@ $APPLICATION->IncludeComponent(
 				<p>
 				</p>
 				<p>
-					 Заправляйтесь с помощью топливной карты экономя еще больше!
+					 Заправляйтесь на АГНКС ООО «Газпром газомоторное топливо» и оплачивайте бонусами** 30% от стоимости заправки КПГ
 				</p>
  </li>
 			</ul>
-			<p>
-				 &nbsp; &nbsp; &nbsp; &nbsp;
-			</p>
-		</div>
-	</div>
-	<div class="ptb-xx">
-		<div class="content">
-			<p>
- <span style="font-size: 8pt;"><i>* Данное предложение не является публичной офертой.<br>
- </i></span><i style="font-size: 8pt;">** 1 ЭкоБонус = 1 рубль.<br>
- </i><i style="font-size: 8pt;">Организатор вправе отказать в участии в Программе без объяснения причин.</i>
-			</p>
-			<p>
-				 &nbsp;
-			</p>
-			<table border="1" cellpadding="5" cellspacing="3" style="width: 80%">
-			<tbody>
-			<tr>
-				<td style="text-align: center;">
- <b>№</b>
-				</td>
-				<td style="text-align: center;">
- <b>Условия программы</b>
-				</td>
-				<td style="text-align: center;">
- <b>Класс ТС</b>
-				</td>
-				<td style="text-align: center;">
- <b>Тип&nbsp;ТС</b>
-				</td>
-				<td style="text-align: center;">
- <b>Лимит ЭкоБонусов по Карте, ед.</b>
-				</td>
-			</tr>
-			<tr>
-				<td rowspan="4" colspan="1" style="text-align: center;">
-					 1
-				</td>
-				<td rowspan="4" colspan="1" style="text-align: center;">
-					 Участники Программы, переоборудовавшие ТС в рамках программы государственного субсидирования перевода транспорта на КПГ
-				</td>
-				<td style="text-align: center;">
-					 Легковой
-				</td>
-				<td style="text-align: center;">
-					 массой до 1800
-				</td>
-				<td style="text-align: center;">
-					 27 000
-				</td>
-			</tr>
-			<tr>
-				<td style="text-align: center;">
-					 Легковой
-				</td>
-				<td style="text-align: center;">
-					 массой от 1801 до 2499
-				</td>
-				<td style="text-align: center;">
-					 34 000
-				</td>
-			</tr>
-			<tr>
-				<td style="text-align: center;">
-					 Легковой
-				</td>
-				<td style="text-align: center;">
-					 массой от 2500
-				</td>
-				<td style="text-align: center;">
-					 42 000
-				</td>
-			</tr>
-			<tr>
-				<td style="text-align: center;">
-					 Легкий коммерческий
-				</td>
-				<td style="text-align: center;">
-					 легкий коммерческий транспорт
-				</td>
-				<td style="text-align: center;">
-					 48 000
-				</td>
-			</tr>
-			<tr>
-				<td style="text-align: center;">
-					 &nbsp;
-				</td>
-				<td style="text-align: center;">
-					 &nbsp;
-				</td>
-				<td style="text-align: center;">
-					 &nbsp;
-				</td>
-				<td style="text-align: center;">
-					 &nbsp;
-				</td>
-				<td style="text-align: center;">
-					 &nbsp;
-				</td>
-			</tr>
-			<tr>
-				<td rowspan="2" colspan="1" style="text-align: center;">
-					 2
-				</td>
-				<td rowspan="2" colspan="1" style="text-align: center;">
-					 Прочие Участники Программы * В том числе не являющиеся участниками программы государственного субсидирования.
-				</td>
-				<td style="text-align: center;">
-					 Легковой
-				</td>
-				<td style="text-align: center;">
-					 &nbsp;-
-				</td>
-				<td style="text-align: center;">
-					 25 000
-				</td>
-			</tr>
-			<tr>
-				<td style="text-align: center;">
-					 Прочие ТС
-				</td>
-				<td style="text-align: center;">
-					 &nbsp;-
-				</td>
-				<td style="text-align: center;">
-					 35 000
-				</td>
-			</tr>
-			</tbody>
-			</table>
-			<p>
-				 &nbsp;
-			</p>
-			<p>
- <span style="font-size: 8pt;"><i>&nbsp;* Прочие Участники Программы «EcoGas экономия для Вас! +»:&nbsp;<br>
- </i></span><i style="font-size: 8pt;">- Участники Программы, осуществившие переоборудование ТС без использования государственных субсидий;&nbsp;<br>
- </i><i style="font-size: 8pt;">- Участники Программы, осуществившие переоборудование ТС, с использованием государственных субсидий, при этом переоборудованное ТС не соответствует Классу ТС и Типу ТС, в том числе автобусы, грузовая техника</i>
-			</p>
- <span style="font-size: 8pt;"><i> </i></span>
-		</div>
- <span style="font-size: 8pt;"><i> </i></span>
-	</div>
- <span style="font-size: 8pt;"><i> </i></span>
-</div>
+			<div>
  <br>
+			</div>
+			<p>
+ <span style="color: #c2c2c2;"><i>*&nbsp; Данное предложение не является публичной офертой. ООО «Газпром газомоторное топливо» вправе отказать в участии в программе без объяснения причин.</i></span><br>
+ <i> </i><span style="color: #c2c2c2;"><i>**&nbsp; 1 экобонус&nbsp;= 1 рубль</i></span>
+			</p>
+			<p>
+ <span style="color: #c2c2c2;"><i><br>
+ </i></span>
+			</p>
+			<p>
+ <span style="color: #c2c2c2;"><i><br>
+ </i></span>
+			</p>
+		</div>
+	</div>
+</div>
+<p style="text-align: center;">
+ <a href="https://gazprom-agnks.ru/offers/ecogas-ekonomiya-dlya-vas#" class="button button_primary">
+	Показать файлы акции </a>
+</p>
  <br><? require($_SERVER["DOCUMENT_ROOT"] . "/bitrix/footer.php"); ?>

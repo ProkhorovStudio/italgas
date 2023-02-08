@@ -257,13 +257,13 @@ use Bitrix\Main\Localization\Loc;
                             <a href="/privacy-policy/" class="footer__link">Политика конфиденциальности</a>
                         </div>
                         <div class="g-col">
-                            <a href="#" class="footer__link">Cookie Policy</a>
+                            <a href="#" class="footer__link" onclick="return false;">Cookie Policy</a>
                         </div>
                     </div>
                 </div>
 
                 <div class="g-col g-col_m-100">
-                    ©Copyright 2021 Italgas. All Rights Reserved.
+                    ©Copyright <?=date('Y');?> Italgas. All Rights Reserved.
                 </div>
             </div>
         </div>

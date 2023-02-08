@@ -1,0 +1,6 @@
+<?
+$sSectionName = "EcoGas";
+$arDirProperties = Array(
+
+);
+?>

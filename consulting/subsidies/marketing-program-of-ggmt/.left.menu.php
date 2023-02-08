@@ -1,17 +1,17 @@
 <?
 $aMenuLinks = Array(
 	Array(
-		"EcoGas-экономия для Вас!+", 
-		"/consulting/subsidies/marketing-program-of-ggmt/eco-gas/", 
+		"Первый раз — первый газ!", 
+		"/consulting/subsidies/marketing-program-of-ggmt/pervii-gaz/", 
 		Array(), 
-		Array("image"=>"/upload/medialibrary/e24/газпром1.png", "text"=>"Переходи на КПГ, получи карту EcoGas с лимитов экобонусов, оплачивай ими 30%  заправки"), 
+		Array("image"=>"/upload/medialibrary/e24/газпром1.png", "text"=>"ООО «Газпром газомоторное топливо» предлагает вам удобный и экономичный способ перехода на компримированный природный газ EcoGas."), 
 		"" 
 	),
 	Array(
 		"Первый раз — первый газ! NEW", 
-		"/consulting/subsidies/marketing-program-of-ggmt/pervii gaz", 
+		"/consulting/subsidies/marketing-program-of-ggmt/pervii-gaz-new", 
 		Array(), 
-		Array("image"=>"/upload/medialibrary/e24/газпром1.png", "text"=>"Установите ГБО и заправляйтесь на 20% дешевле в течении 3-х лет"), 
+		Array("image"=>"/upload/medialibrary/e24/газпром1.png", "text"=>"Установите ГБО и получите скидку 20% на КПГ сроком до 5 лет!"), 
 		"" 
 	),
 	Array(

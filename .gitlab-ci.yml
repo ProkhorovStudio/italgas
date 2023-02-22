@@ -4,9 +4,9 @@ release-site-deploy:
   tags:
     - release
   script:
-    - ssh italgas@italgas.beget.tech "cd /home/i/italgas/release.italgas.ru/public_html && git pull origin release-1.0 && exit"
+    - ssh italgas@italgas.beget.tech "cd /home/i/italgas/release.italgas.ru/public_html && git pull origin release && exit"
   only:
-    - release-1.0
+    - release
 
 master-site-deploy:
   variables:

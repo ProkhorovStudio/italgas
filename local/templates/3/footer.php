@@ -190,7 +190,7 @@ use Bitrix\Main\Localization\Loc;
                             <a href="/privacy-policy/" class="footer__link">Политика конфиденциальности</a>
                         </div>
                         <div class="g-col">
-                            <a href="#" class="footer__link" onclick="return false;">Cookie Policy</a>
+                            <a href="/cookie-policy/" class="footer__link">Cookie Policy</a>
                         </div>
                     </div>
                 </div>

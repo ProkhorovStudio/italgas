@@ -79,6 +79,20 @@ class MapServices extends \CBitrixComponent implements Controllerable
 
                 ++$i;
             }
+            foreach ($regionSelect as $key => &$value) {
+                $newOffice = array();
+                foreach ($value['OFFICE_TYPE'] as $key1 => $office) {
+                    if (!is_array($office)) {
+                        $newOffice[] = $office;
+                    } else {
+                        foreach ($office as $key2 => $val) {
+                            $newOffice[] = $val;
+                        }
+                    }
+                }
+                $newOffice = array_unique($newOffice);
+                $value['OFFICE_TYPE'] = $newOffice;
+            }
 
             $this->arResult['TYPE_POINT_LIST'] = $this->getTypeListPoint();
             $this->arResult['REGIONS'] = $regions;

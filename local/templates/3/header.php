@@ -332,7 +332,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                         array("MODE" => "text")
                                     ); ?>
                                 </a>
-                                <a href="https://t.me/ITALGAS_Moscow" class="connects__icon connects__icon_telegram">
+                                <a href="https://t.me/omvlgboru_bot" class="connects__icon connects__icon_telegram">
                                     <svg>
                                         <use xlink:href="#icon-telegram"></use>
                                     </svg>

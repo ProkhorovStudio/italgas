@@ -121,7 +121,7 @@ while ($ar = $rs->GetNext()) {
                     <h2>Похожие статьи</h2>
                 </div>
                 <div class="g-col">
-                    <a href="#" class="button button_fourth">Все статьи</a>
+                    <a href="<?= $arResult['FOLDER'] . $arResult['URL_TEMPLATES']['news']; ?>" class="button button_fourth">Все статьи</a>
                 </div>
             </div>
         </div>

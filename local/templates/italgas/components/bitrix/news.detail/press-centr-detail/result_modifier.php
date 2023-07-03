@@ -14,7 +14,6 @@ $arResult['PARENT_SECT_NAME'] = $sectName;
 
 /*$dbResSect = CIBlockSection::GetList(
     Array("SORT"=>"ASC"),
-    Array("IBLOCK_ID"=>$arParams['IBLOCK_ID'])
 );
 $arSections = [];
 while($sectRes = $dbResSect->GetNext())

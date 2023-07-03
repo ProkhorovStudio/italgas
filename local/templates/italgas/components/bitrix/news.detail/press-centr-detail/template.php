@@ -25,7 +25,8 @@ $templateData["page_desc"] = $arResult['PROPERTIES']['DESC_TITLE']['VALUE'];
                 echo CIBlockFormatProperties::DateFormat("d F Y", $datePub->getTimestamp())
                 ?>
             </div>
-            <div class="news__theme"><?=$arResult['PARENT_SECT_NAME']?></div>
+
+            <div class="news__theme"><a href="<?= $arResult['SECTION_URL']?>"><?=$arResult['PARENT_SECT_NAME']?></a></div>
         </div>
         <div class="mb-l">
             <h2>

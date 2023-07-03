@@ -48,7 +48,7 @@ $arUrlRewrite=array (
     'PATH' => '/press-tsentr/index.php',
     'SORT' => 100,
   ),
-  23 => 
+  27 => 
   array (
     'CONDITION' => '#^/press-center/#',
     'RULE' => '',

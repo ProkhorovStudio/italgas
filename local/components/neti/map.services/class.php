@@ -256,6 +256,10 @@ class MapServices extends \CBitrixComponent implements Controllerable
             if ($value['PROPERTIES']['NOT_SHOW_DETAIL_LINK']['VALUE'] !== 'Y'){
                 $pin['props']['detail_page'] = $value['DETAIL_PAGE_URL'];
             }
+
+            if (!empty($value['PROPERTIES']['SITE']['VALUE'])){
+                $pin['props']['site_page'] = $value['PROPERTIES']['SITE']['VALUE'];
+            }
             $data['pins'][] = $pin;
 
         }

@@ -593,6 +593,15 @@
     display: block;
 }
 
+.placemark__row a.link_site_page {
+    color: #1e4293;
+    text-decoration: underline;
+    font-weight: 600;
+}
+.placemark__row a.link_site_page:hover {
+    text-decoration: none;
+}
+
 .placemark__content {
     width:100%;
 }

@@ -57,7 +57,7 @@ use Bitrix\Main\Localization\Loc;
             */?>
             [if properties.site_page]
             <div class="placemark__row">
-                <a class="button button--medium" href="$[properties.site_page]">
+                <a class="link_site_page" href="$[properties.site_page]">
                     <?= Loc::GetMessage("SITE_LINK_PAGE") ?>
                 </a>
             </div>

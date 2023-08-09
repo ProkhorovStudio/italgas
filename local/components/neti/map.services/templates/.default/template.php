@@ -47,17 +47,27 @@ use Bitrix\Main\Localization\Loc;
             </div>
             [endif]
 
+            <?/*[if properties.site]
+            <div class="placemark__row">
+                <a class="button button--medium" href="$[properties.site_link]">
+                    <?= Loc::GetMessage("SITE_LINK_PAGE") ?>
+                </a>
+            </div>
+            [endif]
+            */?>
+            [if properties.site_page]
+            <div class="placemark__row">
+                <a class="link_site_page" href="$[properties.site_page]">
+                    <?= Loc::GetMessage("SITE_LINK_PAGE") ?>
+                </a>
+            </div>
+            [endif]
         </div>
     </div>
-    <?/*[if properties.detail_page]
-    <div class="placemark__row">
-        <a class="button button--medium" href="$[properties.detail_page]">
-            <?= Loc::GetMessage("ON_SERVICE_PAGE") ?>
-        </a>
-    </div>
-    [endif]*/?>
+
+
 </div>
-<? $balloonContentLayout = trim(ob_get_clean()); ?>
+<? $balloonContentLayout = trim(ob_get_clean());?>
 
 <div class="form map-sorting mb-m">
     <div class="g-row g-row_middle g-row_l-wrap">

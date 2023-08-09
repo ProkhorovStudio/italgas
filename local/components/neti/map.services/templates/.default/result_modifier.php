@@ -83,8 +83,13 @@ foreach ($arResult['ITEMS'] as $key => &$value) {
     if ($pin['props']['phone']){
         $pin['props']['phone_link'] = preg_replace('/[ \-]/m','',str_replace('+7','8',$pin['props']['phone']));
     }
+
     if ($value['PROPERTIES']['NOT_SHOW_DETAIL_LINK']['VALUE'] !== 'Y'){
         $pin['props']['detail_page'] = $value['DETAIL_PAGE_URL'];
+    }
+
+    if (!empty($value['PROPERTIES']['SITE']['VALUE'])){
+        $pin['props']['site_page'] = $value['PROPERTIES']['SITE']['VALUE'];
     }
     $arResult['PINS'][] = $pin;
 

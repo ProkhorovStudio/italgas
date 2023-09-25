@@ -169,7 +169,7 @@ use Bitrix\Main\Localization\Loc;
                                 <div class="footer__title">
                                     <div class="footer__logo">
                                         <a href="<?=SITE_DIR?>" class="logo">
-                                            <img src="<?=SITE_TEMPLATE_PATH?>/img/logo_20_years.png" alt="logo">
+                                            <img src="<?=SITE_TEMPLATE_PATH?>/img/logo_new.jpg" alt="logo">
                                         </a>
                                     </div>
                                 </div><!-- /footer__title -->

@@ -1,0 +1,964 @@
+[x-cloak] {
+    display: none !important;
+}
+
+/* Стили для индикатора загрузки */
+#auto-gas-calculator .loading-spinner {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+    border: 3px solid rgba(0, 0, 0, 0.1);
+    border-radius: 50%;
+    border-top-color: #3498db;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+#auto-gas-calculator .region-selection {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+#auto-gas-calculator .info-link {
+    color: #0289e3;
+    text-decoration: dotted;
+}
+
+/* Основные стили для калькулятора */
+
+#auto-gas-calculator {
+    padding: 50px 20px 0 !important;
+    background-color: #f3f3f3;
+}
+
+#auto-gas-calculator .auto-gas-calculator-section {
+    padding: 25px 0px 0px 0px;
+}
+
+#auto-gas-calculator .pd-bottom-20 {
+    padding-bottom: 20px;
+}
+
+#auto-gas-calculator .auto-gas-calculator-section .auto-gas-calculator-section-title {
+    color: #000;
+    font-size: 18px;
+    display: block;
+    margin-bottom: 6px;
+}
+
+#auto-gas-calculator .results-section-title-result {
+    font-size: 20px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+#auto-gas-calculator .auto-gas-calculator-section_row {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+}
+
+#auto-gas-calculator .auto-gas-calculator-section_1 {
+    width: calc(25% - 12px);
+}
+
+#auto-gas-calculator .auto-gas-calculator-section_2 {
+    width: calc(75% - 12px);
+}
+
+#auto-gas-calculator .auto-gas-calculator-section_1_2 {
+    width: 100%
+}
+
+/* Стили для выбора автомобиля */
+#auto-gas-calculator .vehicle-options, #auto-gas-calculator .gas-options, #auto-gas-calculator .owner-options {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#auto-gas-calculator .vehicle-option, #auto-gas-calculator .gas-option, #auto-gas-calculator .owner-option {
+    flex: 1;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 6px;
+    padding-top: 9px;
+    padding-bottom: 9px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+#auto-gas-calculator .gas-option-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+@media (max-width: 900px) {
+    #auto-gas-calculator .vehicle-option, #auto-gas-calculator .gas-option, #auto-gas-calculator .owner-option {
+        min-width: calc(50% - 20px);
+    }
+}
+
+@media (max-width: 600px) {
+    #auto-gas-calculator .vehicle-option, #auto-gas-calculator .gas-option, #auto-gas-calculator .owner-option {
+        min-width: 100%;
+    }
+}
+
+#auto-gas-calculator .vehicle-option:hover, #auto-gas-calculator .gas-option:hover, #auto-gas-calculator .owner-option:hover {
+    background: #0289e3;
+    color: #fff;
+}
+
+#auto-gas-calculator .vehicle-option .vehicle-icon {
+    width: 36px;
+    height: 36px;
+}
+
+#auto-gas-calculator .vehicle-option:hover .vehicle-icon svg {
+    stroke: #fff;
+}
+
+#auto-gas-calculator .vehicle-option.active, #auto-gas-calculator .gas-option.active, #auto-gas-calculator .owner-option.active {
+    background-color: #0289e3;
+    color: #fff;
+}
+
+#auto-gas-calculator .vehicle-option.active .vehicle-icon svg {
+    stroke: #fff;
+}
+
+#auto-gas-calculator .gas-option.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#auto-gas-calculator .gas-column {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+#auto-gas-calculator .vehicle-icon, #auto-gas-calculator .gas-icon, #auto-gas-calculator .owner-icon {
+
+}
+
+#auto-gas-calculator .gas-option {
+    text-align: left !important;
+    align-items: flex-start !important;
+}
+
+#auto-gas-calculator .vehicle-title, #auto-gas-calculator .gas-title, #auto-gas-calculator .owner-title {
+    font-size: 16px;
+}
+
+#auto-gas-calculator .injection-options {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+#auto-gas-calculator .injection-option {
+    flex: 1;
+    min-width: 220px;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 12px 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+#auto-gas-calculator .injection-option:hover:not(.disabled) {
+    background: #0289e3;
+    color: #fff;
+}
+
+#auto-gas-calculator .injection-option.active {
+    background-color: #0289e3;
+    color: #fff;
+}
+
+#auto-gas-calculator .injection-option.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#auto-gas-calculator .injection-title {
+    font-size: 16px;
+}
+
+#auto-gas-calculator .injection-hint {
+    font-size: 13px;
+    margin-top: 4px;
+    opacity: 0.85;
+}
+
+#auto-gas-calculator .vehicle-title b {
+    font-weight: 700;
+}
+
+#auto-gas-calculator .mileage-input, #auto-gas-calculator .price-input {
+    width: 100%;
+}
+
+#auto-gas-calculator .mileage-input label, #auto-gas-calculator .price-input label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #555;
+}
+
+#auto-gas-calculator .mileage-input input, #auto-gas-calculator .price-input input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    text-align: center;
+    overflow: hidden !important;
+}
+
+/* Новые стили для контейнера поля пробега */
+
+/* Стили для выбора региона */
+#auto-gas-calculator select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #fff;
+    font-size: 16px;
+}
+
+#auto-gas-calculator p:not(:last-child){
+    margin-bottom: 1rem;
+}
+
+#auto-gas-calculator h4, #auto-gas-calculator .h4 {
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+
+#auto-gas-calculator h5, #auto-gas-calculator .h5 {
+    font-weight: 600;
+    font-size: 1.125rem;
+}
+
+#auto-gas-calculator svg {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+    color: inherit;
+}
+
+/* Стили для результатов расчета */
+#auto-gas-calculator .results-section {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 20px 20px 20px 20px;
+    margin-top: 20px;
+
+}
+
+#auto-gas-calculator .margin-0 {
+    margin: 0;
+}
+
+#auto-gas-calculator .results-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#auto-gas-calculator .result-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 15px;
+    background-color: #fff;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+#auto-gas-calculator .result-item.highlight {
+    background-color: #f0f9ff;
+    border-left: 4px solid #3498db;
+    font-weight: 600;
+}
+
+#auto-gas-calculator .result-label {
+    color: #333;
+}
+
+#auto-gas-calculator .result-value {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+/* Стили для таблицы результатов расчета */
+#auto-gas-calculator .results-table {
+    margin-top: 15px;
+}
+
+#auto-gas-calculator .results-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#auto-gas-calculator .results-table td {
+    padding: 8px 12px;
+    border: 1px solid #999;
+}
+
+
+#auto-gas-calculator .results-table td:nth-child(1),
+#auto-gas-calculator .results-table td:nth-child(3) {
+    width: 30%;
+    text-align: right;
+    font-weight: 500;
+}
+
+#auto-gas-calculator .results-table td:nth-child(2),
+#auto-gas-calculator .results-table td:nth-child(4) {
+    width: 20%;
+    text-align: left;
+}
+
+#auto-gas-calculator .amount-bold {
+    font-weight: 700;
+}
+
+#auto-gas-calculator .amount-red {
+    color: #0289e3;
+}
+
+/* Стили для опции среднего расхода топлива */
+#auto-gas-calculator .fuel-consumption-option {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#auto-gas-calculator .fuel-consumption-label {
+    display: block;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+#auto-gas-calculator .fuel-consumption-inputs,
+#auto-gas-calculator .mileage-inputs {
+    display: flex;
+    justify-content: center;
+
+}
+
+#auto-gas-calculator .fuel-consumption-section,
+#auto-gas-calculator .mileage-control-section {
+    margin-top: 6px;
+}
+
+#auto-gas-calculator .fuel-consumption-input-container,
+#auto-gas-calculator .mileage-input-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+#auto-gas-calculator .fuel-input-container {
+    position: relative;
+}
+
+#auto-gas-calculator .fuel-input-container input {
+    width: 100%;
+    padding: 8px 65px 8px 10px;
+    border: 2px solid #e0e0e0 !important;
+    border-radius: 3px !important;
+    font-size: 16px !important;
+    background-color: #fff;
+}
+
+#auto-gas-calculator .fuel-input-container input:hover {
+    width: 100%;
+    padding: 8px 65px 8px 10px;
+    border: 2px solid #e0e0e0 !important;
+    border-radius: 3px !important;
+    font-size: 16px !important;
+    background-color: #fff;
+}
+
+#auto-gas-calculator .fuel-unit {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #555;
+    font-size: 14px;
+}
+
+#auto-gas-calculator .fuel-consumption-slider {
+    width: 100%;
+    cursor: pointer;
+    height: 8px;
+    background: #e0e0e0;
+    border-radius: 5px;
+    outline: none;
+    position: relative;
+    top: -15px;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+#auto-gas-calculator .fuel-consumption-slider::-webkit-slider-thumb {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    background: #0289e3;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+#auto-gas-calculator .fuel-consumption-slider::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    background: #0289e3;
+    border-radius: 50%;
+    cursor: pointer;
+    border: none;
+}
+
+/* Стили для опции бонусной программы */
+#auto-gas-calculator .bonus-option {
+    margin-top: 15px;
+    text-align: center;
+}
+
+#auto-gas-calculator .checkbox-container {
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+    padding-left: 30px;
+    color: #fff;
+}
+
+#auto-gas-calculator .checkbox-container input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+
+#auto-gas-calculator .checkbox-container input:checked + .checkbox-label::before {
+    background-color: #0289e3;
+    border-color: #0289e3;
+}
+
+#auto-gas-calculator .checkbox-container .checkbox-label {
+    font-size: 14px;
+}
+
+#auto-gas-calculator .checkbox-container .checkbox-label::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 18px;
+    height: 18px;
+    border: 2px solid #fff;
+    background-color: transparent;
+    border-radius: 3px;
+}
+
+#auto-gas-calculator .checkbox-container input:checked + .checkbox-label::after {
+    content: "";
+    position: absolute;
+    left: 6px;
+    top: 3px;
+    width: 5px;
+    height: 10px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+/* Стили для опции лизинга - ОБНОВЛЕННЫЕ */
+#auto-gas-calculator .leasing-option {
+    margin-top: 15px;
+    text-align: left;
+}
+
+#auto-gas-calculator .leasing-input-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#auto-gas-calculator .leasing-display-container {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#auto-gas-calculator .leasing-percentage-display {
+    display: flex;
+    align-items: center;
+
+    min-width: 80px;
+    justify-content: flex-start;
+
+}
+
+#auto-gas-calculator .percentage-icon {
+
+    color: #0289e3;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    font-weight: bold;
+    margin-right: 4px;
+}
+
+#auto-gas-calculator .percentage-value {
+    font-size: 24px;
+    font-weight: bold;
+    color: #111;
+}
+
+#auto-gas-calculator .leasing-slider {
+    flex-grow: 1;
+    cursor: pointer;
+    height: 8px;
+    background: #e0e0e0;
+    border-radius: 5px;
+    outline: none;
+    appearance: none;
+    width: 100%;
+    -webkit-appearance: none;
+}
+
+#auto-gas-calculator .leasing-slider::-webkit-slider-thumb {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    background: #0289e3;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+#auto-gas-calculator .leasing-slider::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    background: #0289e3;
+    border-radius: 50%;
+    cursor: pointer;
+    border: none;
+}
+
+#auto-gas-calculator .leasing-range-labels {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+    padding: 0 10px;
+}
+
+#auto-gas-calculator .range-min, #auto-gas-calculator .range-max {
+    font-size: 14px;
+    color: #666;
+    font-weight: 500;
+}
+
+#auto-gas-calculator h2, #auto-gas-calculator .h2 {
+    font-size: 2.25rem;
+    line-height: 1.3;
+    font-weight: 600;
+}
+
+@media screen and (max-width: 1440px) {
+    #auto-gas-calculator h2, #auto-gas-calculator .h2 {
+        font-size: 1.875rem;
+    }
+}
+
+@media screen and (max-width: 1180px) {
+    #auto-gas-calculator h2, #auto-gas-calculator .h2 {
+        font-size: 1.5rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    #auto-gas-calculator h2, #auto-gas-calculator .h2 {
+        font-size: 1.125rem;
+    }
+}
+
+@media (max-width: 900px) {
+    #auto-gas-calculator {
+        padding: 0 10px;
+    }
+
+    #auto-gas-calculator .auto-gas-calculator {
+        padding: 0px 0px 0px 0px;
+    }
+
+    #auto-gas-calculator .container .content {
+        width: 100%;
+    }
+
+    #auto-gas-calculator > h2 {
+        margin-bottom: 10px;
+    }
+
+    #auto-gas-calculator .fuel-consumption-section {
+        margin-top: 10px;
+    }
+
+    #auto-gas-calculator .auto-gas-calculator-section {
+        flex-direction: column;
+        padding-top: 0px;
+    }
+
+    #auto-gas-calculator .vehicle-options, #auto-gas-calculator .gas-options {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    #auto-gas-calculator .vehicle-option {
+        width: 31%;
+        min-width: 31%;
+    }
+
+    #auto-gas-calculator .auto-gas-calculator-section_2, #auto-gas-calculator .auto-gas-calculator-section_1 {
+        width: 100%;
+
+    }
+
+    #auto-gas-calculator .mob-row {
+        flex-direction: row;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+
+    .mob-row-col {
+        width: 48%;
+        margin-top: 0px;
+        min-width: 48%;
+    }
+
+    .bonus-option .checkbox-label {
+        font-size: 11px;
+    }
+
+    .checkbox-container {
+        padding-left: 20px;
+    }
+
+    .checkbox-container .checkbox-label::before {
+        width: 14px;
+        height: 14px;
+    }
+
+    .checkbox-container input:checked + .checkbox-label::after {
+        left: 5px;
+        top: 3px;
+        width: 4px;
+        height: 7px;
+    }
+
+    /* Адаптивные стили для лизингового слайдера */
+    .leasing-display-container {
+        flex-direction: column;
+        gap: 10px;
+        align-items: stretch;
+    }
+
+
+}
+
+#auto-gas-calculator .flex-row-gas {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    width: 200px;
+}
+
+#auto-gas-calculator .flex-row-gas .gas-title {
+    font-size: 20px;
+}
+
+#auto-gas-calculator .flex-row-gas {
+    align-items: center;
+    align-content: flex-start;
+}
+
+
+/* Стили для адаптивной таблицы */
+#auto-gas-calculator .results-container {
+    width: 100%;
+    gap: 0px;
+}
+
+#auto-gas-calculator .results-row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#auto-gas-calculator .results-item {
+    display: flex;
+    flex: 1 0 50%;
+    min-width: 250px;
+    align-items: center;
+    padding: 10px;
+    border: 1px solid #c9c9c9;
+    margin-right: -1px;
+    margin-bottom: -1px;
+}
+
+#auto-gas-calculator .results-label {
+    font-weight: normal;
+    padding-right: 5px;
+    font-size: 16px;
+}
+
+#auto-gas-calculator .results-value {
+    font-weight: bold;
+}
+
+#auto-gas-calculator .amount-red {
+    color: #e74c3c;
+}
+
+/* Медиа-запрос для мобильных устройств */
+@media (max-width: 767px) {
+    .results-item {
+        flex: 1 0 100%;
+    }
+}
+
+#auto-gas-calculator .results-section-note {
+    font-size: 12px !important;
+    color: #555 !important;
+    margin-top: 10px !important;
+    text-align: center !important;
+    font-style: italic !important;
+}
+
+/* --- Стили модальных окон --- */
+#auto-gas-calculator .modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+#auto-gas-calculator .modal-content {
+    background-color: #fff;
+    padding: 25px 30px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 600px;
+    position: relative;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+#auto-gas-calculator .modal-content h3 {
+    margin-top: 0;
+    color: #333;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+#auto-gas-calculator .modal-content h5 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#auto-gas-calculator .modal-content p {
+    font-size: 1em;
+    line-height: 1.6;
+    color: #555;
+}
+
+#auto-gas-calculator .modal-close-button {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 2em;
+    color: #888;
+    cursor: pointer;
+    line-height: 1;
+}
+
+#auto-gas-calculator .modal-close-button:hover {
+    color: #333;
+}
+
+/* --- Стили для анимаций перехода Alpine.js для модальных окон --- */
+[x-show^="show"][x-transition] {
+    transition: opacity 0.3s ease;
+}
+
+[x-show^="show"][x-transition\:enter],
+[x-show^="show"][x-transition\:leave-to] {
+    opacity: 0;
+}
+
+[x-show^="show"][x-transition\:enter-to],
+[x-show^="show"][x-transition\:leave] {
+    opacity: 1;
+}
+
+/* --- Стили для toggle switch чекбоксов скидок --- */
+#auto-gas-calculator .discount-checkbox {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 8px;
+}
+
+#auto-gas-calculator .toggle-switch {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 24px;
+    margin-right: 10px;
+}
+
+#auto-gas-calculator .toggle-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+#auto-gas-calculator .toggle-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: 0.3s;
+    border-radius: 24px;
+}
+
+#auto-gas-calculator .toggle-slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.3s;
+    border-radius: 50%;
+}
+
+#auto-gas-calculator .toggle-switch input:checked + .toggle-slider {
+    background-color: #0289e3;
+}
+
+#auto-gas-calculator .toggle-switch input:checked + .toggle-slider:before {
+    transform: translateX(20px);
+}
+
+#auto-gas-calculator .discount-checkbox .checkbox-label {
+    font-size: 14px;
+    color: #111;
+    cursor: pointer;
+    max-width: 80%;
+}
+
+#auto-gas-calculator .leasing-container {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 20px 20px 20px 20px;
+    margin-top: 20px;
+    display: flex;
+}
+
+/* Стили для информации о лимите лизинга */
+#auto-gas-calculator .leasing-limit-info {
+    margin-top: 8px;
+    text-align: center;
+}
+
+#auto-gas-calculator .leasing-limit-info small {
+    color: #666;
+    font-size: 12px;
+}
+
+#auto-gas-calculator .lising-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+#auto-gas-calculator .leasing-col {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#auto-gas-calculator .leasing-row {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+@media (max-width: 900px) {
+    #auto-gas-calculator .leasing-row {
+        flex-direction: column !important;
+    }
+
+    #auto-gas-calculator .leasing-col {
+        width: 100%;
+    }
+}
+
+#auto-gas-calculator * {
+    all: revert-layer;
+    margin: 0;
+    padding: 0;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    outline: 0;
+}

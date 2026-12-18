@@ -1,8 +1,9 @@
 <?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
+$APPLICATION->SetPageProperty("description", "Италгаз поставляет и устанавливает итальянское ГБО, адаптированное для российского рынка.");
 $APPLICATION->SetTitle("Главная");
 
 $APPLICATION->SetPageProperty("main_page", "Y");
-$APPLICATION->SetPageProperty("show_map", "Y");?><?$APPLICATION->IncludeComponent(
+/*$APPLICATION->SetPageProperty("show_map", "Y");?><?$APPLICATION->IncludeComponent(
 	"neti:serv.calculator",
 	".default",
 	Array(
@@ -12,7 +13,16 @@ $APPLICATION->SetPageProperty("show_map", "Y");?><?$APPLICATION->IncludeComponen
 		"IBLOCKS" => "6",
 		"IBLOCK_TYPE" => "info"
 	)
-);?> <section class="ptb-xxl bg-grey">
+);*/?>
+
+<section style="margin-bottom: -6px;"><iframe onload="iFrameHeight(this)" id="blockrandom-138" name="" src="https://calculator.omvlgbo.ru/calculator/index.html" width="100%" height="300" scrolling="auto" frameborder="0" title="Калькулятор IFRAME" class="wrapper" style="height: 832px;">
+	Без IFrame</iframe>
+    <div class="zayavka">
+        <a href="/zayavka-na-ustanovky/" class=" button button_primary">Записаться на установку</a>
+    </div>
+
+</section>	
+<section class="ptb-xxl bg-grey">
 <div class="content">
 	<div class="main-page__text">
 		<div class="mb-m h2">

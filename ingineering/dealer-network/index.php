@@ -1,10 +1,10 @@
 <?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
 $APPLICATION->SetPageProperty("show_map", "Y");
 $APPLICATION->AddViewContent('header-dynamic-button', 'Стать партнером');
-$APPLICATION->AddViewContent('header-button-script', "<script data-b24-form='click/64/itkue2' data-skip-moving='true'> (function(w,d,u){ var
+$APPLICATION->AddViewContent('header-button-script', "<script data-b24-form='click/79/yk4xog' data-skip-moving='true'> (function(w,d,u){ var
 s=d.createElement('script');s.async=true;s.src=u+'?'+(Date.now()/180000|0); var
 h=d.getElementsByTagName('script')[0];h.parentNode.insertBefore(s,h); })
-(window,document,'https://bitrix.italgas.ru/upload/crm/form/loader_64_itkue2.js'); </script>");
+(window,document,'https://bitrix.italgas.ru/upload/crm/form/loader_79_yk4xog.js'); </script>");
 $APPLICATION->SetTitle("Дилерская сеть");
 $APPLICATION->IncludeComponent(
     "neti:inc.header",

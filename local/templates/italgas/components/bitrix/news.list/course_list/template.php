@@ -23,7 +23,9 @@ $this->setFrameMode(true);
     <div class="g-col g-col_25 g-col_l-auto">
         <a href="<?=$arItem['DETAIL_PAGE_URL']; ?>" class="course-card">
             <span class="course-card__name"><? echo $arItem["NAME"] ?></span>
-            <span class="course-card__date">01.03.2021 - 07.03.2021</span>
+            
+            <span class="course-card__date"><?=$arItem["PROPERTIES"]['ATT_DATES']['VALUE']?></span>
+
             <span class="course-card__icon">
                 <svg>
                     <use xlink:href="#icon-doc"></use>

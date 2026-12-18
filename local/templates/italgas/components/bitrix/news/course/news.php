@@ -54,7 +54,7 @@ $this->setFrameMode(true);
                         "PARENT_SECTION_CODE" => "",
                         "PREVIEW_TRUNCATE_LEN" => "",
                         "PROPERTY_CODE" => array(
-                            0 => "",
+                            0 => "ATT_DATES",
                             1 => "",
                         ),
                         "SET_BROWSER_TITLE" => "N",

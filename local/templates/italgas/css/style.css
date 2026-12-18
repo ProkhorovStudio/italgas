@@ -81,7 +81,11 @@ body {
   overflow-x: hidden;
   font-weight: 300;
 }
-
+.zayavka{
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 50px;
+}
 @media screen and (max-width: 1440px) {
   body {
     font-size: 1rem;
@@ -1478,7 +1482,9 @@ p:not(:last-child) {
   font-size: 0.875rem;
   top: 2px;
 }
-
+.footer__link{
+  display: block;
+}
 @media screen and (max-width: 1180px) {
   .form__label {
     font-size: 1rem;
@@ -1631,6 +1637,13 @@ p:not(:last-child) {
 @media screen and (max-width: 768px) {
   .header__menu .menu_aside {
     padding-left: 30px;
+  }
+  .mobile-d{
+    display: block !important;
+  }
+  .copyright{
+    margin-top: 15px;
+    display: block;
   }
 }
 
@@ -2502,7 +2515,7 @@ p:not(:last-child) {
   left: 50%;
   -webkit-transform: translateX(-50%);
   transform: translateX(-50%);
-  margin-top: 10px;
+  margin-top: 50px;
 }
 
 .footer__bottom {
@@ -5146,4 +5159,14 @@ p:not(:last-child) {
   background-color: #ffebcb;
   padding: 10px;
   font-weight: 400;
+}
+.footer__bottom-developers{
+  background: #202932;
+  padding-bottom: 20px;
+  font-size: 14px;
+  justify-content: center;
+}
+.footer__bottom-developers a{
+  display: block;
+  text-align: center;
 }

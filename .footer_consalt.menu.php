@@ -1,44 +1,39 @@
 <?
 $aMenuLinks = Array(
-    Array(
-        "Консталтинг",
-        "/consulting/",
-        Array(),
-        Array(),
-        ""
-    ),
-    Array(
-        "Обучение/Календарь",
-        "/consulting/course/",
-        Array(),
-        Array(),
-        ""
-    ),
-    Array(
-        "Финансовые услуги",
-        "/consulting/financial-services/",
-        Array(),
-        Array(),
-        ""
-    ),
-    Array(
-        "Регистрация ГБО",
-        "/consulting/registration-gbo/",
-        Array(),
-        Array(),
-        ""
-    ),
-    Array(
-        "Субсидии",
-        "/consulting/subsidies/",
-        Array(),
-        Array(),
-        ""
-    ),
-
+	Array(
+		"Консалтинг", 
+		SITE_DIR."/consulting/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"Обучение/Календарь", 
+		SITE_DIR."/consulting/course/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"Финансовые услуги", 
+		SITE_DIR."/consulting/financial-services/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"Регистрация ГБО", 
+		SITE_DIR."/consulting/registration-gbo/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"Субсидии", 
+		SITE_DIR."/consulting/subsidies/", 
+		Array(), 
+		Array(), 
+		"" 
+	)
 );
 ?>
-
-
-
-

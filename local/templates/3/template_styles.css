@@ -1618,3 +1618,6 @@ a.button-red:hover{
 
 !* STANDART BLOCKS END*!
 */
+.b24-window-scrollable{
+    overflow-y: hidden !important;
+}

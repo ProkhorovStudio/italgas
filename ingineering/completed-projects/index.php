@@ -45,6 +45,7 @@ $APPLICATION->IncludeComponent(
 		"DETAIL_PROPERTY_CODE" => array(
 			0 => "DATE",
 			1 => "FEATURES",
+			2 => "",
 		),
 		"DETAIL_SET_CANONICAL_URL" => "N",
 		"DISPLAY_BOTTOM_PAGER" => "Y",
@@ -80,7 +81,7 @@ $APPLICATION->IncludeComponent(
 		"PREVIEW_TRUNCATE_LEN" => "120",
 		"SEF_MODE" => "Y",
 		"SET_LAST_MODIFIED" => "N",
-		"SET_STATUS_404" => "N",
+		"SET_STATUS_404" => "Y",
 		"SET_TITLE" => "Y",
 		"SHOW_404" => "N",
 		"SORT_BY1" => "ACTIVE_FROM",

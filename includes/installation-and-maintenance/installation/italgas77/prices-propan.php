@@ -24,13 +24,13 @@
 				 OMVL
 			</td>
 			<td class="table__data">
-				 36000 руб
+				 80000 руб
 			</td>
 			<td class="table__data">
-				 58000 руб
+				 120000 руб
 			</td>
 			<td class="table__data">
-				 58000 руб
+				 150000 руб
 			</td>
 		</tr>
 		<tr>
@@ -38,13 +38,27 @@
 				 Saver
 			</td>
 			<td class="table__data">
-				 34000 руб
+				 80000 руб
 			</td>
 			<td class="table__data">
-				 56000 руб
+				 12000 руб
 			</td>
 			<td class="table__data">
-				 57000 руб
+				 150000 руб
+			</td>
+		</tr>
+		<tr>
+			<td colspan="1">
+				 &nbsp;G4
+			</td>
+			<td colspan="1">
+				 &nbsp;40000 руб
+			</td>
+			<td colspan="1">
+				 &nbsp;
+			</td>
+			<td colspan="1">
+				 &nbsp;
 			</td>
 		</tr>
 		</tbody>
@@ -96,10 +110,10 @@
  <i><abbr style="border-bottom: 1px dotted;" title="установка гбо предполагает размещение цилиндрического баллона гбо объемом 50-60 литров, мультиклапана гбо, прокладку газовой магистрали, подключение редуктора гбо, подключение блока управления гбо 4 поколения для автомобилей с 4х цилиндровым двигателем">50-60&nbsp;л, цилиндрический</abbr></i>
 			</td>
 			<td align="center" class="table__data">
-				 34&nbsp;000&nbsp;руб.
+				 80 000&nbsp;руб.
 			</td>
 			<td align="center" class="table__data">
-				 36&nbsp;000&nbsp;руб.&nbsp;<br>
+				 80 000&nbsp;руб.&nbsp;<br>
 			</td>
 		</tr>
 		<tr>
@@ -107,10 +121,10 @@
  <i><abbr style="border-bottom: 1px dotted;" title="установка гбо предполагает размещение тороидального баллона гбо объемом 42-53 литра, мультиклапана гбо, прокладку газовой магистрали, подключение редуктора гбо, подключение блока управления гбо 4 поколения для автомобилей с 4х цилиндровым двигателем">42-53&nbsp;л, тороидальный</abbr></i>
 			</td>
 			<td align="center" class="table__data">
-				 36&nbsp;000&nbsp;руб.<br>
+				 80 000&nbsp;руб.<br>
 			</td>
 			<td align="center" class="table__data">
-				 39&nbsp;000&nbsp;руб.&nbsp;<br>
+				 80 000&nbsp;руб.&nbsp;<br>
 			</td>
 		</tr>
 		</tbody>
@@ -131,10 +145,10 @@
  <i><abbr style="border-bottom: 1px dotted;" title="установка гбо предполагает размещение цилиндрического баллона гбо объемом 80-100 литров, мультиклапана гбо, прокладку газовой магистрали, подключение редуктора гбо, подключение блока управления гбо 4 поколения для автомобилей с 6 цилиндровым двигателем">80-100&nbsp;л, цилиндрический</abbr></i>
 			</td>
 			<td align="center" class="table__data">
-				 56&nbsp;000&nbsp;руб.&nbsp;<br>
+				 120 000&nbsp;руб.&nbsp;<br>
 			</td>
 			<td align="center" class="table__data">
-				 58&nbsp;000&nbsp;руб.&nbsp;<br>
+				 120 000&nbsp;руб.&nbsp;<br>
 			</td>
 		</tr>
 		<tr>
@@ -142,10 +156,10 @@
  <i><abbr style="border-bottom: 1px dotted;" title="установка гбо предполагает размещение тороидального баллона гбо объемом 53-65 литра, мультиклапана гбо, прокладку газовой магистрали, подключение редуктора гбо, подключение блока управления гбо 4 поколения для автомобилей с 6 цилиндровым двигателем">53-65&nbsp;л, тороидальный</abbr></i>
 			</td>
 			<td align="center" class="table__data">
-				 56&nbsp;000&nbsp;руб.&nbsp;<br>
+				 120 000&nbsp;руб.&nbsp;<br>
 			</td>
 			<td align="center" class="table__data">
-				 58&nbsp;000&nbsp;руб.&nbsp;<br>
+				 120 000&nbsp;руб.&nbsp;<br>
 			</td>
 		</tr>
 		<tr>
@@ -153,10 +167,10 @@
  <i><abbr style="border-bottom: 1px dotted;" title="установка гбо предполагает размещение тороидального баллона гбо объемом 75-95 литра, мультиклапана гбо, прокладку газовой магистрали, подключение редуктора гбо, подключение блока управления гбо 4 поколения для автомобилей с 6 цилиндровым двигателем">75-95&nbsp;л, тороидальный</abbr></i>
 			</td>
 			<td align="center" class="table__data">
-				 57&nbsp;500&nbsp;руб.&nbsp;<br>
+				 120 000&nbsp;руб.&nbsp;<br>
 			</td>
 			<td align="center" class="table__data">
-				 62&nbsp;000&nbsp;руб.&nbsp;<br>
+				 120 000&nbsp;руб.&nbsp;<br>
 			</td>
 		</tr>
 		</tbody>
@@ -177,10 +191,10 @@
  <i><abbr style="border-bottom: 1px dotted;" title="установка гбо предполагает размещение цилиндрического баллона гбо объемом 80-100 литров, мультиклапана гбо, прокладку газовой магистрали, подключение редуктора гбо, подключение блока управления гбо 4 поколения для 8 цилиндрового двигателя">80-100&nbsp;л, цилиндрический</abbr></i>
 			</td>
 			<td align="center" class="table__data">
-				 57&nbsp;000&nbsp;руб.&nbsp;<br>
+				 150 000&nbsp;руб.&nbsp;<br>
 			</td>
 			<td align="center" class="table__data">
-				 58&nbsp;000&nbsp;руб.&nbsp;<br>
+				 150 000&nbsp;руб.&nbsp;<br>
 			</td>
 		</tr>
 		<tr>
@@ -188,10 +202,10 @@
  <i><abbr style="border-bottom: 1px dotted;" title="установка гбо предполагает размещение тороидального баллона гбо объемом 53-65 литра, мультиклапана гбо, прокладку газовой магистрали, подключение редуктора гбо, подключение блока управления гбо 4 поколения для автомобилей с 8 цилиндровым двигателем">53-65&nbsp;л, тороидальный</abbr></i>
 			</td>
 			<td align="center" class="table__data">
-				 57&nbsp;000&nbsp;руб.&nbsp;<br>
+				 150 000&nbsp;руб.&nbsp;<br>
 			</td>
 			<td align="center" class="table__data">
-				 58&nbsp;000&nbsp;руб.&nbsp;<br>
+				 150 000&nbsp;руб.&nbsp;<br>
 			</td>
 		</tr>
 		<tr>
@@ -199,10 +213,10 @@
  <i><abbr style="border-bottom: 1px dotted;" title="установка гбо предполагает размещение тороидального баллона гбо объемом 75-95 литра, мультиклапана гбо, прокладку газовой магистрали, подключение редуктора гбо, подключение блока управления гбо 4 поколения для автомобилей с 8 цилиндровым двигателем">75-95&nbsp;л, тороидальный</abbr></i>
 			</td>
 			<td align="center" class="table__data">
-				 71&nbsp;000&nbsp;руб.&nbsp;<br>
+				 150 000&nbsp;руб.&nbsp;<br>
 			</td>
 			<td align="center" class="table__data">
-				 72&nbsp;000&nbsp;руб.&nbsp;<br>
+				 150 000&nbsp;руб.&nbsp;<br>
 			</td>
 		</tr>
 		</tbody>

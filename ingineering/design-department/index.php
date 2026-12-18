@@ -1,11 +1,11 @@
 <?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
 $APPLICATION->SetTitle("Конструкторское бюро");
 $APPLICATION->AddViewContent('header-dynamic-button', 'Рассчитать проект');
-$APPLICATION->AddViewContent('header-button-script', "<script data-b24-form='click/66/62uq00' data-skip-moving='true'>
+$APPLICATION->AddViewContent('header-button-script', "<script data-b24-form='click/79/yk4xog' data-skip-moving='true'>
         (function(w,d,u){
                 var s=d.createElement('script');s.async=true;s.src=u+'?'+(Date.now()/180000|0);
                 var h=d.getElementsByTagName('script')[0];h.parentNode.insertBefore(s,h);
-        })(window,document,'https://bitrix.italgas.ru/upload/crm/form/loader_66_62uq00.js');
+        })(window,document,'https://bitrix.italgas.ru/upload/crm/form/loader_79_yk4xog.js');
 </script>");
 $APPLICATION->IncludeComponent(
     "neti:inc.header",

@@ -1,11 +1,18 @@
 <?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
 $APPLICATION->SetTitle("Финансовые услуги");
 $APPLICATION->AddViewContent('header-dynamic-button', 'Задать вопрос');
-$APPLICATION->AddViewContent('header-button-script', "<script data-b24-form='click/61/mvjhiv' data-skip-moving='true'>
-        (function(w,d,u){
-                var s=d.createElement('script');s.async=true;s.src=u+'?'+(Date.now()/180000|0);
-                var h=d.getElementsByTagName('script')[0];h.parentNode.insertBefore(s,h);
-        })(window,document,'https://bitrix.italgas.ru/upload/crm/form/loader_61_mvjhiv.js');
+$APPLICATION->AddViewContent('header-button-script', "<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        var buttons = document.querySelectorAll('.page-top__button a, .page-top__button button');
+        buttons.forEach(function(btn) {
+            if(btn.textContent.trim() === 'Задать вопрос') {
+                btn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    location.href = 'https://max.ru/id5047179754_bot';
+                });
+            }
+        });
+    });
 </script>");
 $APPLICATION->IncludeComponent(
     "neti:inc.header",
@@ -21,142 +28,201 @@ $APPLICATION->IncludeComponent(
 		<div class="mb-xxl">
 			<div class="g-row g-row_wrap">
 				<div class="g-col mb-s">
-					<h2>Лизинг газобаллонного оборудования</h2>
+					<h2>Что может быть лучше OMVL и SAVER? Только OMVL и SAVER в рассрочку!</h2>
 					<p>
 						 &nbsp;
 					</p>
 					<p>
- <b>Переведите свой парк на газобаллонное оборудование без вложений</b>
-<p>
-						 ITALGAS&nbsp;предоставит полный комплект сертифицированного итальянского оборудования, авторизованный сервисный центр выполнит работы, CTRL Лизинг профинансирует переоборудование «под ключ».
+						 Выберите дилера из списка, отмеченного значком <img width="30" alt="382297e7dacbbf0a3c44bd553fc9af50.png" src="/upload/medialibrary/fe2/go7l6asvuspm2otc0y61w0w0iviegedz.png" height="30" title="382297e7dacbbf0a3c44bd553fc9af50.png"> , и воспользуйтесь эксклюзивной возможностью получить рассрочку на 6 месяцев без переплат.
 					</p>
+ <a href="https://omvlgbo.ru/services/">Открыть список установочных центров</a><br>
+					<br>
+					<p>
+						 Для оформления заявки Вам потребуется только паспорт и телефон. Заявку можно подать дистанционно - вам поможет сотрудник сервиса.
 					</p>
 					<p>
- <b><br>
- </b>
+						 Вероятность одобрения до 95%. Вы получите решение от банка в течение 2х минут и в случае согласия сразу сможете установить ГБО в рассрочку.
 					</p>
 					<p>
-						 &nbsp;
-					</p>
-					<table align="center" cellpadding="1" cellspacing="1" style="width: 100%">
-					<tbody>
-					<tr>
-						<td style="text-align: center;">
- <img width="150" alt="иконка_1.jpg" src="/upload/medialibrary/fa2/qdmub1l0vzvvo6xd29xmech4tui1ocy9.jpg" height="150" title="иконка_1.jpg"><br>
-						</td>
-						<td style="text-align: center;">
- <img width="150" alt="11.png" src="/upload/medialibrary/0d7/oy7nxxq4cap3gcp6vldolyfurq4i5xq6.png" height="150" title="11.png"><br>
-						</td>
-						<td style="text-align: center;">
- <img width="150" alt="иконка_2.jpg" src="/upload/medialibrary/623/lagzf3yejhhzgqcm3fjd9nk43xywxbg5.jpg" height="150" title="иконка_2.jpg"><br>
-						</td>
-					</tr>
-					<tr>
-						<td style="text-align: center;">
- <b>ДОПОЛНИТЕЛЬНЫЙ ДОХОД</b>
-						</td>
-						<td style="text-align: center;">
- <b>ПОВЫШЕНИЕ <br>
- </b><b>ЗАГРУЗКИ ПАРКА</b>
-						</td>
-						<td style="text-align: center;">
- <b>БЕЗ ВЛОЖЕНИЙ</b>
-						</td>
-					</tr>
-					<tr>
-						<td>
-							<div>
-								<p align="center">
-									 Аренда авто с ГБО дороже на 200 р./сутки. При загрузке в 27 дней в месяц парк <br>
-									 зарабатывает на 5400 руб. больше.
-								</p>
-							</div>
-						</td>
-						<td style="text-align: center;">
-							 Повышенный спрос у водителей на ГБО увеличивает загрузку парка, в среднем, на 20%.
-						</td>
-						<td style="text-align: center;">
-							 Лизинговый платеж за ГБО 2 300 – 3 600 р. в месяц. <br>
-							 Таким образом лизинг не стоит парку ничего - полностью оплачивается из доп. дохода.
-						</td>
-					</tr>
-					</tbody>
-					</table>
-					<p>
-						 &nbsp;
+						 &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;
 					</p>
 					<p>
+ <b>Пошаговая инструкция:</b>
 					</p>
-					<p>
-						 &nbsp;
-					</p>
-					<p>
-					</p>
-					<h4>Преимущества установки ГБО в лизинг:</h4>
-					<p>
-					</p>
-					<ul>
+					<ol>
 						<li>
-						Аванс от 0%;</li>
 						<p>
-						</p>
-						<li>Срок лизинга — 6−12 месяцев;<br>
- </li>
-						<p>
-						</p>
-						<li>Ежемесячный платеж — от 2 300 руб;
-						<p>
+							 Согласуйте стоимость ГБО ОМВЛ (OMVL)/SAVER с установкой и сообщите, что хотите воспользоваться рассрочкой.
 						</p>
  </li>
+						<li>
 						<p>
-						</p>
-						<li>Лизинговые платежи начинаются на 25 день после установки ГБО;
-						<p>
-						</p>
- </li>
-						<p>
-						</p>
-						<li>В лизинг полный цикл: комплект ГБО, установка, документы для ГИБДД;
-						<p>
+							 Перейдите по ссылке, полученной от сотрудника установочного центра и заполните заявку на оформление рассрочки.
 						</p>
  </li>
+						<li>
 						<p>
-						</p>
-						<li>Лизинг ГБО распространяется как на новые ТС, так и на б\у. Пропан, метан, газодизель;
-						<p>
-						</p>
- </li>
-						<p>
-						</p>
-						<li>Вне зависимости от формы покупки и владения самого авто: лизинг, кредит, собственные средства;
-						<p>
+							 В течение 2х минут банк одобрит или отклонит заявку. В случае одобрения вы получите СМС с кодом для подписания договора.
 						</p>
  </li>
+						<li>
 						<p>
-						</p>
-						<p>
-						</p>
-						<li>БЕЗ ДОПОЛНИТЕЛЬНЫХ РАСХОДОВ: страхование, комиссии и прочее.
-						<p>
+							 Оплачивайте ГБО равными частями в течение 6 месяцев.
 						</p>
  </li>
-					</ul>
- <br>
-					
+					</ol>
+					<p>
+						 &nbsp;
+					</p>
+					<p>
+						 Все об условиях рассрочки <a href="https://acdn.tinkoff.ru/static/documents/docs-all-about-installment-terms.pdf">https://acdn.tinkoff.ru/static/documents/docs-all-about-installment-terms.pdf</a>
+					</p>
+					<p>
+						 Как заполнить заявку на рассрочку или кредит <a href="https://acdn.tinkoff.ru/static/documents/docs-how-fill-out-an-application.pdf">https://acdn.tinkoff.ru/static/documents/docs-how-fill-out-an-application.pdf</a>
+					</p>
+					<p>
+						 &nbsp;
+					</p>
+					<p>
+					</p>
+					<h3>Экономьте с умом! Экономьте с ГБО ОМВЛ (OMVL)/SAVER.</h3>
+					<p>
+					</p>
+					<p>
+						 &nbsp;
+					</p>
+					<p>
+						 Если у вас остались вопросы вы всегда можете связаться с нами по телефону: 8 800 333-07-17
+					</p>
+					<p>
+						 &nbsp;
+					</p>
+					<div class="panel panel--1">
+						<div class="panel_title">
+							<h3>Установить ГБО OMVL и SAVER в рассрочку можно здесь:</h3>
+						</div>
+						<p>
+							 &nbsp;
+						</p>
+						<p class="panel_text">
+ <b>Москва и Московская область </b>
+						</p>
+						<p>
+ <a href="https://omvlgbo.ru/services/moscow-region/dolgoprudniy/italgaz-servis/">Италгаз Сервис</a> Долгопрудный, Лихачевский пр., д.33, корп.2 <a href="https://omvlgbo.ru/services/moscow-region/dolgoprudniy/italgaz-servis/">посмотреть СТО</a>
+						</p>
+						<p>
+ <b>Волгоград</b>
+						</p>
+						<p>
+ <a href="https://omvlgbo.ru/services/volgograd-region/volgograd/ags/">АвтоГазовые Системы</a> Волгоград, Дзержинский р-н., ул. Землячки, д. 43 <a href="https://omvlgbo.ru/services/volgograd-region/volgograd/ags/">посмотреть СТО</a>
+						</p>
+						<p>
+ <a href="https://omvlgbo.ru/services/volgograd-region/volgograd/avtogazovye-sistemy-4/">АвтоГазовые Системы</a> Волгоград, ул. Землячки, д. 39 <a href="https://omvlgbo.ru/services/volgograd-region/volgograd/avtogazovye-sistemy-4/">посмотреть СТО</a>
+						</p>
+						<p>
+ <b>Воронеж</b>
+						</p>
+						<p>
+ <a href="https://omvlgbo.ru/services/voronezh-region/voronezh/danilov-mihail-viktorovich-ip/">Автогаз 36</a> Воронеж, ул. 9 Января, д. 211 А <a href="https://omvlgbo.ru/services/voronezh-region/voronezh/danilov-mihail-viktorovich-ip/">посмотреть СТО</a>
+						</p>
+						<p>
+ <b>Димитровград</b>
+						</p>
+						<p>
+ <a href="https://omvlgbo.ru/services/ulyanovsk-region/dimitrovgrad/promsto/">ПромСТО</a> Димитровград, ул. Промышленная, д. 16г <a href="https://omvlgbo.ru/services/ulyanovsk-region/dimitrovgrad/promsto/">посмотреть СТО</a>
+						</p>
+						<p>
+ <b>Ейск</b>
+						</p>
+						<p>
+ <a href="https://omvlgbo.ru/services/krasnodar-region/eysk/strelcov-yueysk/">ЕйскЭкогаз</a> Ейск, Краснодарский край, ул. Армавирская, д. 235 <a href="https://omvlgbo.ru/services/krasnodar-region/eysk/strelcov-yueysk/">посмотреть СТО</a>
+						</p>
+						<p>
+ <b>Истра</b>
+						</p>
+						<p>
+ <a href="https://omvlgbo.ru/services/moscow-region/istra/ip-zubkov-syu/">ИП Зубков С.Ю.</a> Истра, Московская область, ул. Загородная, д. 1 <a href="https://omvlgbo.ru/services/moscow-region/istra/ip-zubkov-syu/">посмотреть СТО</a>
+						</p>
+						<p>
+ <b>Казань</b>
+						</p>
+						<p>
+ <a href="https://omvlgbo.ru/services/tatarstan-republic/kazan/puls-ooo-kazan-savelev-denis/">Шанс</a> Казань, ул. Аделя Кутуя, д. 90 <a href="https://omvlgbo.ru/services/tatarstan-republic/kazan/puls-ooo-kazan-savelev-denis/">посмотреть СТО</a>
+						</p>
+						<p>
+ <b>Кемерово </b>
+						</p>
+						<p>
+ <a href="https://omvlgbo.ru/services/kemerovo-region/kemerovo/ooo-gazmarket/">ГазМаркет </a> Кемерово, ул. Тухачевского, д.&nbsp;48, литер П, пом. 2 <a href="https://omvlgbo.ru/services/kemerovo-region/kemerovo/ooo-gazmarket/">посмотреть СТО</a>
+						</p>
+						<p>
+ <b>Краснодар</b>
+						</p>
+						<p>
+ <a href="https://omvlgbo.ru/services/krasnodar-region/krasnodar/progas/">ProGas</a> Краснодар, Ростовское шоссе, дом 50 <a href="https://omvlgbo.ru/services/krasnodar-region/krasnodar/progas/">посмотреть СТО</a>
+						</p>
+						<p>
+ <b>Липецк</b>
+						</p>
+						<p>
+ <a href="https://omvlgbo.ru/services/lipetsk-region/lipeck/ip-belokopytova/">Итал ГАЗ Липецк</a> Липецк, ул. Титова, д.26 <a href="https://omvlgbo.ru/services/lipetsk-region/lipeck/ip-belokopytova/">посмотреть СТО</a>
+						</p>
+						<p>
+ <b>Нижний Новгород</b>
+						</p>
+						<p>
+ <a href="https://omvlgbo.ru/services/novgorod-region/nizhniy-novgorod/vinil-tsentr/">Винил Центр</a> Нижний Новгород, ул. Фабричная, д.2к3 <a href="https://omvlgbo.ru/services/novgorod-region/nizhniy-novgorod/vinil-tsentr/">посмотреть СТО</a>
+						</p>
+						<p>
+ <b>Ростов</b>
+						</p>
+						<p>
+ <a href="https://omvlgbo.ru/services/rostov-region/rostov-na-donu/antropov-anatoliy-viktorovich-ip/">Италгаз Ростов</a> Ростов-на-Дону, ул. Орбитальная, д. 3Е <a href="https://omvlgbo.ru/services/rostov-region/rostov-na-donu/antropov-anatoliy-viktorovich-ip/">посмотреть СТО</a>
+						</p>
+						<p>
+ <b>Салават</b>
+						</p>
+						<p>
+ <a href="https://omvlgbo.ru/services/bashkortostan-republic/salavat/luxgas/">LUXGAS</a> Салават, ул. Нуриманова, 45 <a href="https://omvlgbo.ru/services/bashkortostan-republic/salavat/luxgas/">посмотреть СТО</a>
+						</p>
+						<p>
+ <b>Стерлитамак</b>
+						</p>
+						<p>
+ <a href="https://omvlgbo.ru/services/bashkortostan-republic/sterlitamak/luxgas-2/"> LUXGAS</a> Стерлитамак, ул. Профсоюзная, 14 <a href="https://omvlgbo.ru/services/bashkortostan-republic/sterlitamak/luxgas-2/">посмотреть СТО</a>
+						</p>
+						<p>
+ <b>Тверь</b>
+						</p>
+						<p>
+ <a href="https://omvlgbo.ru/services/tver-region/tver/gaztsentrtverskoy/">ГазЦентр Тверской </a> Тверь, ул. 1-я Завокзальная, дом 2 <a href="https://omvlgbo.ru/services/tver-region/tver/gaztsentrtverskoy/">посмотреть СТО</a>
+						</p>
+						<p>
+ <b>Тольятти</b>
+						</p>
+						<p>
+ <a href="https://omvlgbo.ru/services/samara-region/tolyatti/promkriogen-2/">Промкриоген </a> Тольятти, Самарская область, ул. Матросова, д. 99 <a href="https://omvlgbo.ru/services/samara-region/tolyatti/promkriogen-2/">посмотреть СТО</a>
+						</p>
+						<p>
+ <a href="https://omvlgbo.ru/services/samara-region/tolyatti/promkriogen/">Промкриоген </a> Тольятти, Самарская область, ул. Борковская, д. 67 А <a href="https://omvlgbo.ru/services/samara-region/tolyatti/promkriogen/">посмотреть СТО</a>
+						</p>
+					</div>
+					<p>
+						<span style="color: #a9a9a9;"><span style="font-size: 13px;"><br>
+						</span></span>
+					</p>
+					<p>
+ <span style="color: #a9a9a9;"><span style="font-size: 13px;">Рассрочка — это форма кредита (займа) с оплатой товаров или услуг несколькими частями, при котором проценты по кредиту (займу) частично или полностью компенсируется продавцом.&nbsp;Пос-кредит (займ) — это форма кредита (займа), предоставленная непосредственно в точке продаж или на сайте интернет-магазина. Банк&nbsp;1:&nbsp;полная стоимость потребительского кредита (займа) — от 0% до 60% годовых, процентная ставка&nbsp; от 0% до 100% годовых, Банк&nbsp;2:&nbsp;полная стоимость потребительского кредита (займа) — от 0% до 60% годовых, процентная ставка&nbsp; от 0% до 100% годовых,&nbsp; и т.д . Минимальная сумма - 3000 р., максимальная сумма — 500 000 рублей. Срок предоставления — от 3 до 36 месяцев. Условия обслуживания будут определены по результатам рассмотрения заявки.&nbsp;<a href="https://cdn.tbank.ru/static/documents/list-creditors-and-terms-lending-t-installments.pdf">Подробные условия.</a></span></span>
+					</p>
+					<p>
+						<span style="color: #a9a9a9;"><br>
+						</span>
+					</p>
 				</div>
 				<p>
- <br>
 				</p>
-				<p>
- <b>Внимание! </b>За привлечение таксопарка мы выплачиваем агентское вознаграждение!
-				</p>
-				<p>
- <br>
-				</p>
-				<p>
-				</p>
-				 <iframe title="ГБО на Hyundai SOLARIS (метан)" width="1280" height="720" src="https://www.youtube.com/embed/CyrJuePemm0?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="">
-</iframe> <br>
+				 <iframe width="720" height="405" src="https://rutube.ru/play/embed/71d3cb6f08479f247b2dbfb19a051809/" style="border-width: medium; border-style: none;" allow="clipboard-write; autoplay" allowfullscreen="">
+				</iframe>
 			</div>
 		</div>
 	</div>

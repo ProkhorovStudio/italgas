@@ -16,7 +16,7 @@ class FilterNews extends \CBitrixComponent implements Controllerable
     public $yearList = [];
 
 
-    public function onPrepareComponentParams(array $arParams)
+    public function onPrepareComponentParams($arParams)
     {
         return $arParams;
     }

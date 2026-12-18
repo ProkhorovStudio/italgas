@@ -1,6 +1,6 @@
 <?php
 $arUrlRewrite=array (
-  8 => 
+  28 => 
   array (
     'CONDITION' => '#^/installation-and-maintenance/photos-of-works/#',
     'RULE' => '',
@@ -8,7 +8,7 @@ $arUrlRewrite=array (
     'PATH' => '/installation-and-maintenance/photos-of-works/index.php',
     'SORT' => 100,
   ),
-  24 => 
+  30 => 
   array (
     'CONDITION' => '#^/ingineering/completed-projects/#',
     'RULE' => '',
@@ -24,7 +24,7 @@ $arUrlRewrite=array (
     'PATH' => '/bitrix/services/mobileapp/jn.php',
     'SORT' => 100,
   ),
-  25 => 
+  31 => 
   array (
     'CONDITION' => '#^/supply-of-gbo/brands/#',
     'RULE' => '',
@@ -32,7 +32,7 @@ $arUrlRewrite=array (
     'PATH' => '/supply-of-gbo/brands/index.php',
     'SORT' => 100,
   ),
-  26 => 
+  29 => 
   array (
     'CONDITION' => '#^/consulting/course/#',
     'RULE' => '',

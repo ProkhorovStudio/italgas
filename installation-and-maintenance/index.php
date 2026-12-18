@@ -1,10 +1,17 @@
 <? require($_SERVER["DOCUMENT_ROOT"] . "/bitrix/header.php");
 $APPLICATION->AddViewContent('header-dynamic-button', 'Заявка на установку ГБО');
-$APPLICATION->AddViewContent('header-button-script', "<script data-b24-form='click/58/8345wy' data-skip-moving='true'>
-        (function(w,d,u){
-                var s=d.createElement('script');s.async=true;s.src=u+'?'+(Date.now()/180000|0);
-                var h=d.getElementsByTagName('script')[0];h.parentNode.insertBefore(s,h);
-        })(window,document,'https://bitrix.italgas.ru/upload/crm/form/loader_58_8345wy.js');
+$APPLICATION->AddViewContent('header-button-script', "<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        var buttons = document.querySelectorAll('.page-top__button a, .page-top__button button');
+        buttons.forEach(function(btn) {
+            if(btn.textContent.trim() === 'Заявка на установку ГБО') {
+                btn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    location.href = 'https://italgas.ru/zayavka-na-ustanovky/';
+                });
+            }
+        });
+    });
 </script>");
 $APPLICATION->SetTitle("Установка и обслуживание");
 $APPLICATION->IncludeComponent(

@@ -213,7 +213,7 @@ class MapServices extends \CBitrixComponent implements Controllerable
                     'address' => $value['PROPERTIES']['ADDRESS']['VALUE'],
                     'img' => CFile::GetPath($value['PROPERTIES']['PICTURES']['VALUE']),
                     'phone' => $value['PROPERTIES']['PHONE']['VALUE'],
-                    'mode' => $value['PROPERTIES']['MODE']['~VALUE']['TEXT'],
+                    'mode' => $value['PROPERTIES']['MODE']['~VALUE']['TEXT'] ?? $value['PROPERTIES']['MODE']['~DEFAULT_VALUE']['TEXT'],
                     'telegram' => $value['PROPERTIES']['TELEGRAM']['VALUE'],
                     'telegram_name' => $value['PROPERTIES']['TELEGRAM_NAME']['VALUE'],
                     'phone_for_messaging' => $value["DISPLAY_PROPERTIES"]["PHONE_FOR_MESSAGING"]["VALUE"],

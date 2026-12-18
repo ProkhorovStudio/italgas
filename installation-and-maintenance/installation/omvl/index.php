@@ -1,9 +1,19 @@
 <?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
 $APPLICATION->SetTitle("OMVL");
 $APPLICATION->AddViewContent('header-dynamic-button', 'Записаться на установку');
-$APPLICATION->AddViewContent('header-button-script', "<script data-b24-form='click/62/4zk4i4' data-skip-moving='true'> (function(w,d,u){ var
-s=d.createElement('script');s.async=true;s.src=u+'?'+(Date.now()/180000|0); var
-h=d.getElementsByTagName('script')[0];h.parentNode.insertBefore(s,h); })(window,document,'https://bitrix.italgas.ru/upload/crm/form/loader_62_4zk4i4.js'); </script>");
+$APPLICATION->AddViewContent('header-button-script', "<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        var buttons = document.querySelectorAll('.page-top__button a, .page-top__button button');
+        buttons.forEach(function(btn) {
+            if(btn.textContent.trim() === 'Записаться на установку') {
+                btn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    location.href = 'https://italgas.ru/zayavka-na-ustanovky/';
+                });
+            }
+        });
+    });
+</script>");
 $APPLICATION->IncludeComponent(
     "neti:inc.header",
     ".default",
@@ -38,7 +48,7 @@ $APPLICATION->IncludeComponent(
 			<div class="small-link-block h5">
 			</div>
 			<p style="text-align: center;">
- <img alt="banner1.png" src="/upload/medialibrary/55b/баннер.jpg " title="banner1.png" align="middle">
+ <img alt="a43db80b-7700-4226-9c7f-1f6d2c985f69.jpg" src="/upload/medialibrary/719/8uvpk1bd3xr1b5lnfx1hq6ubfc9z2693.jpg" title="a43db80b-7700-4226-9c7f-1f6d2c985f69.jpg" align="middle">
 			</p>
  <br>
  <br>
@@ -60,7 +70,7 @@ $APPLICATION->IncludeComponent(
  <b> </b><br>
 				</div>
 				<p>
-					Компоненты OMVL разрабатывают и производят в Италии на собственных фабриках холдинга Westport Fuel Systems. Электроника DREAM, регуляторы давления CPR и EVO, инжекторы GEMINI и SUPER LIGHT родом из города Кераско, северная провинция Пьемонт, завод MTM s.r.l. Там же изготавливают оборудование не менее известного бренда BRC.
+					 Компоненты OMVL разрабатывают и производят в Италии на собственных фабриках холдинга Westport Fuel Systems. Электроника DREAM, регуляторы давления CPR и EVO, инжекторы GEMINI и SUPER LIGHT родом из города Кераско, северная провинция Пьемонт, завод MTM s.r.l. Там же изготавливают оборудование не менее известного бренда BRC.
 				</p>
  <br>
 				<ul>
@@ -193,18 +203,7 @@ allowfullscreen></iframe>
 					<p>
 					</p>
 				</ul>
- <br>
- <br>
- <br>
-				<p style="text-align: center;">
-					 <script data-b24-form='click/62/4zk4i4' data-skip-moving='true'>
-        (function(w,d,u){
-                var s=d.createElement('script');s.async=true;s.src=u+'?'+(Date.now()/180000|0);
-                var h=d.getElementsByTagName('script')[0];h.parentNode.insertBefore(s,h);
-        })(window,document,'https://bitrix.italgas.ru/upload/crm/form/loader_62_4zk4i4.js');
-</script> <a href="#" class="button button_primary">
-					Установить ГБО OMVL </a>
-				</p>
+ 
 				<p style="text-align: right;">
  <br>
 				</p>

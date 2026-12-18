@@ -20,7 +20,11 @@ a:hover {
 a:active, a:hover, a:focus {
     outline: none;
 }
-
+.zayavka{
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
 img {
     border: none;
     max-width: 100%;

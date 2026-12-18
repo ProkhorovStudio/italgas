@@ -8,7 +8,12 @@ use Bitrix\Main\Localization\Loc;
 use Bitrix\Iblock;
 use Bitrix\Main\Type\DateTime;
 
-class PagenNews extends \CBitrixComponent
+use Bitrix\Main\Engine\Contract\Controllerable;
+use Bitrix\Main\Engine\ActionFilter\Authentication;
+use Bitrix\Main\Error;
+use Bitrix\Main\ErrorCollection;
+
+class PagenNews extends \CBitrixComponent implements Controllerable
 {
 
     public $maxDate = '';
@@ -34,7 +39,22 @@ class PagenNews extends \CBitrixComponent
         '12' => 'Декабрь',
     ];
 
-    public function onPrepareComponentParams(array $arParams)
+
+    public function configureActions()
+    {
+        return [
+            'sendForm' => [
+                '-prefilters' => [
+                    Authentication::class, // Убираем требование авторизации
+                ],
+            ],
+        ];
+    }
+
+
+
+
+    public function onPrepareComponentParams($arParams)
     {
         return $arParams;
     }

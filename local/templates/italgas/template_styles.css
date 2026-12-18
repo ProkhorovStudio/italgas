@@ -1618,3 +1618,11 @@ a.button-red:hover{
 
 !* STANDART BLOCKS END*!
 */
+
+.page{
+	margin-top: 100px;
+}
+
+.b24-window-scrollable{
+	overflow-y: hidden !important;
+}

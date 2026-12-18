@@ -1,9 +1,18 @@
 <? require($_SERVER["DOCUMENT_ROOT"] . "/bitrix/header.php");
-$APPLICATION->AddViewContent('header-dynamic-button', 'Стать партнером');
-$APPLICATION->AddViewContent('header-button-script', "<script data-b24-form='click/64/itkue2' data-skip-moving='true'> (function(w,d,u){ var
-s=d.createElement('script');s.async=true;s.src=u+'?'+(Date.now()/180000|0); var
-h=d.getElementsByTagName('script')[0];h.parentNode.insertBefore(s,h); })
-(window,document,'https://bitrix.italgas.ru/upload/crm/form/loader_64_itkue2.js'); </script>");
+$APPLICATION->AddViewContent('header-dynamic-button', 'Задать вопрос');
+$APPLICATION->AddViewContent('header-button-script', "<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        var buttons = document.querySelectorAll('.page-top__button a, .page-top__button button');
+        buttons.forEach(function(btn) {
+            if(btn.textContent.trim() === 'Задать вопрос') {
+                btn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    location.href = 'https://max.ru/id5047179754_bot';
+                });
+            }
+        });
+    });
+</script>");
 $APPLICATION->SetTitle("Субсидии ГБО");
 $APPLICATION->IncludeComponent(
     "neti:inc.header",

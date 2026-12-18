@@ -1,11 +1,18 @@
 <? require($_SERVER["DOCUMENT_ROOT"] . "/bitrix/header.php");
 if ($APPLICATION->GetCurPage() == '/consulting/course/') {
 	$APPLICATION->AddViewContent('header-dynamic-button', 'Записаться на обучение');
-	$APPLICATION->AddViewContent('header-button-script', "<script data-b24-form='click/71/jfs7w9' data-skip-moving='true'>
-        (function(w,d,u){
-                var s=d.createElement('script');s.async=true;s.src=u+'?'+(Date.now()/180000|0);
-                var h=d.getElementsByTagName('script')[0];h.parentNode.insertBefore(s,h);
-        })(window,document,'https://bitrix.italgas.ru/upload/crm/form/loader_71_jfs7w9.js');
+	$APPLICATION->AddViewContent('header-button-script', "<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        var buttons = document.querySelectorAll('.page-top__button a, .page-top__button button');
+        buttons.forEach(function(btn) {
+            if(btn.textContent.trim() === 'Записаться на обучение') {
+                btn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    location.href = 'https://max.ru/id5047179754_bot';
+                });
+            }
+        });
+    });
 </script>");
 }
 $APPLICATION->SetTitle("Календарь курсов по установке ГБО");
@@ -50,9 +57,11 @@ if ($APPLICATION->GetCurPage() == '/consulting/course/') {
 		"DETAIL_PAGER_TEMPLATE" => "",
 		"DETAIL_PAGER_TITLE" => "Страница",
 		"DETAIL_PROPERTY_CODE" => array(
-			0 => "PAGE_DESC",
-			1 => "FORM_SCRIPT",
-			2 => "SHORT_NAME",
+			0 => "",
+			1 => "PAGE_DESC",
+			2 => "FORM_SCRIPT",
+			3 => "SHORT_NAME",
+			4 => "",
 		),
 		"DETAIL_SET_CANONICAL_URL" => "N",
 		"DISPLAY_BOTTOM_PAGER" => "Y",
@@ -89,7 +98,7 @@ if ($APPLICATION->GetCurPage() == '/consulting/course/') {
 		"SEF_FOLDER" => "/consulting/course/",
 		"SEF_MODE" => "Y",
 		"SET_LAST_MODIFIED" => "N",
-		"SET_STATUS_404" => "N",
+		"SET_STATUS_404" => "Y",
 		"SET_TITLE" => "N",
 		"SHOW_404" => "N",
 		"SORT_BY1" => "ACTIVE_FROM",

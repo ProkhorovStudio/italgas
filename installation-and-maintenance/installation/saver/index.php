@@ -1,10 +1,19 @@
 <? require($_SERVER["DOCUMENT_ROOT"] . "/bitrix/header.php");
 $APPLICATION->SetTitle("SAVER");
 $APPLICATION->AddViewContent('header-dynamic-button', 'Записаться на установку');
-$APPLICATION->AddViewContent('header-button-script', "<script data-b24-form='click/63/jb468f' data-skip-moving='true'> (function(w,d,u){ var
-s=d.createElement('script');s.async=true;s.src=u+'?'+(Date.now()/180000|0); var
-h=d.getElementsByTagName('script')[0];h.parentNode.insertBefore(s,h); })
-(window,document,'https://bitrix.italgas.ru/upload/crm/form/loader_63_jb468f.js'); </script>");
+$APPLICATION->AddViewContent('header-button-script', "<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        var buttons = document.querySelectorAll('.page-top__button a, .page-top__button button');
+        buttons.forEach(function(btn) {
+            if(btn.textContent.trim() === 'Записаться на установку') {
+                btn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    location.href = 'https://italgas.ru/zayavka-na-ustanovky/';
+                });
+            }
+        });
+    });
+</script>");
 $APPLICATION->IncludeComponent(
     "neti:inc.header",
     ".default",
@@ -221,16 +230,15 @@ $APPLICATION->IncludeComponent(
 			</tbody>
 			</table>
 			<h3 style="text-align: center;">
-			Установка ГБО SAVER на INFINITI EX35 ELITE </h3>
+			Установка ГБО SAVER SKY на МОСКВИЧ 3 </h3>
+			<p>
+			</p>
  <figure data-aos="fade-up" data-aos-easing="ease-in">
 			<div class="video">
-				 <iframe width="560" height="315" src="https://www.youtube.com/embed/eVvIhzP903o"
-										title="Установка ГБО SAVER на INFINITI EX35 ELITE" frameborder="0"
-										allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-										allowfullscreen></iframe>
+				 <iframe width="560" height="315" src="https://rutube.ru/play/embed/7ccbee9f61501fd000400b4749d25073/" style="border: none;" allow="clipboard-write; autoplay" allowFullScreen></iframe>
 			</div>
  <figcaption><i><br>
- </i><i>На Инфинити был установлен комплект газобаллонного оборудования SAVER-6 OBD ULTRA.</i> <br>
+ </i><i>На МОСКВИЧ установлен Миникит SAVER-4 SKY 32 (NORDIC XP, рампа OMVL GEMINI).</i> <br>
  </figcaption> </figure>
 		</div>
 		<p>
@@ -239,23 +247,7 @@ $APPLICATION->IncludeComponent(
 		<p>
  <br>
 		</p>
-		<p style="text-align: center;"><script data-b24-form='click/63/jb468f' data-skip-moving='true'>
-        (function(w,d,u){
-                var s=d.createElement('script');s.async=true;s.src=u+'?'+(Date.now()/180000|0);
-                var h=d.getElementsByTagName('script')[0];h.parentNode.insertBefore(s,h);
-        })(window,document,'https://bitrix.italgas.ru/upload/crm/form/loader_63_jb468f.js');
-</script>
- <a href="#" class="button button_secondary">Установить ГБО SAVER</a><br>
-		</p>
-		<p class="pt-xx">
-		</p>
-		<p>
-		</p>
-		<p>
-		</p>
-		<p>
-		</p>
- <br>
+		
 	</div>
 </div>
  <br><? require($_SERVER["DOCUMENT_ROOT"] . "/bitrix/footer.php"); ?>

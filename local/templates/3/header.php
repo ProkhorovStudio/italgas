@@ -18,18 +18,35 @@ use Bitrix\Main\Localization\Loc;
 	<link rel="apple-touch-icon" href="/local/templates/3/img/favicons/apple-touch-icon-120x120.png" sizes="120x120" />
 	<link rel="apple-touch-icon" href="/local/templates/3/img/favicons/apple-touch-icon-152x152.png" sizes="152x152" />
 */?>
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-M9QLNJT');</script>
-<!-- End Google Tag Manager -->
+
 
     <link rel="preconnect" href="https://fonts.gstatic.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <script src="https://api-maps.yandex.ru/2.1/?apikey=84691fab-0e6d-4a82-aeb8-8b731d60669d&lang=ru_RU"
             type="text/javascript"></script>
+    <!-- Yandex.Metrika counter --> 
+    <script type="text/javascript"> (function (d, w, c) { (w[c] = w[c] || []).push(function() { try { w.yaCounter31667446 = new Ya.Metrika({ id:31667446, clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true }); } catch(e) { } }); var n = d.getElementsByTagName("script")[0], s = d.createElement("script"), f = function () { n.parentNode.insertBefore(s, n); }; s.type = "text/javascript"; s.async = true; s.src = "https://mc.yandex.ru/metrika/watch.js"; if (w.opera == "[object Opera]") { d.addEventListener("DOMContentLoaded", f, false); } else { f(); } })(document, window, "yandex_metrika_callbacks"); </script> <noscript><div><img src="https://mc.yandex.ru/watch/31667446" style="position:absolute; left:-9999px;" alt="" /></div></noscript> <!-- /Yandex.Metrika counter -->
+
+    <!-- VK Pixel -->
+    <script type="text/javascript">!function(){var t=document.createElement("script");t.type="text/javascript",t.async=!0,t.src="https://vk.com/js/api/openapi.js?169",t.onload=function(){VK.Retargeting.Init("VK-RTRG-1149093-fnROh"),VK.Retargeting.Hit()},document.head.appendChild(t)}();</script><noscript><img src="https://vk.com/rtrg?p=VK-RTRG-1149093-fnROh" style="position:fixed; left:-999px;" alt=""/></noscript>
+    <!-- VK Pixel -->
+    
+    <!-- Rating Mail.ru counter -->
+    <script type="text/javascript">
+    var _tmr = window._tmr || (window._tmr = []);
+    _tmr.push({id: "3247494", type: "pageView", start: (new Date()).getTime(), pid: "USER_ID"});
+    (function (d, w, id) {
+      if (d.getElementById(id)) return;
+      var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
+      ts.src = "https://top-fwz1.mail.ru/js/code.js";
+      var f = function () {var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);};
+      if (w.opera == "[object Opera]") { d.addEventListener("DOMContentLoaded", f, false); } else { f(); }
+    })(document, window, "topmailru-code");
+    </script><noscript><div>
+    <img src="https://top-fwz1.mail.ru/counter?id=3247494;js=na" style="border:0;position:absolute;left:-9999px;" alt="Top.Mail.Ru" />
+    </div></noscript>
+    <!-- //Rating Mail.ru counter -->
+            
     <?
 
     //CJSCore::Init('jquery3');
@@ -59,10 +76,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </head>
     <body>
 
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M9QLNJT"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-    <!-- End Google Tag Manager (noscript) -->
+
 
     <div class="hidden">
         <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
@@ -323,7 +337,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             <div class="connects">
                                 <?
                                 $phone = file_get_contents($_SERVER['DOCUMENT_ROOT'].'/includes/header_phone.php');
-                                $phone = preg_replace('/[\(\ \)\+-]+/m', '',$phone);
+                                $phone = preg_replace('/(?<!^)\+|[( )-]/', '', $phone);
                                 ?>
                                 <a href="tel:<?=$phone?>" class="connects__phone">
                                     <? $APPLICATION->IncludeFile(
@@ -332,15 +346,31 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                         array("MODE" => "text")
                                     ); ?>
                                 </a>
-                                <a href="https://t.me/omvlgboru_bot" class="connects__icon connects__icon_telegram">
+                                <a href="https://t.me/italgasgroup_bot" class="connects__icon connects__icon_telegram">
                                     <svg>
                                         <use xlink:href="#icon-telegram"></use>
                                     </svg>
                                 </a>
-                                <a href="https://wa.me/79855104938" class="connects__icon connects__icon_whatsapp">
-                                    <svg>
-                                        <use xlink:href="#icon-whatsapp"></use>
-                                    </svg>
+                                <a href="https://max.ru/id5047179754_bot" class="connects__icon connects__icon_whatsapp">
+                                    <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 1000 1000">
+<defs>
+    <linearGradient id="b">
+        <stop offset="0" stop-color="#00f"/>
+        <stop offset="1" stop-opacity="0"/>
+        <stop offset="1" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="a">
+        <stop offset="0" stop-color="#4cf"/>
+        <stop offset=".662" stop-color="#53e"/>
+        <stop offset="1" stop-color="#93d"/>
+    </linearGradient>
+    <linearGradient id="c" x1="117.847" x2="1000" y1="760.536" y2="500" gradientUnits="userSpaceOnUse" href="#a"/>
+    <radialGradient id="d" cx="-87.392" cy="1166.116" r="500" fx="-87.392" fy="1166.116" gradientTransform="rotate(51.356 1551.478 559.3)scale(2.42703433 1)" gradientUnits="userSpaceOnUse" href="#b"/>
+</defs>
+                                        <rect width="1000" height="1000" fill="url(#c)" ry="249.681"/>
+                                        <rect width="1000" height="1000" fill="url(#d)" ry="249.681"/>
+                                        <path fill="#fff" fill-rule="evenodd" d="M508.211 878.328c-75.007 0-109.864-10.95-170.453-54.75-38.325 49.275-159.686 87.783-164.979 21.9 0-49.456-10.95-91.248-23.36-136.873-14.782-56.21-31.572-118.807-31.572-209.508 0-216.626 177.754-379.597 388.357-379.597 210.785 0 375.947 171.001 375.947 381.604.707 207.346-166.595 376.118-373.94 377.224m3.103-571.585c-102.564-5.292-182.499 65.7-200.201 177.024-14.6 92.162 11.315 204.398 33.397 210.238 10.585 2.555 37.23-18.98 53.837-35.587a189.8 189.8 0 0 0 92.71 33.032c106.273 5.112 197.08-75.794 204.215-181.95 4.154-106.382-77.67-196.486-183.958-202.574Z" clip-rule="evenodd"/>
+</svg>
                                 </a>
                             </div>
                         </li>

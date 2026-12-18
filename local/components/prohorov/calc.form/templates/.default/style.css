@@ -1,0 +1,319 @@
+#lead-form .form-control {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+#lead-form .lead-form-page h1 {
+    font-size: 30px;
+    margin-top: 50px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#lead-form .lead-form-page .description {
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+#lead-form .lead-form-page .form-group {
+    text-align: center;
+}
+#lead-form  .form-group{
+    margin-bottom: 7px;
+}
+#lead-form .lead-form-page .help-block-error {
+    color: red;
+}
+
+#lead-form {
+    width: 708px;
+    margin: 0 auto;
+
+}
+.politika-messages input{
+    width: 15px;
+    height: 15px;
+    border: 1px solid #2a69ac;
+    border-radius: 4px;
+    margin-top: 0px;
+    cursor: pointer;
+    outline: auto !important;
+    -webkit-appearance: auto !important;
+}
+.thanks-modal-form{
+    font-size: 25px;
+    background: #ffffff;
+    width: 500px;
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 30%;
+    margin: 0 auto;
+    padding: 35px;
+    border-radius: 6px;
+    text-align: center;
+    z-index: 100;
+    display: none;
+}
+.thanks-modal-form.show,.wrp-form.show{
+    display: block;
+}
+.thanks-modal-form .close{
+    background: url('close.svg') no-repeat;
+    cursor: pointer;
+    position: absolute;
+    width: 17px;
+    height: 17px;
+    right: 10px;
+    top: 12px;
+}
+.wrp-form{
+    position: fixed;
+    width: 100%;
+    background: #0a0a0a61;
+    top: 0;
+    height: 100%;
+    z-index: 99;
+    display: none;
+}
+#lead-form .selectBox.selectBox-dropdown {
+    width: 100% !important;
+    max-width: 100% !important;
+    display: inline-block !important;
+}
+
+#lead-form .lead-form-footer {
+    background-color: #101010;
+    padding: 40px 40px 20px 40px;
+    color: white;
+}
+
+#lead-form .lead-form-footer .social .links {
+    display: flex;
+}
+
+#lead-form .lead-form-footer .social .links li {
+    padding-right: 5px;
+}
+
+#lead-form .lead-form-footer .center-footer-text {
+    padding-top: 50px;
+    text-align: center;
+}
+
+#lead-form  .btn-success {
+    border-radius: 5px;
+    width: 100%;
+    background-color: #2a69ac;
+    font-weight: 600;
+    color: white;
+    padding: 18px 30px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#lead-form .btn-success:hover {
+    background-color: #5a99dc;
+}
+
+#lead-form .lead-form-page .form-box {
+    margin-bottom: 100px;
+}
+
+#lead-form .lead-form-input div {
+    padding-bottom: 5px;
+}
+#lead-form .selectBox-dropdown .selectBox-label {
+    line-height: 37px;
+    height: 100%;
+    padding-left: 9px;
+    padding-right: 33px;
+    font-weight: 400;
+    display: inline-block;
+    white-space: nowrap;
+}
+#lead-form .selectBox-dropdown .selectBox-arrow {
+    position: absolute;
+    background: url(select-arrow.png) no-repeat;
+    width: 16px;
+    height: 9px;
+    top: 50%;
+    margin-top: -4px;
+    right: 9px;
+}
+#lead-form .selectBox-dropdown {
+    height: 41px;
+    min-width: 150px;
+    position: relative;
+    border: 2px solid #0c65b1;
+    text-decoration: none;
+    text-align: left;
+    outline: none;
+    vertical-align: middle;
+    background: #fff;
+    -webkit-border-radius: 4px;
+    -moz-border-radius: 4px;
+    border-radius: 4px;
+    display: inline-block;
+    cursor: pointer;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+#lead-form .form-control {
+    width: 100%;
+    height: 50px;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+#lead-form select {
+    color:#222;
+    margin-bottom: 12px;
+}
+#lead-form  .selectBox-dropdown {
+    display: block !important;
+}
+#lead-form .politika-messages{
+    font-size: 14px;
+    line-height: 1.4;
+    margin-bottom: 22px;
+}
+#lead-form .politika-messages a{
+    text-decoration: underline;
+}
+.lead-form-page h1 {
+    font-size: 30px;
+    margin-top: 50px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 40px;
+    color: #1f1f1f;
+    padding-top: 0;
+    padding-bottom: 20px;
+}
+.lead-form-page .description {
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 50px;
+    line-height: 1.4;
+}
+.lead-form-page .form-box {
+    margin-bottom: 100px;
+}
+.lead-form-page .content {
+    width: 1180px;
+    margin: 0px auto;
+}
+
+.form .g-col_s-100.custom{
+    padding-bottom: 30px;
+}
+.custdiv .v-select__selection--comma{
+    font-family: 'Inter', sans-serif;
+    margin: 21px 0px 0px 10px;
+    font-weight: 400;
+    font-size: 1.125rem;
+}
+
+#serv-calc-app .form-select fieldset {
+    border: 1px solid #C4C4C4;
+    border-radius: 8px;
+}
+.cookie-modal{
+    width: 710px;
+    background: #ffffff;
+    position: fixed;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    top: 20%;
+    height: 500px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 5px;
+    display: none;
+    z-index: 100;
+}
+.cookie-modal.show{
+    display: block;
+}
+.cookie-modal .text{
+    height: 410px;
+    overflow: auto;
+}
+.cookie-modal .button-line{
+    display: flex;
+    margin-top: 12px;
+}
+.cookie-modal .button-line div{
+    background: #0368d4;
+    border-radius: 6px;
+    padding: 10px 15px;
+    color: #fff;
+    cursor: pointer;
+    transition: all .3s;
+}
+.cookie-modal .button-line div:hover{
+    opacity: 0.7;
+}
+.cookie-modal .button-line div:first-child{
+    margin-right: 12px;
+}
+@media (max-width: 1200px) {
+    .lead-form-page .content{
+        width: 900px;
+    }
+}
+@media (max-width: 992px) {
+    .lead-form-page .content{
+        width: 750px;
+
+    }
+    #lead-form{
+        width: 100%;
+    }
+}
+@media (max-width: 768px) {
+    .lead-form-page .content{
+        width: 90%;
+    }
+    .cookie-modal{
+        width: 90%;
+        height: 90%;
+        top:5%;
+    }
+    .cookie-modal .text{
+        height: 90%;
+    }
+}
+@media (max-width: 576px) {
+    .thanks-modal-form{
+        width: 90%;
+        font-size: 20px;
+    }
+}
+@media (max-width: 440px) {
+    .thanks-modal-form{
+        font-size: 18px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+@media (max-width: 380px) {
+    .thanks-modal-form{
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
+@media (max-width: 360px) {
+    .thanks-modal-form{
+        padding-left: 10px;
+        padding-right: 10px;
+        font-size: 16px;
+    }
+}

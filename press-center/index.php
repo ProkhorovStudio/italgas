@@ -70,7 +70,7 @@ $APPLICATION->SetTitle("ПРЕСС-ЦЕНТР");?>
 		"PREVIEW_TRUNCATE_LEN" => "120",
 		"SEF_MODE" => "Y",
 		"SET_LAST_MODIFIED" => "N",
-		"SET_STATUS_404" => "N",
+		"SET_STATUS_404" => "Y",
 		"SET_TITLE" => "Y",
 		"SHOW_404" => "N",
 		"SORT_BY1" => "SORT",
@@ -99,10 +99,11 @@ $APPLICATION->SetTitle("ПРЕСС-ЦЕНТР");?>
 		"COLOR_NEW" => "3E74E6",
 		"COLOR_OLD" => "C0C0C0",
 		"TAGS_CLOUD_WIDTH" => "100%",
+		"FILE_404" => "/404.php",
 		"SEF_URL_TEMPLATES" => array(
 			"news" => "",
-			"section" => "#SECTION_CODE#/",
-			"detail" => "#SECTION_CODE#/#ELEMENT_CODE#/",
+			"section" => "#SECTION_CODE_PATH#/",
+			"detail" => "#SECTION_CODE_PATH#/#ELEMENT_CODE#/",
 			"search" => "search/",
 		)
 	),

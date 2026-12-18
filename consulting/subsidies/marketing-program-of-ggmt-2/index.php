@@ -1,10 +1,5 @@
 <? require($_SERVER["DOCUMENT_ROOT"] . "/bitrix/header.php");
 $APPLICATION->SetTitle("Маркетинговые программы Газпром Газомоторное топливо");
-$APPLICATION->AddViewContent('header-dynamic-button', 'Оставить заявку');
-$APPLICATION->AddViewContent('header-button-script', "<script data-b24-form='click/64/itkue2' data-skip-moving='true'> (function(w,d,u){ var
-s=d.createElement('script');s.async=true;s.src=u+'?'+(Date.now()/180000|0); var
-h=d.getElementsByTagName('script')[0];h.parentNode.insertBefore(s,h); })
-(window,document,'https://bitrix.italgas.ru/upload/crm/form/loader_64_itkue2.js'); </script>");
 $APPLICATION->IncludeComponent(
     "neti:inc.header",
     ".default",

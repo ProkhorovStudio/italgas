@@ -1,10 +1,6 @@
 <?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
 $APPLICATION->SetTitle("Техподдержка и обслуживание");
-$APPLICATION->AddViewContent('header-dynamic-button', 'Отправить заявку');
-$APPLICATION->AddViewContent('header-button-script', "<script data-b24-form='click/61/mvjhiv' data-skip-moving='true'> (function(w,d,u){ var
-s=d.createElement('script');s.async=true;s.src=u+'?'+(Date.now()/180000|0); var
-h=d.getElementsByTagName('script')[0];h.parentNode.insertBefore(s,h); })
-(window,document,'https://bitrix.italgas.ru/upload/crm/form/loader_61_mvjhiv.js'); </script>");
+
 $APPLICATION->IncludeComponent(
     "neti:inc.header",
     ".default",
@@ -14,130 +10,175 @@ $APPLICATION->IncludeComponent(
     ),
     false
 );
-?><div class="pt-xx">
+?><div class="pt-xx universal">
 	<div class="content">
-		<div class="mb-m h2">
-			 Вы можете обращаться к нам в любое время
+		<div class="mb-l">
 		</div>
-		<div class="h6 mb-l m-hidden">
-			 Мы с радостью поможем и ответим на любой Ваш вопрос
+		<p class="mb-l">
+		</p>
+		<p class="block-text-image-left-small">
+		</p>
+		<div class="block-text-image-left-small__title">
+			<div class="block-text-image-left-small__title_block">
+			</div>
 		</div>
-		<div class="g-row g-row_wrap">
-			<div class="g-col g-col_33 g-col_m-50 g-col_s-100">
-				<div class="relation" data-aos="fade-up" data-aos-easing="ease-in">
-					<div class="mb-s h6 s-hidden">
-						 Телеграм
-					</div>
- <a href="tg://resolve?domain=name" class="relation__icon"> </a>
-					<div class="relation__content">
-						<div class="relation__text h6 mb-m">
-							 Пишите нам в телеграм. Быстро и удобно
-						</div>
-						<div class="relation__button">
- <a href="https://t.me/ITALGAS_Moscow" class="button button_primary">Продолжить в Telegram</a>
-						</div>
-					</div>
-				</div>
-				 <!-- /relation -->
+		<div class="block-text-image-left-small__text">
+			<div style="text-align: center;">
+				 Уважаемые клиенты и партнеры!
 			</div>
-			 <!-- /g-col -->
-			<div class="g-col g-col_33 g-col_m-50 g-col_s-100">
-				<div class="relation" data-aos="fade-up" data-aos-easing="ease-in" data-aos-delay="200">
-					<div class="mb-s h6 s-hidden">
-						 Чат
-					</div>
-					<div class="relation__icon">
-					</div>
-					<div class="relation__content">
-						<div class="relation__text h6 mb-m">
-							 Консультация онлайн с 9 до 18 по Москве
-						</div>
-						<div class="relation__button">
- <a href="#" class="btn-start-chat button button_primary">Начать чат</a>
-						</div>
-					</div>
-				</div>
-				 <!-- /relation -->
+			<p style="text-align: justify;">
+ <br>
+				 Вам знакома ситуация, когда есть срочный вопрос по установке или настройке оборудования, но вы никак не можете дозвониться до службы технической поддержки? Специалист может быть в командировке, на обучении, за рулем или вовсе уже консультировать кого-то по телефону. Мы снизили вероятность возникновения такой ситуации и сделали единое окно для ваших обращений.
+			</p>
+			<p>
+			</p>
+			<p>
+			</p>
+			<div style="text-align: center;">
+				<p>
+				</p>
 			</div>
-			 <!-- /g-col -->
-			<div class="g-col g-col_33 g-col_m-50 g-col_s-100">
-				<div class="relation" data-aos="fade-up" data-aos-easing="ease-in" data-aos-delay="400">
-					<div class="mb-s h6 s-hidden">
-						 Электронная почта
-					</div>
- <a href="mailto:Support6@avtogbo.com" class="relation__icon"> </a>
-					<div class="relation__content">
-						<div class="relation__text h6 mb-m">
-							 Ответим на вопросы в течение 24 часов
-						</div>
-						<div class="relation__button">
- <a href="mailto:Support6@avtogbo.com" class="button button_primary">Написать письмо</a>
-						</div>
-					</div>
+			<p style="text-align: center;">
+			</p>
+			<div>
+				<p style="text-align: center;">
+					 Получите ответы от технической поддержки OMVL и SAVER!
+				</p>
+ <br>
+				<div>
+					<p>
+						 Вы можете отправить обращение с описанием вашей проблемы на почту&nbsp;<a href="mailto:support@italgas.ru">support@italgas.ru</a>, в&nbsp;<a href="https://t.me/italgasgroup_bot">Telegram</a>&nbsp;или&nbsp;<a href="https://max.ru/id5047179754_bot">Max</a>.
+					</p>
 				</div>
-				 <!-- /relation -->
+ <br>
+				 Пользователи ГБО (как физические, так и юридические лица) должны обращаться к авторизованным дилерам, которые устанавливают и обслуживают соответствующее оборудование. Список дилеров доступен в разделе&nbsp;<a href="https://italgas.ru/supply-of-gbo/dealer-network/">"Дилерская сеть"</a>&nbsp;&nbsp;(выберите регион или город для отображения СТО).
 			</div>
-			 <!-- /g-col -->
-			<div class="g-col g-col_33 g-col_m-50 g-col_s-100">
-				<div class="relation" data-aos="fade-up" data-aos-easing="ease-in" data-aos-delay="100">
-					<div class="mb-s h6 s-hidden">
-						 Вконтакте
+			<br>
+			Техподдержка в приоритетном порядке обрабатывает запросы авторизованных сервисов.&nbsp;<br>
+ <br>
+			<div class="h6 mb-l m-hidden">
+				 Мы с радостью поможем и ответим на любой Ваш вопрос!<br>
+				<p>
+				</p>
+			</div>
+			<p>
+			</p>
+			<div class="g-row g-row_wrap">
+				<div class="g-col g-col_33 g-col_m-50 g-col_s-100">
+					<div class="relation" data-aos="fade-up" data-aos-easing="ease-in">
+						<div class="mb-s h6 s-hidden">
+							 Телеграм
+						</div>
+ <a href="https://t.me/italgasgroup_bot" class="relation__icon"> </a>
+						<div class="relation__content">
+							<div class="relation__text h6 mb-m">
+								 Пишите нам в телеграм. Быстро и удобно
+							</div>
+							<div class="relation__button">
+ <a href="https://t.me/italgasgroup_bot" class="button button_primary">Продолжить в Telegram</a>
+							</div>
+						</div>
 					</div>
+					 <!-- /relation -->
+				</div>
+				 <!-- /g-col -->
+				<div class="g-col g-col_33 g-col_m-50 g-col_s-100">
+					<div class="relation" data-aos="fade-up" data-aos-easing="ease-in" data-aos-delay="200">
+						<div class="mb-s h6 s-hidden">
+							 MAX
+						</div>
+						<div class="relation__icon">
+						</div>
+						<div class="relation__content">
+							<div class="relation__text h6 mb-m">
+								 Пишите нам в MAX. Быстро и удобно
+							</div>
+							<div class="relation__button">
+ <a href="https://max.ru/id5047179754_bot" class="button button_primary">Продолжить в MAX</a>
+							</div>
+						</div>
+					</div>
+					 <!-- /relation -->
+				</div>
+				 <!-- /g-col -->
+				<div class="g-col g-col_33 g-col_m-50 g-col_s-100">
+					<div class="relation" data-aos="fade-up" data-aos-easing="ease-in" data-aos-delay="400">
+						<div class="mb-s h6 s-hidden">
+							 Электронная почта
+						</div>
+ <a href="mailto:support@italgas.ru" class="relation__icon"> </a>
+						<div class="relation__content">
+							<div class="relation__text h6 mb-m">
+								 Ответим на вопросы в течение 24 часов
+							</div>
+							<div class="relation__button">
+ <a href="mailto:support@italgas.ru" class="button button_primary">Написать письмо</a>
+							</div>
+						</div>
+					</div>
+					 <!-- /relation -->
+				</div>
+				 <!-- /g-col -->
+				<div class="g-col g-col_33 g-col_m-50 g-col_s-100">
+					<div class="relation" data-aos="fade-up" data-aos-easing="ease-in" data-aos-delay="100">
+						<div class="mb-s h6 s-hidden">
+							 Вконтакте
+						</div>
  <a href="https://vk.com/write-41467669" target="_blank" class="relation__icon"> </a>
-					<div class="relation__content">
-						<div class="relation__text h6 mb-m">
-							 Задавайте вопросы и получайте ответы в социальной сети
+						<div class="relation__content">
+							<div class="relation__text h6 mb-m">
+								 Задавайте вопросы и получайте ответы в социальной сети
+							</div>
+							<div class="relation__button">
+ <a href="https://vk.com/write-41467669" class="button button_primary">Задать вопрос</a>
+							</div>
+						</div>
+					</div>
+					 <!-- /relation -->
+				</div>
+				 <!-- /g-col -->
+				<div class="g-col g-col_33 g-col_m-50 g-col_s-100">
+					<div class="relation" data-aos="fade-up" data-aos-easing="ease-in" data-aos-delay="300">
+						<div class="mb-s h6 s-hidden">
+							 FAQ
+						</div>
+ <a href="/installation-and-maintenance/technical-support-and-service/faq/" class="relation__icon"> </a>
+						<div class="relation__content">
+							<div class="relation__text h6 mb-m">
+								 Вы можете найти ответ на интересующий вас вопрос
+							</div>
 						</div>
 						<div class="relation__button">
- <a href="https://vk.com/write-41467669" class="button button_primary">Задать вопрос</a>
-						</div>
-					</div>
-				</div>
-				 <!-- /relation -->
-			</div>
-			 <!-- /g-col -->
-			<div class="g-col g-col_33 g-col_m-50 g-col_s-100">
-				<div class="relation" data-aos="fade-up" data-aos-easing="ease-in" data-aos-delay="300">
-					<div class="mb-s h6 s-hidden">
-						 FAQ
-					</div>
- <a href="/installation-and-maintenance/technical-support-and-service/faq/" class="relation__icon"> </a>
-					<div class="relation__content">
-						<div class="relation__text h6 mb-m">
-							 Вы можете найти ответ на интересующий вас вопрос
-						</div>
-					</div>
-					<div class="relation__button">
  <a href="https://italgas.ru/installation-and-maintenance/technical-support-and-service/faq/" class="button button_primary"> Перейти в раздел</a>
-					</div>
-					<div class="relation__content">
-					</div>
-				</div>
-				 <!-- /relation -->
-			</div>
-			 <!-- /g-col -->
-			<div class="g-col g-col_33 g-col_m-50 g-col_s-100">
-				<div class="relation" data-aos="fade-up" data-aos-easing="ease-in" data-aos-delay="500">
-					<div class="mb-s h6 s-hidden">
-						 Инструкции
-					</div>
- <a href="https://italgas.ru/documentation/" class="relation__icon"> </a>
-					<div class="relation__content">
-						<div class="relation__text h6 mb-m">
-							 Мы собрали для вас инструкции для вашего удобства
+						</div>
+						<div class="relation__content">
 						</div>
 					</div>
-					<div class="relation__button">
- <a href="https://italgas.ru/documentation/" class="button button_primary"> Перейти в раздел</a>
-					</div>
-					<div class="relation__content">
-					</div>
+					 <!-- /relation -->
 				</div>
-				 <!-- /relation -->
+				 <!-- /g-col -->
+				<div class="g-col g-col_33 g-col_m-50 g-col_s-100">
+					<div class="relation" data-aos="fade-up" data-aos-easing="ease-in" data-aos-delay="500">
+						<div class="mb-s h6 s-hidden">
+							 Инструкции
+						</div>
+ <a href="https://italgas.ru/documentation/" class="relation__icon"> </a>
+						<div class="relation__content">
+							<div class="relation__text h6 mb-m">
+								 Мы собрали для вас инструкции для вашего удобства
+							</div>
+						</div>
+						<div class="relation__button">
+ <a href="https://italgas.ru/documentation/" class="button button_primary"> Перейти в раздел</a>
+						</div>
+						<div class="relation__content">
+						</div>
+					</div>
+					 <!-- /relation -->
+				</div>
+				 <!-- /g-col -->
 			</div>
-			 <!-- /g-col -->
-		</div>
-		 <!--<br>
+			 <!--<br>
     <h2>Техподдержка и обслуживание</h2>
     <br><br><br><br>
     <div class="bock-support">
@@ -173,6 +214,12 @@ $APPLICATION->IncludeComponent(
     <a href="tel::+79153000717"  style="color: black;"><b>+7 (915) 300-07-17</b></a><br><br>
     <p>бесплатно с городских и мобильных телефонов местных сотовых операторов</p>
     <br><br><br><br>-->
+			<p>
+			</p>
+ <br>
+		</div>
+ <br>
+ <br>
 	</div>
 </div>
- <br><?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/footer.php");?>
+<br><?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/footer.php");?>

@@ -55,7 +55,7 @@ $APPLICATION->IncludeComponent(
 					 Решение выпускается в промышленных масштабах и установлено на сотнях автомобилей крупнейших перевозчиков России.
 				</p>
  <br>
-				 <iframe width="1200" height="650" src="https://www.youtube.com/embed/cxBDrup-ckc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="">
+				 <iframe src="https://rutube.ru/play/embed/4080c1d9683d63cd6816fd44a59213d0?r=wd" width="1280" height="720">
 				</iframe> <br>
  <br>
 				<h4>Преимущества решения КЗК ITALGAS:</h4>

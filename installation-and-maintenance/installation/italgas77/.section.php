@@ -1,5 +1,5 @@
 <?
-$sSectionName = "ITALGAS Сервис";
+$sSectionName = "ИТАЛГАЗ Сервис";
 $arDirProperties = Array(
 
 );

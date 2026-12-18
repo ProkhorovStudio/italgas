@@ -1,56 +1,6 @@
 <div class="tabs-block js-tabs-block hidden" data-block="2">
 	<div class="mb-m scroll-block">
-		<table class="table">
-		<thead>
-		<tr>
-			<th>
-				 Наименование
-			</th>
-			<th>
-				 4 цилиндра
-			</th>
-			<th>
- <br>
-			</th>
-			<th>
- <br>
-			</th>
-		</tr>
-		</thead>
-		<tbody>
-		<tr>
-			<td>
-				 OMVL
-			</td>
-			<td class="table__data">
-				 85000 руб
-			</td>
-			<td class="table__data">
-				 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;
-			</td>
-			<td class="table__data">
-				 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;
-			</td>
-		</tr>
-		<tr>
-			<td>
-				 Saver
-			</td>
-			<td class="table__data">
-				 75000 руб
-			</td>
-			<td class="table__data">
- <br>
-			</td>
-			<td class="table__data">
- <br>
-			</td>
-		</tr>
-		</tbody>
-		</table>
-	</div>
-	<div class="mb-m scroll-block">
-		<table class="table">
+		<table class="table" style="font-family: var(--ui-font-family-primary, var(--ui-font-family-helvetica));">
 		<thead>
 		<tr>
 			<th colspan="2" class="table__data" align="center">
@@ -89,42 +39,10 @@
 		<tbody>
 		<tr>
 			<td class="table__data">
- <i>1*65&nbsp;л, ТИП-2</i>
+ <i>65-90 л, ТИП-2</i>
 			</td>
 			<td class="table__data" style="text-align: center;">
-				 75 000 руб.
-			</td>
-		</tr>
-		<tr>
-			<td class="table__data">
- <i>1*75&nbsp;л, ТИП-2</i>
-			</td>
-			<td class="table__data" style="text-align: center;">
-				 77 000 руб.
-			</td>
-		</tr>
-		<tr>
-			<td class="table__data">
- <i>1*80&nbsp;л, ТИП-2</i>
-			</td>
-			<td class="table__data" style="text-align: center;">
-				 79 000 руб.
-			</td>
-		</tr>
-		<tr>
-			<td class="table__data">
- <i>1*90&nbsp;л, ТИП-2</i>
-			</td>
-			<td class="table__data" style="text-align: center;">
-				 80 000 руб.
-			</td>
-		</tr>
-		<tr>
-			<td class="table__data">
- <i>1*100&nbsp;л, ТИП-2</i>
-			</td>
-			<td class="table__data" style="text-align: center;">
-				 85 000 руб.
+				 105 000 руб.
 			</td>
 		</tr>
 		</tbody>
@@ -142,26 +60,10 @@
 		<tbody>
 		<tr>
 			<td class="table__data">
- <i>1*80&nbsp;л, ТИП-2</i>
+ <i>80-100 л, ТИП-2</i>
 			</td>
 			<td class="table__data" style="text-align: center;">
-				 95 000&nbsp;руб.
-			</td>
-		</tr>
-		<tr>
-			<td class="table__data">
- <i>1*90&nbsp;л, ТИП-2</i>
-			</td>
-			<td class="table__data" style="text-align: center;">
-				 101 000&nbsp;руб.
-			</td>
-		</tr>
-		<tr>
-			<td class="table__data">
- <i>1*100&nbsp;л, ТИП-2</i>
-			</td>
-			<td class="table__data" style="text-align: center;">
-				 105 000&nbsp;руб.
+				 130 000&nbsp;руб.
 			</td>
 		</tr>
 		</tbody>
@@ -179,31 +81,15 @@
 		<tbody>
 		<tr>
 			<td>
- <i>1*80&nbsp;л, ТИП-2</i>
+ <i>80-100 л, ТИП-2</i>
 			</td>
 			<td class="light" style="text-align: center;">
-				 102 000&nbsp;руб.
-			</td>
-		</tr>
-		<tr>
-			<td>
- <i>1*90&nbsp;л, ТИП-2</i>
-			</td>
-			<td class="light" style="text-align: center;">
-				 106 000&nbsp;руб.
-			</td>
-		</tr>
-		<tr>
-			<td>
- <i>1*100&nbsp;л, ТИП-2</i>
-			</td>
-			<td class="light" style="text-align: center;">
-				 110 000&nbsp;руб.
+				 150 000&nbsp;руб.
 			</td>
 		</tr>
 		<tr>
 			<td colspan="5">
-				 В&nbsp;таблице указана базовая стоимость без дополнительных опций
+ <i>*В&nbsp;таблице указана базовая стоимость без дополнительных опций</i>
 			</td>
 		</tr>
 		</tbody>
@@ -234,7 +120,7 @@
  <del> </del>
 			</td>
 			<td class="table__data">
-				 4000 руб.&nbsp;
+				 8000 руб.&nbsp;
 			</td>
 		</tr>
 		<tr>

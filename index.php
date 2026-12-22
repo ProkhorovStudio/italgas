@@ -15,6 +15,8 @@ $APPLICATION->SetPageProperty("main_page", "Y");
 	)
 );*/?>
 
+
+
 <section style="margin-bottom: -6px;"><iframe onload="iFrameHeight(this)" id="blockrandom-138" name="" src="https://calculator.omvlgbo.ru/calculator/index.html" width="100%" height="300" scrolling="auto" frameborder="0" title="Калькулятор IFRAME" class="wrapper" style="height: 832px;">
 	Без IFrame</iframe>
     <div class="zayavka">
